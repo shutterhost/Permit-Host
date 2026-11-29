@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "linz",
+  "name": "Toitū Te Whenua Land Information New Zealand",
+  "jurisdiction": "nz",
+  "website": "https://www.linz.govt.nz/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
