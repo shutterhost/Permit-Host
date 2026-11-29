@@ -1,0 +1,201 @@
+{
+  "kind": "location",
+  "id": "abel-tasman",
+  "name": "Abel Tasman National Park",
+  "manager": "doc",
+  "jurisdiction": "nz-tasman",
+  "searchTerms": [
+    "abel tasman drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's Coast Track page says flying a drone without a permit is strictly prohibited (see DOC's rules for all conservation land). The park's zone colour on DOC's drone map is not stated on any page we could read.",
+      "sources": [
+        "coast-track"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. The park plan says commercial filming and photography must suit the recreation zone it happens in, use only existing means of access, and meet the same aircraft, vehicle and facility conditions as other uses. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Abel Tasman Coast Track is not on DOC's conforming tracks schedule, so guiding there needs a full land-based guiding application; the Moa Park Track is on the schedule (groups up to 15, 2 trips a day). Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "nsi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. One-off guiding processing fee from $930; conforming tracks from $740 for up to 10 tracks. Commercial drone processing from $180 (green or red) or $2,450 (orange), plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational green zone permit $180. One-off applications in other categories from $740 to $930.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "drones-com",
+        "drones-rec",
+        "fees"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. Conforming tracks about 20 working days. Green zone commercial drone permits 5 working days; recreational green zone permits are issued online.",
+      "sources": [
+        "processing",
+        "filming",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms to permissions@doc.govt.nz (free pre-application advice). Green zone recreational drone permits online: https://permits-licences.doc.govt.nz/apply-to-fly-green-zones/",
+      "sources": [
+        "filming",
+        "guiding",
+        "drones-rec"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Tonga and Pinnacle islands are specially protected, with public access by permit only, to protect seal breeding colonies. In Tonga Island Marine Reserve, off the park's coast, nothing may be taken or disturbed and there is no fishing of any kind. Keep at least 20 m from seals (breeding season October to January). The park plan says the park is closed to aircraft landings under its bylaws, except for management, emergencies and search and rescue. No dogs anywhere in the park. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "park",
+        "tonga",
+        "plan",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park plan names Ngāti Tama, Te Ātiawa and Ngāti Rārua as tangata whenua, who know the park as Te Tai Tapu and consider the whole park wāhi tapu, the caves especially (Harwoods Hole is tapu). DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "plan",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Abel Tasman National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "coast-track",
+      "title": "DOC, Abel Tasman Coast Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tonga",
+      "title": "DOC, Tonga Island Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/tonga-island-marine-reserve/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Abel Tasman National Park Management Plan 2008",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/abel-tasman/atnp-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nsi-schedule",
+      "title": "DOC, Northern South Island conforming tracks schedule",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
