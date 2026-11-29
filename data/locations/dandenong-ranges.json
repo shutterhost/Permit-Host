@@ -57,7 +57,7 @@
         "weddings",
         "fee-schedule"
       ],
-      "permit": "yes"
+      "permit": "not-allowed"
     },
     "cost": {
       "status": "stated",

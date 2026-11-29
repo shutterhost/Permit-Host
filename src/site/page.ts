@@ -33,6 +33,7 @@ const PERMIT_LABEL: Record<PermitAnswer, string> = {
   yes: "Yes",
   licence: "Licence",
   depends: "Depends",
+  "not-allowed": "Not allowed",
 };
 
 export function droneState(location: Location): DroneState | null {
@@ -65,7 +66,7 @@ function permitCell(field: Field | undefined): string {
   if (!field || field.status !== "stated") return `<span class="ask">Not stated</span>`;
   const answer = field.permit;
   if (!answer) return "-";
-  return `<span class="${answer === "no" ? "no" : "yes"}">${esc(PERMIT_LABEL[answer])}</span>`;
+  return `<span class="${answer === "no" ? "no" : answer === "not-allowed" ? "not-allowed" : "yes"}">${esc(PERMIT_LABEL[answer])}</span>`;
 }
 
 export interface SiteOptions {

@@ -31,7 +31,7 @@ export type DroneState = (typeof DRONE_STATES)[number];
 export const PERMIT_FIELDS = ["personal", "commercial", "workshops", "weddings"] as const;
 
 /** The one word answer to "do I need a permit for this kind of shoot?". */
-export const PERMIT_ANSWERS = ["no", "yes", "licence", "depends"] as const;
+export const PERMIT_ANSWERS = ["no", "yes", "licence", "depends", "not-allowed"] as const;
 
 export type PermitAnswer = (typeof PERMIT_ANSWERS)[number];
 
