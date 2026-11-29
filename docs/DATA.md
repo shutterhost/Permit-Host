@@ -110,3 +110,14 @@ national drone rules, then every location's drone answer grouped by state or
 region. Its summary ("Of the 15 places ..., 8 ban recreational flying ...") is
 counted from the locations' `droneState`, so a hub never says anything the
 location pages don't.
+
+## alerts.json and saved places
+
+Every build writes `dist/alerts.json`: each location's id, name, page URL and a
+16 character fingerprint (`src/site/alerts.ts`). The fingerprint covers what a
+reader sees, every field down the chain and the conflicts, but not when a
+source was last checked, so re-checking a source without a change leaves it
+the same. The Hub reads this file once a day and emails people who saved a
+place when its fingerprint changes (see sony-loan-gear `docs/permithost.md`).
+Each location page's "Save and get alerts" button links to the Hub's save
+page; the Hub does the saving, behind its own sign-in.

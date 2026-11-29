@@ -7,6 +7,7 @@ import { indexEntries } from "../shared/resolve.ts";
 import type { Entry, Location } from "../shared/types.ts";
 import { esc } from "./html.ts";
 import { hubCountries, locationsIn, renderHub, summary } from "./hub.ts";
+import { fingerprint, renderAlerts } from "./alerts.ts";
 import { renderIndex } from "./index.ts";
 import { renderLocation } from "./page.ts";
 
@@ -54,5 +55,29 @@ assert.equal(
   summary([data.locations.get("uluru")!, data.locations.get("blue-mountains")!, data.locations.get("bondi-beach")!], "Test"),
   "Of the 3 places PermitHost covers in Test, 1 ban recreational flying, 1 need a permit and 1 don't say, so ask first.",
 );
+
+// alerts.json: every location, valid ids and fingerprints, stable across a
+// re-check, different when a rule changes.
+const alerts = JSON.parse(renderAlerts(data, opts, new Date("2026-11-29T00:00:00Z")));
+assert.equal(alerts.version, 1);
+assert.equal(alerts.locations.length, data.locations.size);
+for (const l of alerts.locations) {
+  assert.match(l.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  assert.match(l.fingerprint, /^[0-9a-f]{16}$/);
+  assert.equal(l.url, `https://example.test/${l.id}/`);
+}
+const base = data.locations.get("uluru")!;
+const before = fingerprint(data, base);
+const rechecked: Location = { ...base, sources: base.sources.map((s) => ({ ...s, checked: "2027-01-01" })) };
+assert.equal(fingerprint(indexEntries([...entries.filter((e) => e.id !== "uluru"), rechecked]), rechecked), before);
+const changed: Location = { ...base, rules: { ...base.rules, personal: { status: "not-stated", ask: "Parks Australia" } } };
+assert.notEqual(fingerprint(indexEntries([...entries.filter((e) => e.id !== "uluru"), changed]), changed), before);
+// A change to the national rules reaches every location under them.
+const au = data.jurisdictions.get("au")!;
+const auChanged = { ...au, rules: { ...au.rules, drones: { ...(au.rules.drones as object), text: "Changed." } } } as Entry;
+assert.notEqual(fingerprint(indexEntries([...entries.filter((e) => e.id !== "au"), auChanged]), base), before);
+
+// The save button goes to the Hub's save page.
+assert.ok(renderLocation(data, "uluru", opts).includes('href="https://hub.shutterhost.com.au/permits/save/uluru"'));
 
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);

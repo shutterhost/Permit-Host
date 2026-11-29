@@ -74,4 +74,5 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
    data; Antarctica's location page serves as its hub. Then launch the free site.
 7. Recheck script and changelog.
 8. Free account features: saved locations and rule change alerts through the
-   Hub, and links into EventHost.
+   Hub (one email per change, from a daily check of alerts.json), then links
+   into EventHost.

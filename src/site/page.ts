@@ -7,6 +7,11 @@ import { countryPath, esc, layout, niceDate } from "./html.ts";
 
 export const HUB_URL = "https://hub.shutterhost.com.au/";
 
+/** The Hub page that asks a signed-in visitor to save this place for alerts. */
+export function saveUrl(locationId: string): string {
+  return `${HUB_URL}permits/save/${encodeURIComponent(locationId)}`;
+}
+
 const DRONE_LABEL: Record<DroneState, string> = {
   allowed: "Allowed",
   "allowed-with-conditions": "With conditions",
@@ -211,7 +216,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
     <h2>Last changed</h2>
     <ul class="log"><li><b>${esc(checked ? niceDate(checked) : "Not yet checked")}</b>First checked. <span>No changes recorded yet.</span></li></ul>
   </div>
-  <div class="alert"><h3>Get told when these rules change</h3><p>Rule change alerts are coming for free Shutter Host accounts: save ${esc(name)} and get an email when its rules change.</p><a class="btn" href="${HUB_URL}">Get a free account</a></div>
+  <div class="alert"><h3>Get told when these rules change</h3><p>Save ${esc(name)} with a free Shutter Host account and get an email when its rules change.</p><a class="btn" href="${saveUrl(location.id)}">Save and get alerts</a></div>
 </div></section>
 
 <section class="band pt0"><div class="wrap">
