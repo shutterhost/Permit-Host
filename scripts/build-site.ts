@@ -13,6 +13,7 @@ import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
 import { setAssetVersion } from "../src/site/html.ts";
 import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
+import { renderSearchTemplate, searchIndex } from "../src/site/search.ts";
 import { loadData } from "./load.ts";
 
 const siteUrl = (process.env.SITE_URL ?? "https://permits.shutterhost.com.au").replace(/\/$/, "");
@@ -64,6 +65,9 @@ writeFileSync(
     .join("\n")}\n</urlset>\n`,
 );
 writeFileSync(join(out, "alerts.json"), renderAlerts(data, { siteUrl }));
-writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
+mkdirSync(join(out, "search"), { recursive: true });
+writeFileSync(join(out, "search", "index.html"), renderSearchTemplate({ siteUrl }));
+writeFileSync(join(out, "search-index.json"), `${JSON.stringify(searchIndex(data))}\n`);
+writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /search/\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
 console.log(`Built ${data.locations.size} location pages and ${hubCountries(data).length} country hubs to ${out}/ for ${siteUrl}`);

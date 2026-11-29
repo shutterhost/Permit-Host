@@ -14,14 +14,14 @@ export function saveUrl(locationId: string): string {
   return `${HUB_URL}permits/save/${encodeURIComponent(locationId)}`;
 }
 
-const DRONE_LABEL: Record<DroneState, string> = {
+export const DRONE_LABEL: Record<DroneState, string> = {
   allowed: "Allowed",
   "allowed-with-conditions": "With conditions",
   "permit-needed": "Permit needed",
   banned: "Banned",
 };
 
-const DRONE_CLASS: Record<DroneState, string> = {
+export const DRONE_CLASS: Record<DroneState, string> = {
   allowed: "g",
   "allowed-with-conditions": "b",
   "permit-needed": "a",

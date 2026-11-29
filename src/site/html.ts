@@ -46,6 +46,8 @@ export interface PageMeta {
   /** Path back to the site root from this page, e.g. "../". */
   root: string;
   jsonLd?: unknown[];
+  /** Keep the page out of search engines (the search results page). */
+  noindex?: boolean;
 }
 
 export function layout(meta: PageMeta, body: string): string {
@@ -59,7 +61,7 @@ export function layout(meta: PageMeta, body: string): string {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(meta.title)}</title>
 <meta name="description" content="${esc(meta.description)}">
-<link rel="canonical" href="${esc(meta.canonical)}">
+<link rel="canonical" href="${esc(meta.canonical)}">${meta.noindex ? '\n<meta name="robots" content="noindex">' : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
@@ -73,7 +75,7 @@ ${ld}
     <span class="app-brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8.75 18 5.29M14.81 10.38l6 3.46M14.81 13.62v6.93M12 15.25 6 18.71M9.19 13.62 3.19 10.16M9.19 10.38V3.45"/></svg></span>
     Shutter<span class="text-gradient">Host</span><span class="app-brand-sub">PermitHost</span>
   </a>
-  <a class="toplink" href="https://hub.shutterhost.com.au/">Shutter Host</a>
+  <nav class="toplinks"><a class="toplink" href="${meta.root}search/">Search</a><a class="toplink" href="https://hub.shutterhost.com.au/">Shutter Host</a></nav>
 </div></header>
 <main>
 ${body}

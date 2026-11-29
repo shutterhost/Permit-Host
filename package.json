@@ -11,7 +11,7 @@
     "build": "tsx scripts/build-site.ts",
     "validate": "tsx scripts/validate-data.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts && tsx src/site/site.test.mts",
+    "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts && tsx src/site/site.test.mts && tsx src/site/search.test.mts",
     "start": "node scripts/serve.mjs",
     "sync:tokens": "tsx scripts/sync-tokens.ts",
     "import:maps": "tsx scripts/import-maps.ts"
