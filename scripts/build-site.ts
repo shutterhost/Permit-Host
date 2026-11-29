@@ -1,12 +1,14 @@
 // npm run build: validates data/, then writes the public site to dist/.
 // SITE_URL sets the address used in canonical links and the sitemap.
 
-import { copyFileSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { indexEntries } from "../src/shared/resolve.ts";
 import type { Entry } from "../src/shared/types.ts";
 import { validate } from "../src/shared/validate.ts";
 import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
+import { setAssetVersion } from "../src/site/html.ts";
 import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
 import { loadData } from "./load.ts";
@@ -24,6 +26,13 @@ const data = indexEntries(files.map((f) => f.data as Entry));
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+setAssetVersion(
+  createHash("sha256")
+    .update(readFileSync("src/site/tokens.css"))
+    .update(readFileSync("src/site/styles.css"))
+    .digest("hex")
+    .slice(0, 10),
+);
 copyFileSync("src/site/tokens.css", join(out, "tokens.css"));
 copyFileSync("src/site/styles.css", join(out, "styles.css"));
 writeFileSync(join(out, "index.html"), renderIndex(data, { siteUrl }));
