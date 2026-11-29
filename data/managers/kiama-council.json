@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "kiama-council",
+  "name": "Kiama Municipal Council",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.kiama.nsw.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "location",
+  "id": "bombo-quarry",
+  "name": "Bombo Headland Quarry",
+  "manager": "kiama-council",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "bombo quarry drone",
+    "bombo headland drone",
+    "bombo quarry photography permit",
+    "kiama drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council, which points drone questions to CASA (131 757)"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "yes",
+      "sources": [
+        "filming",
+        "quarry-map"
+      ],
+      "text": "Filming or photography on Council land needs Council approval through its filming application. The quarry is split in two: Council manages Section A (the northern headland) and Sydney Water owns Section B (the southern part, with the treatment works). To film in Council's Section A you first need Sydney Water's permission to cross Section B. Filming only in Section B needs Sydney Water's permission alone (propertyaccess@sydneywater.com.au)."
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "cost": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "An administration fee of $50 may apply if you don't go ahead with an application. Filming fees are set out in Council's application form; they aren't on the filming page."
+    },
+    "leadTime": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "Low and medium impact filming: at least 7 business days before the shoot. High impact filming: at least 15 business days."
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "Read Council's standard and location conditions, complete the Application to Film/Photograph on Council land, add any other forms that apply (a road occupation permit for roads and footpaths), provide a $20 million public liability certificate and a risk assessment, include your Sydney Water permit for the quarry, then pay the fees."
+    },
+    "restrictions": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "Sunrise to sunset only unless Council agrees otherwise, and noisy work only between 7am and 6pm. No damage to trees or vegetation, no firearms, explosives or fires, and no animals or vehicles on the beach. Vehicles stay in parking areas and on access roads, access to private land stays open, and the site must be left clean. Every application is assessed on its merits."
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Kiama Municipal Council, filming (apply to film, standard and specific location conditions)",
+      "url": "https://www.kiama.nsw.gov.au/Business/Filming",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "quarry-map",
+      "title": "Kiama Municipal Council, Bombo Quarry map: Section A and B ownership (PDF linked from the filming page)",
+      "url": "https://www.kiama.nsw.gov.au/Business/Filming",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ]
+}
