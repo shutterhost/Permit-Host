@@ -1,0 +1,37 @@
+{
+  "kind": "manager",
+  "id": "nt-parks",
+  "name": "Parks and Wildlife Commission of the Northern Territory",
+  "jurisdiction": "au-nt",
+  "website": "https://nt.gov.au/parks",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "permit-needed",
+      "sources": [
+        "aircraft",
+        "schedules"
+      ],
+      "text": "It depends on the park. NT parks are split into three schedules: parks where recreational drones need no permit, parks where they need a free operation of aircraft permit (with conditions), and parks where they're not allowed at all. Piloted aircraft and commercial drones need a trade and commerce permit. Commercial and research exemptions are considered individually."
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "aircraft",
+      "title": "NT Government, permits to use aircraft and drones in parks",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "schedules",
+      "title": "NT Parks and Wildlife Commission, drones in parks policy and guidelines: schedules (PDF linked from the aircraft and drones page)",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ]
+}
