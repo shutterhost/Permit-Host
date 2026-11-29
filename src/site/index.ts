@@ -7,6 +7,7 @@ import { DRONE_QUESTION, HOME_PHOTO, credit, img } from "./photos.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 import { searchForm } from "./search.ts";
 import { regionOf } from "./hub.ts";
+import { regionHubs, regionPath } from "./region.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
   const countries = [...data.jurisdictions.values()].filter((j) => j.parent === null);
@@ -21,6 +22,7 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
       // Group by state or region, each a collapsed section (plain <details>,
       // so it opens without scripts). A country with one region shows its
       // places directly.
+      const pages = new Map(regionHubs(data).map((h) => [h.region.name, regionPath(h)]));
       const regions = new Map<string, typeof spots>();
       for (const l of spots) {
         const r = regionOf(data, l, country);
@@ -33,7 +35,7 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
               .sort(([a], [b]) => a.localeCompare(b))
               .map(
                 ([region, list]) =>
-                  `<details class="region"><summary><span>${esc(region)}</span><small>${list.length} ${list.length === 1 ? "place" : "places"}</small></summary><div class="list">${list.map(card).join("")}</div></details>`,
+                  `<details class="region"><summary><span>${esc(region)}</span><small>${list.length} ${list.length === 1 ? "place" : "places"}</small></summary>${pages.has(region) ? `<p class="region-link"><a href="${pages.get(region)}">${esc(region)} on one page, with the rules across it</a></p>` : ""}<div class="list">${list.map(card).join("")}</div></details>`,
               )
               .join("");
       return `<section class="band pt0"><div class="wrap"><h2>${spots.length >= 2 ? `<a href="${countryPath(country.name)}">${esc(country.name)}</a>` : esc(country.name)}</h2>${inner}</div></section>`;

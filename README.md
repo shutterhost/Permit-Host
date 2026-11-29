@@ -29,7 +29,7 @@ data/
   locations/       one file per place
   maps/            park boundary outlines from official data
 src/shared/        types, the validator, and the resolver that reads a location down its chain
-src/site/          the public pages: location pages, the home page, styles
+src/site/          the public pages: location, country, state and region pages, the home page, styles
 scripts/           build, validate, import maps, and the server (serve.mjs, with search.mjs for /search/)
 docs/              PLAN.md (product) and DATA.md (the data format)
 ```

@@ -1,0 +1,248 @@
+{
+  "kind": "location",
+  "id": "mount-taranaki",
+  "name": "Taranaki Maunga / Mount Taranaki",
+  "preposition": "on",
+  "manager": "doc",
+  "jurisdiction": "nz-taranaki",
+  "searchTerms": [
+    "mount taranaki drone",
+    "taranaki maunga drone",
+    "egmont national park drone",
+    "te papa-kura-o-taranaki drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's page for Te Papa-Kura-o-Taranaki (formerly Egmont National Park) says flying a drone without a permit is strictly prohibited (see DOC's rules for all conservation land). On DOC's drone zone map data the park is red for recreational flying (rarely approved) and orange for commercial flying (case by case). The park bylaws in the 2002 plan ban landing, taking off from or hovering an aircraft in the park except in emergencies or with authorisation, and the plan discourages non-essential aircraft use; the plan does not name drones. A new park plan, He Kawa Ora, is being prepared by Te Tōpuni Kōkōrangi under the Taranaki Maunga Collective Redress Act 2025, with a draft due for public notification in mid 2027.",
+      "sources": [
+        "park",
+        "zones",
+        "plan",
+        "plan-page",
+        "consult"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes, and the park plan requires one for on-site filming of a commercial nature.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. The 2002 park plan only permits commercial filming and promotional shoots where they can't be done outside the park, fit the park's natural, cultural and historic values, use access the plan allows, don't get in the way of other visitors, and respect cultural values. Filming likely to offend tangata whenua won't be allowed, advertising shoots are not encouraged, and the park's name shouldn't be used to promote unrelated goods. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only. Drone-only filming goes through DOC's drone permit process.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. No track in the park is on DOC's Hauraki-Waikato-Taranaki conforming tracks schedule, so guiding here needs a full land-based guiding application. The park plan says commercial guiding that fits the park's values may be permitted, and guides must meet national qualification standards and train staff in mountain safety, conservation and cultural perspectives. Free, non-commercial guiding needs no concession. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "hwt-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. One-off guiding processing fee from $930 (one-off categories run $740 to $930); per person guiding fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "fees",
+        "guiding",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "filming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: North Taranaki Visitor Centre, 2879 Egmont Road, northtaranakivc@doc.govt.nz, +64 6 756 0990.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No pets of any kind. The weather changes fast, and rivers aren't always bridged and can flood at any time of year. Parking at the North Egmont road end is limited until December 2026 while a new visitor centre is built, and freedom camping is banned there. The park plan discourages launching hang-gliders and paragliders from the mountain out of respect for tangata whenua. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "park",
+        "north",
+        "plan",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC says Taranaki is venerated and its summit is sacred to the tangata whenua. Under the 2025 settlement legislation Taranaki Maunga is a legal person, part of a wider ancestral landscape called Te Kāhui Tupua, and Te Tōpuni Kōkōrangi is the governance entity that acts as its face and voice. The park plan asks climbers to respect tangata whenua wishes about the summit, including their views on standing on it. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "park",
+        "consult",
+        "plan",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Te Papa-Kura-o-Taranaki",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "north",
+      "title": "DOC, North Egmont area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/north-egmont-area/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan-page",
+      "title": "DOC, Egmont National Park Management Plan page (Te Papa-Kura-o-Taranaki)",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/statutory-plans/statutory-plan-publications/national-park-management/egmont-national-park-management-plan/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Egmont National Park Management Plan 2002",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/egmont/egmont-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "consult",
+      "title": "DOC, He Kawa Ora mō Te Papa-Kura-o-Taranaki (call for comments)",
+      "url": "https://www.doc.govt.nz/get-involved/have-your-say/all-consultations/2026-consultations/he-kawa-ora-mo-te-papa-kura-o-taranaki/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hwt-schedule",
+      "title": "DOC, Hauraki-Waikato-Taranaki region conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/hauraki-waikato-taranaki-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

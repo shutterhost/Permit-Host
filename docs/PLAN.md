@@ -66,10 +66,12 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
 3. Data schema and validator: done (this repo).
 4. First 10 entries: done.
 5. Static site on its own subdomain: started. Location pages and the home page
-   build from the data with FAQ and breadcrumb schema, a sitemap and robots.txt.
-   Maps with park boundaries from official data: done for 40 places. Still to
-   come: land manager and state pages. Search by place, other name, state or
-   land manager: done, run on the server. Deployed on Railway.
+   build from the data with FAQ and breadcrumb schema, a sitemap and
+   robots.txt. Maps with park boundaries from official data: done for 56
+   places. State and region pages (each with two or more places, e.g.
+   /australia/victoria/): done. Still to come: land manager pages. Search by
+   place, other name, state or land manager: done, run on the server. Deployed
+   on Railway.
 6. The remaining 14 locations: 13 done, Piha waiting. Drone hubs: done for
    Australia (/australia/) and New Zealand (/new-zealand/), built from the
    data; Antarctica's location page serves as its hub. Then launch the free site.

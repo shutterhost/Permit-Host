@@ -5,6 +5,7 @@ import { chain, resolve, type Data, type Layer } from "../shared/resolve.ts";
 import type { DroneState, Field, FieldName, Location, PermitAnswer, Source } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
 import { renderMap, type MapFile } from "./maps.ts";
+import { regionHubFor, regionPath } from "./region.ts";
 import { LOCATION_PHOTOS, credit, img } from "./photos.ts";
 
 export const HUB_URL = "https://hub.shutterhost.com.au/";
@@ -146,11 +147,12 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   const hasHub = (j: { id: string; parent: string | null }) =>
     j.parent === null && [...data.locations.values()].filter((l) => chain(data, l).some((e) => e.id === j.id)).length >= 2;
   const crumbs = [
-    ...jurisdictions.map((j) =>
-      j.kind === "jurisdiction" && hasHub(j as { id: string; parent: string | null })
-        ? `<a href="../${countryPath(j.name)}">${esc(j.name)}</a>`
-        : esc(j.name),
-    ),
+    ...jurisdictions.map((j) => {
+      if (j.kind !== "jurisdiction") return esc(j.name);
+      if (hasHub(j as { id: string; parent: string | null })) return `<a href="../${countryPath(j.name)}">${esc(j.name)}</a>`;
+      const page = regionHubFor(data, j.id);
+      return page ? `<a href="../${regionPath(page)}">${esc(j.name)}</a>` : esc(j.name);
+    }),
     esc(manager?.name ?? ""),
     esc(name),
   ].join(" / ");
