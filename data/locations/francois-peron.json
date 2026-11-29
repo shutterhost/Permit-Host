@@ -1,0 +1,236 @@
+{
+  "kind": "location",
+  "id": "francois-peron",
+  "name": "Francois Peron National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "francois peron drone",
+    "francois peron national park drone",
+    "cape peron drone",
+    "shark bay drone",
+    "skipjack point drone",
+    "big lagoon drone",
+    "francois peron photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DBCA publishes no park specific drone rule for Francois Peron, so its statewide rule applies: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or bother other visitors, stay in areas open to the public, respect Aboriginal culture and heritage, and keep clear of burns and emergencies. The waters off Cape Peron are a special purpose zone for watching dolphins and dugongs, so keep the 60 m separation from dolphins, dugongs, whales and other marine mammals. DBCA asks you to contact the Gascoyne Parks and Wildlife Office in Denham on (08) 9948 2226 before each flight. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over beaches, campgrounds, car parks, day use areas, trails or lookouts (so not over the Wanamalu Trail or the Skipjack Point lookouts), nor over known Aboriginal cultural sites without the Malgana Traditional Owners' permission.",
+      "sources": [
+        "drones",
+        "cape-peron",
+        "filming-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. Leave plants, animals, rocks and shells where you find them.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "visitor-guide"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. The park is jointly managed with the Malgana Aboriginal Corporation, so allow extra time for consultation with the joint management body. Filming marine wildlife in the surrounding Shark Bay Marine Park from a boat or in the water needs DBCA staff supervision, organised at least seven days ahead. The filming handbook has no other Francois Peron specific conditions.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators in Francois Peron pay park entry fees, may only take four wheel drive vehicles north of the Peron Homestead (coaches go no further than the Peron Heritage Precinct), must camp only in established campgrounds, must not light wood fires, and must lodge an activity plan with the Shark Bay District office before overnight kayaking or camping trips. Licensed operators wanting to camp should contact the Gascoyne office in Denham rather than booking as ordinary campers.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook",
+        "big-lagoon"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities, such as driving off road or camping outside campgrounds. Anyone organising an event who wants to camp in the park should contact the Gascoyne office in Denham first. No Francois Peron specific wedding rules are published.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "big-lagoon"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people ($3.50 concession), $10 per motorcycle, paid when booking a campsite, at the self registration box at the park entrance, or with a park pass; filming authority holders don't pay entry. Camping is charged per person per night on DBCA's statewide scale ($10, $15 or $20 an adult depending on facilities, $5 a child), paid by card when booking. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each ($8.50 from 1 September 2027). No separate drone fee is published.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "big-lagoon",
+        "camping-fees",
+        "filming",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, longer here because the park is jointly managed and the joint management body is consulted. Send the district your itinerary at least 48 hours before filming, and organise DBCA supervision for marine filming seven days ahead. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks. Campsites book up to 180 days ahead, and peak periods carry stricter cancellation rules.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities",
+        "big-lagoon"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Gascoyne Parks and Wildlife Office, Knight Terrace, Denham, (08) 9948 2226 or denham@dbca.wa.gov.au. Campsites at Big Lagoon, Bottle Bay, Gregories, South Gregories and Herald Bight are booked online through Explore Parks WA only. Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "visitor-guide",
+        "big-lagoon",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Past the Peron Heritage Precinct you need a high clearance four wheel drive with low range: the tracks are single lane soft sand, all wheel drives aren't suitable, and caravans, large trailers and low clearance vehicles can't use them (single axle camper trailers and dinghies only). Drop tyres to 20 psi or less at the tyre station, keep four wheel drive engaged, stay on marked tracks, give way to oncoming traffic, and take care on the claypans (birridas), which bog when wet. Unlicensed off road vehicles such as quad bikes aren't allowed. No fires of any kind, heat beads included, no pets (1080 baits are laid), and no firearms or fireworks. There's no water, food or fuel in the park and little phone coverage. Swimming isn't recommended at Cape Peron because of strong currents, and stonefish are common on the reefs. Set netting, spearfishing and jet skiing aren't allowed off Cape Peron, there's no fishing in the Big Lagoon sanctuary zone, and generators at Big Lagoon only 8 am to 9 pm. Commercial work needs $10 million public liability.",
+      "sources": [
+        "visitor-guide",
+        "park",
+        "cape-peron",
+        "big-lagoon",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Malgana people as the Traditional Owners, and the park is jointly managed with the Malgana Aboriginal Corporation. Malgana speakers have lived on the central Shark Bay country, Peron Peninsula included, for about 25,000 years: Wulyibidi is the Malgana name for the peninsula, and the cormorants that crowd the water near the start of the Wanamalu Trail are wanamalu to Malgana people. DBCA acknowledges the Malgana, Nanda and Yinggarda peoples across the wider Shark Bay World Heritage Area. No park specific photography protocol is published, so DBCA's statewide rules apply: cultural content needs the written consent of the relevant Native Title group or Traditional Owners, commercial drones mustn't fly over or film known Aboriginal cultural sites without their permission, and commercial photography on registered Aboriginal sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "world-heritage",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "howToApply",
+      "text": "The October 2024 visitor guide gives the Gascoyne office as 63 Knight Terrace, Denham, while the April 2026 filming handbook gives 61 Knight Terrace. The phone number, (08) 9948 2226, is the same in both.",
+      "sources": [
+        "visitor-guide",
+        "filming-handbook"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Francois Peron National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/francois-peron-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cape-peron",
+      "title": "Explore Parks WA, Cape Peron",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/cape-peron-francois-peron",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "big-lagoon",
+      "title": "Explore Parks WA, Big Lagoon Campground",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/big-lagoon-campground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Francois Peron National Park (Wulyibidi) visitor guide, October 2024 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/5516/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping-fees",
+      "title": "Explore Parks WA, camping fees",
+      "url": "https://exploreparks.dbca.wa.gov.au/camping-fees",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "world-heritage",
+      "title": "DBCA, Shark Bay World Heritage Area",
+      "url": "https://www.dbca.wa.gov.au/management/world-heritage-areas/shark-bay-world-heritage-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 9 Midwest Region and section 18 contacts",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 12.7 Francois Peron National Park",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

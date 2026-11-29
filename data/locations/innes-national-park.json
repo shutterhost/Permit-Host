@@ -1,0 +1,189 @@
+{
+  "kind": "location",
+  "id": "innes-national-park",
+  "name": "Dhilba Guuranda-Innes National Park",
+  "preposition": "in",
+  "manager": "national-parks-sa",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "innes national park drone",
+    "dhilba guuranda innes drone",
+    "inneston drone",
+    "pondalowie bay drone",
+    "yorke peninsula national park drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Flying a drone over any SA national park, conservation park or other reserve without a permit is an offence, and permits are only considered for scientific research and commercial filming. So there is no recreational flying in Dhilba Guuranda-Innes National Park, Inneston, Pondalowie Bay and Cape Spencer included. A commercial drone shoot is applied for as part of the filming permit. The park and nearby Althorpe Island Conservation Park are also covered by a CASA approved Special Procedure and Fly Neighbourly Advice setting minimum heights and offsets for all aircraft and drone pilots, and there are extra rules for drones near whales, dolphins and seals, all of which are seen off this coast.",
+      "sources": [
+        "drones",
+        "dew-filming",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for amateur filming or photography in SA's national parks.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed when the shoot is meant to promote a product or service or make money. It is issued as a Commercial Filming Agreement or Photography Permit under the National Parks and Wildlife Act 1972, and the commercial filming guidelines must be followed. Innes has no park specific form, so use the one-off projects application. The park is co-managed with the Narungga, which can make processing take longer. News media go through the DEW media team instead.",
+      "sources": [
+        "filming",
+        "dew-filming",
+        "co-management"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running tours, instructional or educational courses or other activities for a fee in SA's parks needs a Commercial Tour Operator licence, from two months to five years. Three and five year licences need tourism accreditation. Applicants need $10 million public liability and send their current promotional material. Photography workshops aren't named specifically, so confirm with DEW.",
+      "sources": [
+        "cto",
+        "cto-licensed",
+        "cto-costs"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings are among the events that may need an event agreement, for example if there is a paid service, structures, or floral arrangements brought in. Dhilba Guuranda-Innes is co-managed, so extra approvals may be needed and you should apply at least 12 weeks ahead. Exclusive use of a site needs a separate booking. Commercial photography at an event needs a filming and photography permit.",
+      "sources": [
+        "events",
+        "co-management"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Vehicle entry $14.40 per vehicle, paid before you enter; accommodation from $27.50 a night. Commercial Tour Operator licence for 1 April 2026 to 30 March 2027 (GST exempt): 2 months $304, 1 year $434, 3 years $1045, 5 years $1654. From 1 April 2027: $310, $443, $1065 and $1687. Tour operators also pay visitor use fees per guest, per park, per day. Filming applications sent less than 14 days ahead attract late fees. Events may pay entry or hire fees and a bond. The filming permit fee itself is not stated on the pages read.",
+      "sources": [
+        "park",
+        "cto-costs",
+        "dew-filming",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 21 days is recommended, under 14 days attracts late fees, and co-managed parks like this one can take longer, so make contact early. Events and weddings: at least 12 weeks, as a co-managed park. Inneston accommodation books up to 12 months ahead. Commercial Tour Operator licence: not stated.",
+      "sources": [
+        "dew-filming",
+        "events",
+        "park"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including drones: the one-off projects filming and photography application form on the DEW filming page, emailed to DEW.CTOandFilming@sa.gov.au (enquiries (08) 8204 9060). Tours: the operator application form, insurance and promotional material to the same address. Events and weddings: the event agreement application form, DEW.ParksLicensingandEvents@sa.gov.au. Park visitor information centre (open daily, 10 am to 3 pm): (08) 8854 3200, DEWInnesNationalPark@sa.gov.au. Yorke and Mid North office: (08) 8841 3400.",
+      "sources": [
+        "dew-filming",
+        "filming",
+        "cto-licensed",
+        "events",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs. Aircraft can't land or take off in the park. The park closes on Catastrophic Fire Danger days and may close on Extreme ones. Wood and solid fuel fires are banned from 1 November 2026 to 24 March 2027, and gas fires on Total Fire Ban days; never collect firewood. No generators (except where permitted), chainsaws or firearms, no feeding animals and no bins, so take rubbish out. Stay on trails, watch for unstable ruins at Inneston, and respect geological and heritage sites (the living stromatolites included). Hooded plovers nest on the beaches. There are no lifeguards, and climbing or fishing off the rocks at Browns Beach is not recommended. No fishing in the Chinaman's Hat Sanctuary Zone except the shore line fishing exemption on Chinaman's Beach. Current alerts warn of kangaroo ticks and high feral bee activity. A filming application has to show it won't affect the park or other visitors, and permits can carry special conditions.",
+      "sources": [
+        "park",
+        "drones",
+        "dew-filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Narungga people have lived on Yorke Peninsula for many thousands of years; the Dilpa clan's country is the south of the peninsula. Since 2020 the park has been run by a co-management board with the Narungga Nations Aboriginal Corporation, and it was renamed Dhilba Guuranda-Innes National Park at the same time. Barndalawi (Pondalowie Bay) is marked as a women's site at its Narungga sculpture. Where cultural protocols such as restricted access are promoted, visitors are asked to respect them; elsewhere, touch or remove nothing. Co-managed parks take longer to process filming and events. No photography specific cultural guideline is stated on the pages read.",
+      "sources": [
+        "park",
+        "co-management",
+        "dew-filming",
+        "events"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "NPWS SA, Dhilba Guuranda-Innes National Park",
+      "url": "https://www.parks.sa.gov.au/parks/dhilba-guuranda-innes-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "co-management",
+      "title": "SA Department for Environment and Water, national park co-management boards and committees",
+      "url": "https://www.environment.sa.gov.au/about-us/boards-and-committees/park-co-management",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "NPWS SA, drones and aircraft",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/drones-and-aircraft",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NPWS SA, photography and filming permits",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/photography-and-filming-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dew-filming",
+      "title": "SA Department for Environment and Water, filming and photography in national parks and reserves",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto",
+      "title": "NPWS SA, commercial tour operators",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-licensed",
+      "title": "NPWS SA, becoming a licensed operator",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/becoming-a-licensed-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-costs",
+      "title": "NPWS SA, commercial tour operator licence costs",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/licence-costs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "SA Department for Environment and Water, event agreements",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/event-agreements",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

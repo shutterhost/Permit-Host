@@ -1,0 +1,242 @@
+{
+  "kind": "location",
+  "id": "leeuwin-naturaliste",
+  "name": "Leeuwin-Naturaliste National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "leeuwin naturaliste drone",
+    "leeuwin naturaliste national park drone",
+    "canal rocks drone",
+    "sugarloaf rock drone",
+    "cape naturaliste drone",
+    "sugarloaf rock photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DBCA publishes no drone rule of its own for Leeuwin-Naturaliste National Park, so its statewide rule applies at Canal Rocks, Sugarloaf Rock and Cape Naturaliste: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or bother other visitors, keep 60 m from whales, dolphins and seals (whales pass close to shore from May to November), stay in areas open to the public, respect Aboriginal heritage and keep clear of burns and emergencies. DBCA asks you to call the Blackwood District office on (08) 9752 5555 before each flight. Sugarloaf Rock is a nesting haven for seabirds such as the red-tailed tropicbird, which DBCA says are highly sensitive to disturbance, so give it a wide berth. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over beaches, car parks, trails, lookouts or other recreation sites, nor over known Aboriginal cultural sites without the Traditional Owners' permission. That rules out flying over the lookouts and car parks at all three spots on a commercial job.",
+      "sources": [
+        "drones",
+        "sugarloaf",
+        "visitor-guide",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. Nature photography is one of the park's listed activities. Entry to the park is free, but the Cape Naturaliste Lighthouse precinct charges its own admission (the walk trails around the cape are free).",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "cape-naturaliste"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. The filming handbook sets no Leeuwin-Naturaliste specific conditions, but shoots on the Cape to Cape Track (which runs from Cape Naturaliste past Sugarloaf Rock and Canal Rocks) must reach it on foot except where it crosses public roads, keep vehicles on formed roads, obey closure signs, keep groups to 17 people and use fuel stoves only. The Cape Naturaliste Lighthouse precinct is leased and run separately (bookings through the Capes Foundation), so ask them about shooting inside it.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "management-plan",
+        "cape-naturaliste"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. In this park, operators running abseiling, rock climbing or caving must follow the Leeuwin-Naturaliste cave and abseil permit system, book through Calgardup Cave, and apply to the Blackwood District at least a week ahead to use any cliff face other than Wilyabrup. Commercial climbing and abseiling also needs a commercial activity licence.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook",
+        "management-plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. The park's management plan assesses special events case by case, requires anything built for the day to be removed afterwards, and requires a commercial operations licence for any event run as a business. No Leeuwin-Naturaliste specific wedding sites are published.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "management-plan"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry is free. Camping fees apply at every campground (booked through Park Stay WA). Calgardup and Giants caves: $19 an adult, $9.50 a child; cave permit fee $6.50 a person per half day. Cape Naturaliste Lighthouse admission is set by the Capes Foundation. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Leeuwin-Naturaliste isn't on DBCA's list of parks that charge the per passenger tour entry fee. No separate drone fee is published.",
+      "sources": [
+        "park",
+        "camping-guide",
+        "licensing",
+        "cape-naturaliste",
+        "filming",
+        "filming-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Blackwood District your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Licensed operators wanting a cliff face other than Wilyabrup: at least one week. Non commercial events: at least eight weeks. Campgrounds must be booked before you arrive and book out fast in school and public holidays.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "operator-handbook",
+        "activities",
+        "visitor-guide"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Parks and Wildlife Service Blackwood District, 14 Queen Street, Busselton, (08) 9752 5555, blackwood@dbca.wa.gov.au. Cave and abseil bookings: Calgardup Cave, (08) 9757 7422. Cape Naturaliste Lighthouse: Capes Foundation, 08 9757 7411. Campsites through Park Stay WA (parkstay.dbca.wa.gov.au). Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "visitor-guide",
+        "operator-handbook",
+        "cape-naturaliste",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other pets: 1080 fox baits are laid through the park. No feeding wildlife, collecting firewood, plants, animals or artefacts, camping outside campgrounds or firearms. Campfires only in campground fire rings and never in the summer prohibited season. Don't try to cross to Sugarloaf Rock: the terrain is hazardous and the nesting seabirds are easily disturbed. Take extreme care near cliff edges, especially when fishing. Keep to marked tracks, since other tracks are for management only and spread weeds and disease. Generators aren't allowed at Conto, Point Road, Jarrahdene or Boranup campgrounds. Recreational abseilers and organised groups at designated sites need a permit under the cave and abseil system; recreational rock climbers don't. Licensed shoots: $10 million public liability, and the Cape to Cape Track conditions (on foot, groups of 17 at most, fuel stoves only).",
+      "sources": [
+        "park",
+        "sugarloaf",
+        "visitor-guide",
+        "camping-guide",
+        "operator-handbook",
+        "management-plan",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Explore Parks WA names the Wardandi people as the Traditional Owners of the park; DBCA's Parks of the Capes guide names the Wadandi (Saltwater) peoples and asks visitors to respect Boodja (Country) and tread carefully. The management plan describes the area as Wardandi and Pibbelmen country, two of the Noongar language groups, with 38 registered and 16 interim Aboriginal sites in the planning area, including burial, ceremonial, mythological and painting sites, and many more along the coast. Ellensbrook (Mokidup) is a registered Aboriginal site, and the Aboriginal name for Canal Rocks is Winjee Sam. DBCA's statewide rules apply: Aboriginal cultural content needs the written consent of the relevant Native Title group or Traditional Owners, commercial drones mustn't fly over or film known cultural sites without their permission, and commercial photography on registered sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "canal-rocks",
+        "visitor-guide",
+        "management-plan",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Leeuwin-Naturaliste National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/leeuwin-naturaliste-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "canal-rocks",
+      "title": "Explore Parks WA, Canal Rocks",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/canal-rocks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "sugarloaf",
+      "title": "Explore Parks WA, Sugarloaf Rock",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/sugarloaf-rock",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cape-naturaliste",
+      "title": "Explore Parks WA, Cape Naturaliste Lighthouse",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/cape-naturaliste-lighthouse",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Parks of the Capes visitor guide, June 2026 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/6631/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping-guide",
+      "title": "DBCA, camping in the Blackwood District (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/6630/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "management-plan",
+      "title": "DBCA, Leeuwin-Naturaliste capes area parks and reserves management plan 81, 2015 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/1259/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 17 Cape to Cape Track and section 18 contacts",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), sections 7.13 and 15.3",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "kind": "location",
+  "id": "great-otway",
+  "name": "Great Otway National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "great otway national park drone",
+    "otways drone",
+    "hopetoun falls drone",
+    "triplet falls drone",
+    "great otway photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed anywhere on Parks Victoria land, which takes in Hopetoun Falls and Triplet Falls, and the park's management plan says recreational aircraft can't take off or land in the park (hang gliders and paragliders aside, at designated launch sites). Drone filming is only possible if a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map. Since 1 July 2026 the Great Ocean Road Coast and Parks Authority has run parts of the park, and its rules for those parts aren't covered here, so check who manages a coastal spot (around Cape Otway, for example) before you plan a flight.",
+      "sources": [
+        "filming",
+        "media",
+        "plan",
+        "park",
+        "handover"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video. The park's management plan says the same for amateur photographers.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. The management plan says all filming and photography done as a trade or business in the park goes through the permit system.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. The management plan says every commercial tour operator in the park needs a tour operator licence.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming, applied for at least 8 weeks ahead. The fee schedule names one Great Otway wedding site, Point Addis; it doesn't say whether Point Addis is still Parks Victoria land since the handover to the Great Ocean Road Coast and Parks Authority.",
+      "sources": [
+        "weddings",
+        "fee-schedule",
+        "handover"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. Weddings: $444.30 for ceremony and photography at Point Addis; other sites fall under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating, and the rating of Hopetoun Falls or Triplet Falls isn't stated. Tour operator licence from $435.40 a year plus use fees. An entry fee applies at Cape Otway Lightstation, which runs as a business.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "guide-apollo-bay"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Park enquiries: 13 19 63. For parts of the park the Great Ocean Road Coast and Parks Authority now runs, ask the authority.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park",
+        "handover"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Parks Victoria and the Great Ocean Road Coast and Parks Authority manage different parts of the park; Hopetoun Falls and Triplet Falls are listed as Parks Victoria sites, while Melba Gully moved to the authority on 1 July 2026. Wye Road is closed until further notice after storm and flood damage, and the Jamieson, Curtis and Godfrey tracks, Kennet Road and the Kennet-Wye Jeep Track stay closed after the January flash flood. The Hopetoun Falls walk is steep, with slippery rocks and unstable cliffs, and the Triplet Falls walk runs on elevated walkways where you should stay on the path. No dogs, fires, camping, horses or bikes at either walk, and no generators at Hopetoun Falls. The park closes on Catastrophic fire danger days. Feeding wildlife is an offence, and all plants, animals, natural features and cultural sites are protected.",
+      "sources": [
+        "park",
+        "handover",
+        "hopetoun",
+        "triplet",
+        "guide-overview",
+        "guide-apollo-bay"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes the Otways waterfalls as being on the lands of the Wadawurrung and Eastern Maar Peoples, and the management plan describes the park as Country of the Gadubanud, Wathaurong, Gulidjan and Kirrae Whurrong people. Over 100 Aboriginal archaeological sites are registered in the park and the neighbouring forest park, including shell middens, burial sites and scar trees (middens are especially common along the coast), and it is an offence to damage or interfere with an Aboriginal place or object. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "waterfalls",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Great Otway National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "handover",
+      "title": "Parks Victoria, changes to park management along the Great Ocean Road (June 2026)",
+      "url": "https://www.parks.vic.gov.au/news/2026/06/11/00/43/Changes-to-park-management-along-the-Great-Ocean-Road",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hopetoun",
+      "title": "Parks Victoria, Hopetoun Falls Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/hopetoun-falls-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "triplet",
+      "title": "Parks Victoria, Triplet Falls Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/triplet-falls-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "waterfalls",
+      "title": "Parks Victoria, best waterfalls along the Great Ocean Road",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/great-otway-national-park/best-waterfalls-along-the-great-ocean-road",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide-overview",
+      "title": "Parks Victoria, Great Otway National Park visitor guide overview (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/great-otway-national-park/greatotwaynpoverviewvisitorguide_v01.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide-apollo-bay",
+      "title": "Parks Victoria, Great Otway National Park Apollo Bay, Cape Otway and surrounds visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/great-otway-national-park/greatotwaynp-apollobaycapeotwayvisitorguide_v01.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Great Otway National Park and Otway Forest Park Management Plan 2009 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/great-otway-national-park---management-plan---2009.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

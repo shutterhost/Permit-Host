@@ -1,0 +1,268 @@
+{
+  "kind": "location",
+  "id": "maria-island",
+  "name": "Maria Island",
+  "preposition": "on",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "maria island drone",
+    "maria island national park drone",
+    "painted cliffs drone",
+    "darlington maria island drone",
+    "maria island photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Maria Island National Park, the Painted Cliffs and Darlington included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). PWS cites disturbance to wildlife, especially eagles, other raptors and shorebirds, and the island has wedge-tailed eagles, hooded plovers, oystercatchers and terns. Drones can only be authorised for commercial filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones. Private pilots also need PWS authority before landing a plane on the Darlington airstrip.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. Keep at least 2 m from the wombats, Cape Barren geese, kangaroos and other wildlife, and don't feed them, however tame they seem.",
+      "sources": [
+        "filming",
+        "faq",
+        "park",
+        "wildlife"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. A licence doesn't get you to the island: you still need a ferry booking and a parks pass.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "park"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need an activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. School groups wanting to camp at Darlington contact the Maria Island Gateway first. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "camping"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Maria Island National Park is one of PWS's listed wedding locations. Book through PWS, up to 12 months and at least 4 weeks ahead. Some sites limit guest numbers, every guest needs a parks pass (and a ferry seat), and marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "park",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. A parks pass is needed to enter, including if you arrive by your own boat or plane. Darlington camping $18 a night per site (up to 6 people). Penitentiary rooms $95 a night (rooms 1 to 9, six bunks) or $150 (room 10, 14 bunks). Ferry fares are set by the ferry operator, and bikes on the ferry cost extra. Drone application fee not stated.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings",
+        "park",
+        "camping",
+        "penitentiary"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks. Authority to land a private plane at Darlington at least 14 days. The Penitentiary books up to 6 months ahead, and ferry bookings are essential.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings",
+        "park",
+        "penitentiary"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office. Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism: 03 6169 9015. Local questions and aircraft landing authority: Maria Island Gateway, corner Charles Street and Esplanade West, Triabunna, 03 6123 4040, MariaIslandEnquiries@parks.tas.gov.au (open daily, 7.45 am to 3.30 pm from September to April, 9 am to 3.30 pm from May to August). Darlington campsites book online; the Penitentiary through PWS online or the Sheffield Visitor Information Centre (svic@kentish.tas.gov.au, 03 6491 1179). The ferry from Triabunna is booked through Encounter Maria Island.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park",
+        "penitentiary"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "There's no vehicle access: get around on foot or by bike, and bikes may only use formed roads, not beaches or walking tracks. The Painted Cliffs can only be reached along the rock platform, safest within two hours of low tide and in calm seas; there's no access from the clifftop, the cliffs are unstable and can't be climbed, and falling rock is a hazard, so keep your distance. Keep 2 m from all wildlife and don't feed it. There are no shops or bins: bring your own food, treat all water before drinking, and take every bit of rubbish home. No smoking in the accommodation precincts. Campfires only in designated fireplaces, and a seasonal campfire ban has covered Maria Island since 26 October 2026. Construction works with heavy machinery around Darlington run in stages from late December 2026 to April 2027, and the Darlington showers are closed. No pets (guide dogs allowed). Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks and beaches only, no temporary sets, no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "painted-cliffs",
+        "wildlife",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Aboriginal people made regular canoe crossings to the island, which they knew as wukaluwikiwayna. It lies in the homelands of the Oyster Bay nation, occupied for more than 35,000 years, and the Tasmanian Aboriginal people of Maria Island were known as the Puthikwilayti; today's Aboriginal community keeps a continuing connection to it. Darlington Probation Station is the most intact convict probation station in Australia and was World Heritage listed in 2010 as part of the Australian Convict Sites, so treat its buildings and ruins with care. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval before they're filmed.",
+      "sources": [
+        "park",
+        "darlington",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Maria Island National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "painted-cliffs",
+      "title": "PWS Tasmania, Painted Cliffs",
+      "url": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park/painted-cliffs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "darlington",
+      "title": "PWS Tasmania, Darlington Township Walk",
+      "url": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park/darlington-township-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Maria Island camping, Darlington",
+      "url": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park/maria-island-camping-darlington",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "penitentiary",
+      "title": "PWS Tasmania, Maria Island Penitentiary accommodation",
+      "url": "https://parks.tas.gov.au/explore-our-parks/maria-island-national-park/maria-island-penitentiary-accommodation",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wildlife",
+      "title": "PWS Tasmania, caring for wildlife",
+      "url": "https://parks.tas.gov.au/discovery-and-learning/wildlife/caring-for-wildlife",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

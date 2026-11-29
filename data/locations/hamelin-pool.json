@@ -1,0 +1,232 @@
+{
+  "kind": "location",
+  "id": "hamelin-pool",
+  "name": "Hamelin Pool Marine Nature Reserve",
+  "preposition": "at",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "hamelin pool drone",
+    "stromatolites drone",
+    "hamelin pool stromatolites drone",
+    "shark bay stromatolites drone",
+    "hamelin pool boardwalk",
+    "hamelin pool photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational flying needs no DBCA approval. DBCA's boardwalk project page says drones over the stromatolites must be flown under CASA's rules and kept within your visual line of sight, and that you must not go into the water to retrieve a drone under any circumstances. DBCA's statewide rule also applies: 30 m from people and never over them, don't disturb wildlife or other visitors, stay in areas open to the public, respect Aboriginal culture and heritage, keep clear of burns and emergencies, and contact the Gascoyne Parks and Wildlife Office in Denham on (08) 9948 2226 before each flight. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over beaches, trails, lookouts, car parks or other recreation sites, nor over known Aboriginal cultural sites without the Malgana Traditional Owners' permission.",
+      "sources": [
+        "boardwalk-project",
+        "drones",
+        "filming-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. At Hamelin Pool that means photographing from above the high water mark: walking on the beach below it isn't allowed. While the boardwalk is closed, DBCA suggests viewing from the temporary fence at low tide, with binoculars.",
+      "sources": [
+        "filming-handbook",
+        "park",
+        "boardwalk-project"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority, and the filming conditions for Hamelin Pool are strict. You need a delegate's approval to go onto the shoreline or film in the water, must book a briefing with DBCA's Shark Bay District before working around the stromatolites and microbial mats, may film the stromatolites only from the Flagpole Landing boardwalk near the old Telegraph Station, may film in the water only with DBCA staff supervision, and must never walk, swim, dive, snorkel or boat over the stromatolites or mats, or within 300 m of the shore.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Under the operator handbook, licensed operators may enter the reserve only on the boardwalk from the historic Telegraph Station; it also says the Shark Bay District may allow tours that snorkel around the stromatolites at approved entry points, by approval from the district.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Hamelin Pool specific wedding rules are published, and any wedding photos are bound by the same shoreline rules as everyone else.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "park"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Entry to the reserve is free, and it isn't on DBCA's list of parks that charge commercial tour passengers entry. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour ($71.50 outside standard hours), which applies to in-water filming here. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. No separate drone fee is published.",
+      "sources": [
+        "park",
+        "filming",
+        "filming-handbook",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, organise DBCA supervision at least seven days before any filming in the reserve's waters, book the Shark Bay District briefing before you start, and send the district your itinerary at least 48 hours ahead. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Gascoyne District (Shark Bay) office, 61 Knight Terrace, Denham, (08) 9948 2226, denham@dbca.wa.gov.au or sharkbayenquiries@dbca.wa.gov.au. Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "boardwalk-project",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The stromatolite viewing boardwalk has been closed since Cyclone Seroja damaged it in April 2021. A 260 m replacement is being built: work began on 26 July 2026 and is expected to take about 11 months. The Boolagoorda Trail (1.4 km loop from the Telegraph Station, past the shell block quarry) stays open. To protect the stromatolites and microbial mats, which can take hundreds of years to recover, don't walk on the beach below the high water mark, don't anchor or run boats ashore over them, and no fishing anywhere in the reserve. Access is controlled by barriers and patrolled by DBCA staff. No pets, no bush camping (food, information and camping are available at the neighbouring Hamelin Pool Telegraph Station and Hamelin Pool Pastoral Station), and no toilets at the stromatolite car park (the nearest is at the caravan park, about 500 m away). Commercial work needs $10 million public liability.",
+      "sources": [
+        "park",
+        "stromatolites",
+        "boardwalk-project",
+        "marine-guide",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Malgana people as the Traditional Owners of Hamelin Pool Marine Nature Reserve, and most of Shark Bay's waters are Malgana Sea Country. More than 80 shell middens are recorded across the Shark Bay marine reserves. DBCA acknowledges the Malgana, Nanda and Yinggarda peoples across the wider World Heritage Area. No reserve specific photography protocol is published, so DBCA's statewide rules apply: cultural content needs the written consent of the relevant Native Title group or Traditional Owners, commercial drones mustn't fly over or film known Aboriginal cultural sites without their permission, and commercial photography on registered Aboriginal sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "marine-guide",
+        "world-heritage",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The reserve page and the Shark Bay marine reserves guide say boating, swimming, diving and snorkelling are banned over the stromatolites and within 300 m of the shore, but the stromatolites page and the boardwalk update say swimming and snorkelling aren't allowed anywhere in the reserve. The operator handbook says the Shark Bay District may allow snorkelling tours at approved entry points. Confirm with the Gascoyne office before going in the water.",
+      "sources": [
+        "park",
+        "marine-guide",
+        "stromatolites",
+        "operator-handbook"
+      ]
+    },
+    {
+      "field": "commercial",
+      "text": "The April 2026 filming handbook says commercial stromatolite filming may only happen from the Flagpole Landing boardwalk, and the operator handbook says licensed operators may only enter on the boardwalk, but DBCA's reserve and project pages say that boardwalk is closed until a replacement is finished. Confirm with the Gascoyne office where licensed shoots and tours can go in the meantime.",
+      "sources": [
+        "filming-handbook",
+        "operator-handbook",
+        "park",
+        "boardwalk-project"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Hamelin Pool Marine Nature Reserve",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/hamelin-pool-marine-nature-reserve",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "stromatolites",
+      "title": "Explore Parks WA, Hamelin Pool Stromatolites",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/hamelin-pool-stromatolites",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "boardwalk-project",
+      "title": "DBCA, Hamelin Pool Boardwalk Project",
+      "url": "https://www.dbca.wa.gov.au/management/park-and-infrastructure-projects/hamelin-pool-boardwalk-project",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "marine-guide",
+      "title": "DBCA, Shark Bay marine reserves visitor guide, September 2024 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/3317/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "world-heritage",
+      "title": "DBCA, Shark Bay World Heritage Area",
+      "url": "https://www.dbca.wa.gov.au/management/world-heritage-areas/shark-bay-world-heritage-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 9.4 Hamelin Pool Marine Nature Reserve",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 12.3 Hamelin Pool Marine Nature Reserve",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

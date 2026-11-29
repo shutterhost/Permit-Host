@@ -1,0 +1,271 @@
+{
+  "kind": "location",
+  "id": "kaikoura-peninsula",
+  "name": "Kaikōura Peninsula",
+  "preposition": "on the",
+  "manager": "doc",
+  "jurisdiction": "nz-canterbury",
+  "searchTerms": [
+    "kaikoura peninsula drone",
+    "point kean drone",
+    "kaikoura seal colony drone",
+    "kaikoura peninsula walkway photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Every drone needs a DOC permit to take off, land or hover on the conservation land here, recreational or commercial. DOC's walkway pages don't mention drones. On DOC's drone zone map data, Kean Point Scenic Reserve (Point Kean) and the Kaikōura Peninsula scenic reserves along the clifftop are green for recreational and commercial flying, while the Kaikōura Peninsula conservation area is orange (case by case). A green recreational permit is approved online at once. DOC's conditions matter at the seal colony: stay 150 m horizontally from seals, take off at least 100 m from any seal on shore, never hover over one, keep 50 m from birds and don't fly over nesting birds, and keep away from car parks such as Point Kean's. Parts of the walkway cross private land, which DOC's permit doesn't cover.",
+      "sources": [
+        "drones",
+        "zones",
+        "drones-rec",
+        "drones-com",
+        "drones-cond",
+        "walk",
+        "know"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming and photography for commercial purposes. Keep your distance from seals and nesting birds (see Restrictions).",
+      "sources": [
+        "filming",
+        "walk"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for commercial filming or still photography on public conservation land. One-off concessions run up to 3 months, have only minor effects and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "process"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Kaikōura Peninsula Walkway is not on DOC's Northern or Eastern South Island conforming tracks schedules, so guiding there needs a full land-based guiding application rather than a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "nsi-schedule",
+        "esi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Drones: green zone recreational permit $180, valid a year; green zone commercial from $180; orange zone from $2,450. Commercial drone permits add a $360 management fee and, for photography or filming, $250 a half day or $500 a full day. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "fees",
+        "drones-rec",
+        "drones-com",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Green zone recreational drone permits are issued online straight away; green zone commercial permits take 5 working days; orange zone applications vary. One-off concessions are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months.",
+      "sources": [
+        "drones-rec",
+        "drones-com",
+        "process",
+        "processing"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Recreational drones in green zones: apply online through DOC's recreational drone page. Commercial green zone, orange zone, filming and guiding: email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form or the right drone form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Local contact: DOC Kaikōura Base, renwick@doc.govt.nz, 0800 275 362 (call ahead, the office isn't open to the public).",
+      "sources": [
+        "drones-rec",
+        "drones-com",
+        "filming",
+        "guiding",
+        "process",
+        "base"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Seals at Point Kean: most in the car park are males, which can turn aggressive and bite, and the rock platforms hold females and pups, so stay at least 20 m from any seal. Disturbing a seal is an offence under the Marine Mammals Protection Act 1978. The clifftop has unfenced edges: keep to the formed track, don't descend the cliffs on unformed tracks, and don't climb the Sugarloaf. Large bird colonies, including the South Island's biggest red-billed gull colony and a fenced Hutton's shearwater colony, are most easily disturbed in the summer breeding season. High tide can cut off the shoreline. No fires on the walkway, shoreline or the Point Kean and South Bay car parks, no mountain bikes, and dogs only on set sections (not in the Point Kean car park or on the tidal platforms). Parts of the walkway cross private farmland. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "walk",
+        "know",
+        "seals",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC's heritage page says the peninsula holds over 800 years of Māori tradition, with at least fourteen pā sites, and that Ngāi Tahu today are based at Takahanga Marae in the township. The name Kaikōura recalls Tama ki te Raki eating crayfish here. The walkway is a Tohu Whenua heritage site, and a powhenua archway marks the South Bay entrance. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "heritage",
+        "walk",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "walk",
+      "title": "DOC, Kaikōura Peninsula Walkway",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "know",
+      "title": "DOC, Kaikōura Peninsula Walkway, know before you go",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/know-before-you-go/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "heritage",
+      "title": "DOC, Kaikōura Peninsula Walkway, heritage",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/heritage/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "seals",
+      "title": "DOC, what to do if you find a fur seal",
+      "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/what-to-do/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "base",
+      "title": "DOC, Kaikōura Base contact details",
+      "url": "https://www.doc.govt.nz/footer-links/contact-us/office-by-name/south-island/kaikoura-base/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nsi-schedule",
+      "title": "DOC, Northern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "esi-schedule",
+      "title": "DOC, Eastern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/eastern-south-island-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "DOC, drone use on conservation land",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "kind": "location",
+  "id": "west-head",
+  "name": "West Head Lookout",
+  "preposition": "at",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "west head drone",
+    "west head lookout drone",
+    "ku-ring-gai chase drone",
+    "red hands cave photography",
+    "west head photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones are banned in Ku-ring-gai Chase National Park, which takes in West Head, the lookout and the walks around it. CASA's rules for flying near airports and helicopter landing sites can apply on top. Commercial drone use can still be approved through a filming application. Anyone flying with approval over Broken Bay or Pittwater must keep the drone more than 100 metres above and away from any marine mammal, in every direction, or risk a fine.",
+      "sources": [
+        "visitor-info",
+        "drones-policy"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval needed for anything commercial, including monetised influencer content, student films and stock uploads; the park's visitor info says commercial filming or photography is prohibited without prior consent. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50. Any commercial drone use is low impact or above.",
+      "sources": [
+        "filming",
+        "more-info",
+        "visitor-info"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Photography workshops aren't named specifically, so confirm with NPWS. Operators need $10 million public liability and complete an Aboriginal cultural awareness module, and an operator using images of Aboriginal sites in promotion must make sure that is culturally appropriate. Under the park's plan of management, any organised group of 40 or more needs prior written approval from the park office.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook",
+        "visitor-info"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office at least 15 days ahead, up to 12 months ahead. Private events under 40 people generally need no permission.",
+      "sources": [
+        "filming",
+        "more-info",
+        "policy",
+        "host-event"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Park entry is $12 per vehicle per day (pay with the Park'nPay app), or $4.40 per adult and $2.20 per child in vehicles with more than 8 seats. Filming, per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Weddings at a high use park like Ku-ring-gai Chase: $400 for a 3 hour ceremony, $200 extra on less than 15 business days notice, supervision $110 an hour (3 hour minimum) if needed. Parks Eco Pass 2026 to 2027 (Ku-ring-gai Chase is a high value park): $584.05 a year on a 1 year licence, plus $3.75 per client.",
+      "sources": [
+        "lookout",
+        "visitor-info",
+        "fees",
+        "wedding-fees",
+        "eco-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days. Parks Eco Pass about 2 weeks once all documents are in. Small scale filming: not stated.",
+      "sources": [
+        "more-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval. Weddings and groups of 40 or more: email the local park office. Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082). West Head is run by the NPWS Forestville office: 02 9451 3479 or npws.sydneynorth@environment.nsw.gov.au.",
+      "sources": [
+        "filming",
+        "host-event",
+        "eco-pass",
+        "lookout",
+        "visitor-info"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The West Head gates are shut from 8.30pm to 6am in daylight saving and from 6pm to 6am the rest of the year, so plan sunrise and sunset shoots around those times. The park can close in bad weather or high fire danger. No filming in a park that is closed to the public. Written consent to film NPWS staff or use NPWS logos or uniforms. Rock climbing and abseiling need consent (the only designated site is at Barrenjoey Headland). At picnics and approved events: no amplified music, balloons, confetti, rice or petals, candles, tents or marquees. No pets, fires, solid fuel or firewood collecting, and no smoking.",
+      "sources": [
+        "lookout",
+        "visitor-info",
+        "lookout-info",
+        "policy",
+        "more-info"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Aboriginal people of West Head are the Garrigal clan, part of a nation that stretched from Broken Bay to Port Jackson. The Aboriginal Heritage walk from Resolute picnic area passes Red Hands Cave (ochre hand stencils), rock engravings and an occupation shelter, and the Basin Aboriginal art site on The Basin track holds engraved animal and human figures, best seen in early or late light. The art is delicate: don't touch or interfere with it. Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application.",
+      "sources": [
+        "red-hands",
+        "heritage-walk",
+        "basin-art",
+        "basin-track",
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cultural",
+      "text": "The park's learn more page says more than 350 Aboriginal sites are recorded in Ku-ring-gai Chase National Park, while the Basin Aboriginal art site page says over 800. Confirm with NPWS.",
+      "sources": [
+        "learn-more",
+        "basin-art"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lookout",
+      "title": "NSW National Parks, West Head lookout",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/west-head-lookout",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lookout-info",
+      "title": "NSW National Parks, West Head lookout visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/west-head-lookout/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Ku-ring-gai Chase National Park visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/ku-ring-gai-chase-national-park/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "learn-more",
+      "title": "NSW National Parks, Ku-ring-gai Chase National Park, learn more",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/ku-ring-gai-chase-national-park/learn-more",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "heritage-walk",
+      "title": "NSW National Parks, Aboriginal Heritage walk",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/aboriginal-heritage-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "red-hands",
+      "title": "NSW National Parks, Red Hands Cave walking track",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-hands-cave-walking-track-kuringgai-chase-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "basin-art",
+      "title": "NSW National Parks, Basin Aboriginal art site",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/basin-aboriginal-art-site",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "basin-track",
+      "title": "NSW National Parks, The Basin track and Mackerel track",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/the-basin-track-and-mackerel-track",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

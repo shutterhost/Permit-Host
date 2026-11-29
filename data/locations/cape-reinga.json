@@ -1,0 +1,262 @@
+{
+  "kind": "location",
+  "id": "cape-reinga",
+  "name": "Cape Reinga / Te Rerenga Wairua",
+  "manager": "doc",
+  "jurisdiction": "nz-northland",
+  "searchTerms": [
+    "cape reinga drone",
+    "te rerenga wairua drone",
+    "cape reinga lighthouse photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "You need a DOC permit (see DOC's rules for all conservation land). On DOC's drone zone map data, Te Paki Recreation Reserve, which surrounds the cape, is red for recreational flying (rarely approved) and orange for commercial flying (case by case). Te Hiku CMS says a drone operator needs a concession even just to fly over Te Korowai conservation land, and that DOC will work with iwi to identify wāhi tapu areas where drone concessions should not be granted. The lighthouse and the pōhutukawa headland are in Te Rerenga Wairua Historic Reserve, which Ngāti Kuri own and which is not public conservation land. The CMS notes that CAA rules need the consent of the property owners you fly over. DOC's cape pages say nothing about drones.",
+      "sources": [
+        "zones",
+        "cms",
+        "cms-appendices"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. Te Hiku CMS needs a concession only for filming and photography done for gain or reward. Follow the cultural protocols for visiting (see Cultural).",
+      "sources": [
+        "cms",
+        "cape"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for any filming or photography for gain or reward on Te Korowai conservation land. Te Hiku CMS says DOC should grant one only after weighing conflicts with recreation, cultural values (including wāhi tapu and sites of significance), natural values and tourism, with a cultural impact assessment or agreement made with tangata whenua where relevant. Where a site holds cultural values, iwi should get the chance to review and comment on the footage or photos before release. The lighthouse walk is in Te Rerenga Wairua Historic Reserve, owned by the trustees of Te Manawa O Ngāti Kuri Trust, and any commercial activity there needs their consent. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "cms",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Cape Reinga Lighthouse Walk is not on DOC's Northern North Island conforming tracks schedule, so it needs a full land-based guiding application. Te Hiku CMS says many tourism and guiding concessions already operate in this area, and where only a limited amount of an activity can be authorised DOC must give a reasonable degree of preference to applicants affiliated with Te Hiku iwi. Commercial activity on the historic reserve also needs the consent of the Ngāti Kuri trustees. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "nni-schedule",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Te Hiku / Kaitaia office and Ngāti Kuri (owners of Te Rerenga Wairua Historic Reserve)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "filming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: DOC Te Hiku / Kaitaia office, kaitaia@doc.govt.nz, 0800 275 362. For access help on the lighthouse track, DOC's page points to the Ngāti Kuri Facilities Services helpdesk, 0800 837 254, campgrounds@ngatikuri.iwi.nz.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-rec",
+        "cape",
+        "walk"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The car park gates are closed from 8.30 pm to 7 am, which rules out a night or pre-dawn shoot from the car park. It's busiest in late December and early January and from 11 am to 3 pm, so DOC suggests early morning or late afternoon. No camping, no pets or dogs, and no rubbish bins (take it all away). Stay on the paved track and viewing area: there are steep drop-offs. No open fires, fireworks or sky lanterns, and all vegetation is protected. The reserve holds over 1000 recorded archaeological sites, protected by law, so don't disturb them. Clean your shoes and gear to stop kauri disease. Filming concessions must follow DOC's filming code of practice.",
+      "sources": [
+        "cape",
+        "walk",
+        "tepaki",
+        "camp-rules",
+        "cms"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC calls the cape the most spiritually significant place in New Zealand for Māori: spirits travel to the pōhutukawa on the headland and descend there on their way to Hawaiki. DOC's tikanga for visitors: don't eat any food at the cape (drinking water is fine; Tapotupotu is the place to eat), and don't bury or scatter ashes there. Te Hiku CMS asks visitors to understand the site's significance and follow tikanga. Te Rerenga Wairua Historic Reserve was vested in Ngāti Kuri by their 2015 Treaty settlement, with public access to the lighthouse kept by an easement, and key decisions on the surrounding Te Rerenga Wairua Reserve are made jointly by Ngāti Kuri, Te Aupōuri, NgāiTakoto and the Crown. DOC's pages set no rule on photographing the lighthouse or the pōhutukawa; for commercial work, ask Ngāti Kuri. DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "heritage",
+        "cape",
+        "cms",
+        "cms-appendices",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "Te Hiku CMS describes the northern part of this area as a place where aircraft cannot land because of its cultural significance and fragile ecosystems (its definition of aircraft includes drones); DOC's drone zone map data puts Te Paki Recreation Reserve in the orange zone for commercial flying, which is case by case.",
+      "sources": [
+        "cms",
+        "zones"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cape",
+      "title": "DOC, Cape Reinga/Te Rerenga Wairua",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/cape-reinga-te-rerenga-wairua/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "heritage",
+      "title": "DOC, Cape Reinga/Te Rerenga Wairua heritage",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/cape-reinga-te-rerenga-wairua/heritage/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk",
+      "title": "DOC, Cape Reinga Lighthouse Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/things-to-do/tracks/cape-reinga-lighthouse-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tepaki",
+      "title": "DOC, Te Paki Recreation Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camp-rules",
+      "title": "DOC, Te Paki Recreation Reserve camp rules",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/te-paki-recreation-reserve/things-to-do/campsites/camp-rules/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Te Hiku o Te Ika-a-Māui Conservation Management Strategy 2026, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/te-hiku-cms/te-hiku-conservation-management-strategy-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms-appendices",
+      "title": "DOC, Te Hiku o Te Ika-a-Māui Conservation Management Strategy 2026, Volume II appendices (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/te-hiku-cms/te-hiku-conservation-management-strategy-volume-2.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nni-schedule",
+      "title": "DOC, Northern North Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-north-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
