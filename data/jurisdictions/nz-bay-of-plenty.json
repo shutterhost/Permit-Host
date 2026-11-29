@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-bay-of-plenty",
+  "name": "Bay of Plenty",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

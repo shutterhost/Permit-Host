@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "city-of-busselton",
+  "name": "City of Busselton",
+  "jurisdiction": "au-wa",
+  "website": "https://www.busselton.wa.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

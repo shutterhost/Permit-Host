@@ -1,0 +1,176 @@
+{
+  "kind": "location",
+  "id": "mauao",
+  "name": "Mauao / Mount Maunganui",
+  "preposition": "on",
+  "manager": "nga-poutiriao-o-mauao",
+  "jurisdiction": "nz-bay-of-plenty",
+  "searchTerms": [
+    "mauao drone",
+    "mount maunganui drone",
+    "mount maunganui photoshoot",
+    "mauao photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones over Mauao without special permission. The council's drone page says Mauao isn't council land, and its owner, the Mauao Trust, doesn't permit drones over it. The reserve management plan says anyone wanting to fly over Mauao, for any purpose, must get permission from Ngā Poutiriao ō Mauao first (only the council's approved operators are exempt), and it may come with conditions on the date, time, take-off and landing spot and a health and safety plan. Commercial drone filming over the maunga also needs council film approval. Mauao itself is closed to the public at the moment.",
+      "sources": [
+        "drones",
+        "rmp",
+        "landslide"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "The reserve management plan lists passive recreation such as walking as allowed, and only asks for permission for commercial or professional filming and photography. The council's filming page says approval might be needed in its reserves, Mauao included, depending on the scale of the shoot, for general as well as commercial photography. Right now Mauao is fully closed, so there's no public access for any photos on the maunga.",
+      "sources": [
+        "rmp",
+        "filming",
+        "mauao"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial or professional filming and photography on Mauao needs permission from Ngā Poutiriao ō Mauao, the joint administration board. The council handles filming approvals for its parks and reserves, Mauao included, and liaises with the land's asset managers for you.",
+      "sources": [
+        "rmp",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Commercial activities of any kind on Mauao need approval from Ngā Poutiriao ō Mauao, which assesses each application for how it adds to people's enjoyment of the reserve and any harm to archaeological, ecological and landscape values. The plan names guided walks as an example and says concessionaire standards will be set with the Mauao Trust. Photography workshops aren't named specifically.",
+      "sources": [
+        "rmp"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings and ceremonies on Mauao need approval from Ngā Poutiriao ō Mauao and must be booked through the council, with no exclusive use. The council lists Mauao as a reserve needing special care: no ground disturbance (no pegs for a gazebo) because of archaeological features, and there may be further conditions, so ask the Event Bookings Coordinator. Mauao is closed at the moment.",
+      "sources": [
+        "rmp",
+        "weddings",
+        "mauao"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Council filming facilitation fees for 2026/27: low impact $124 (half or full day), medium $180 half day or $361 full day, high $361 half day or $721 full day, plus a one-off $124 audit fee. Commercial drone use attracts the low impact film fee. Wedding ceremonies on council public spaces are free. Any fee from Ngā Poutiriao ō Mauao or the Mauao Trust: not stated.",
+      "sources": [
+        "filming",
+        "drones",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least one week's notice for low impact shoots (handheld gear, legal parking, no trucks, structures, road filming or disruption), more for medium and high impact, and at least four weeks if you need a road closure. Drone and wedding approvals: not stated.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and photography: apply through the council's FilmApp with public liability insurance and a risk control plan attached; city events team, eventbookings@tauranga.govt.nz, 07 577 7000. Drones: ask the Mauao Trust directly, or talk to the council's Event and Film Facilitator at filming@tauranga.govt.nz. Weddings: contact the Event Bookings Coordinator at eventbookings@tauranga.govt.nz.",
+      "sources": [
+        "filming",
+        "drones",
+        "weddings"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Mauao has been fully closed since the January 2026 storm caused 42 landslides (12 severe) and a fatal slip above the holiday park. All tracks and access points are fenced and watched by security, a 30 m exclusion zone runs around the base and shore, and as of the council's 26 November 2026 update there is no reopening date; any reopening will be staged. Under the reserve management plan: no dogs (assistance dogs aside), fires, smoking, fireworks, alcohol, camping, bikes or scattering of ashes, rock climbing only on approved sport routes, no rubbish bins (take it out with you), and no exclusive use for events. Ngā Poutiriao ō Mauao or the council can close all or part of the reserve for safety.",
+      "sources": [
+        "mauao",
+        "landslide",
+        "faq",
+        "rmp"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Mauao is the sacred ancestral mountain (tūpuna maunga) of Ngāi Te Rangi, Ngāti Ranginui and Ngāti Pūkenga, and of Waitaha of Te Arawa. The historic reserve was returned to mana whenua in 2007 and is owned by the Mauao Trust on behalf of the three Tauranga Moana iwi; the Trust and the council manage it together through Ngā Poutiriao ō Mauao. The plan asks that every activity respect the maunga's cultural and spiritual significance and its calm, peaceful feel, and that nothing harm its archaeological sites, including its archaeological terraces. Decisions on reopening weigh physical and cultural safety first.",
+      "sources": [
+        "mauao",
+        "faq",
+        "rmp"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The council's drone page says the Mauao Trust doesn't permit any drones over Mauao and to ask the Trust directly, while the reserve management plan says applications go to Ngā Poutiriao ō Mauao, which can grant permission with conditions on the Trust's behalf.",
+      "sources": [
+        "drones",
+        "rmp"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mauao",
+      "title": "Tauranga City Council, Mauao",
+      "url": "https://www.tauranga.govt.nz/Parks-and-recreation/Parks/Mauao",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "landslide",
+      "title": "Tauranga City Council, Mauao landslide (update of 26 November 2026)",
+      "url": "https://www.tauranga.govt.nz/Council/Mauao-Landslide",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "Tauranga City Council, Mauao landslide frequently asked questions",
+      "url": "https://www.tauranga.govt.nz/council/mauao-landslide/mauao-landslide-frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Tauranga City Council, flying drones or UAVs",
+      "url": "https://www.tauranga.govt.nz/Parks-and-recreation/Parks/Using-our-parks/Flying-drones-or-UAVs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Tauranga City Council, filming in public open spaces (2026/27 fees)",
+      "url": "https://www.tauranga.govt.nz/Permits-and-licences/Using-public-places/Filming-in-public-open-spaces",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Tauranga City Council, weddings",
+      "url": "https://www.tauranga.govt.nz/Parks-and-recreation/Parks/Using-our-parks/Weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rmp",
+      "title": "Tauranga City Council, Mauao Historic Reserve Management Plan 2018 (PDF)",
+      "url": "https://www.tauranga.govt.nz/Portals/0/data/council/plans/files/mauao-reserve-management.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "kind": "location",
+  "id": "waitomo-caves",
+  "name": "Waitomo Caves",
+  "preposition": "at the",
+  "manager": "doc",
+  "jurisdiction": "nz-waikato",
+  "searchTerms": [
+    "waitomo caves drone",
+    "waitomo drone",
+    "waitomo glowworm caves photography",
+    "ruakuri walk photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Drones need a permit and are unlikely to get one over the caves reserves. The Waikato CMS puts the Waitomo Caves, Ruakuri Caves and Bush, Uekaha, Hangatiki, Mangapohue Natural Bridge, Piripiri Cave and Marokopa Falls scenic reserves and the Ruakuri Conservation Area in the Red Zone, where DOC should not allow aircraft to land, take off or hover, and it counts drones as aircraft. DOC says red zone drone applications are rarely approved. Over council land, roads and parks, the Waitomo District Council Drone Policy 2026 needs the council's prior approval for any commercial or private flight, and bans drones over council playgrounds, cemeteries and a list of council buildings. Flying inside the show caves: not stated by DOC or the council.",
+      "sources": [
+        "cms",
+        "drones-rec",
+        "drones-com",
+        "wdc-drones"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit is stated for personal photos on DOC's Ruakuri Walk or the Waitomo Walkway: DOC concessions cover filming and still photography for commercial purposes. The Waitomo Glowworm, Aranui and Ruakuri show caves are visited on guided tours run by a lessee, and neither DOC nor the council states what you can photograph inside them, so ask the cave operator.",
+      "sources": [
+        "filming",
+        "cms"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and commercial still photography on conservation land (such as the Ruakuri Caves and Bush Scenic Reserve and the other scenic reserves) need a DOC concession; one-off concessions run up to 3 months and can't repeat at the same spot within three years, and a drone-only shoot goes through DOC's drone permit instead. On council reserves, commercial filming needs council authorisation under its reserve management plan, which doesn't count still photography as filming. The show caves operate under lease and licence arrangements whose filming terms aren't stated, so ask the cave operator.",
+      "sources": [
+        "filming",
+        "wdc-rmp",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guiding on conservation land needs a DOC concession. Ruakuri Walk and the Waitomo Walkway aren't on DOC's Hauraki-Waikato-Taranaki conforming tracks schedule (the Mangapohue and Marokopa Falls tracks are), so a conforming tracks permit doesn't cover them: apply for a land based guiding concession. The CMS says DOC may allow guided trips into wild caves only under strict conditions (guide ratios, group limits, set routes). Photography workshops aren't named specifically, so confirm with DOC, and ask the operator about the show caves.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "hwt-schedule",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "On council reserves, a wedding ceremony that needs exclusive use of a reserve or part of one needs council authorisation under the reserve management plan. Weddings on DOC land or in the show caves: not stated, so ask DOC's Te Kūiti office or the cave operator.",
+      "sources": [
+        "wdc-rmp"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All DOC fees plus GST. Drone permits: red zone applications from $180 (recreational or commercial), orange from $2,450; commercial drone users also pay a $360 management fee and $250 half day or $500 full day for photography. Filming processing from $930; commercial still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. One-off guiding processing from $930. Council (2026/27): $173 application fee for an activity needing authorisation on a reserve, commercial ground hire $377 a day with a $540 bond. Council drone approvals: no fee stated.",
+      "sources": [
+        "drones-rec",
+        "drones-com",
+        "fees",
+        "filming",
+        "guiding",
+        "wdc-fees"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Council drone approvals: 3 to 5 working days. DOC red zone drone applications: 5 working days. DOC one-off filming and guiding concessions are generally quicker than longer term ones but depend on whether iwi consultation is needed; complex applications can take months.",
+      "sources": [
+        "wdc-drones",
+        "drones-rec",
+        "drones-com",
+        "filming",
+        "guiding"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "DOC: email forms to permissions@doc.govt.nz (drone forms by zone; applicant form 1b plus form 5a for filming or the land based guided activities form for guiding), and DOC offers pre-application advice. Local DOC office: Te Kūiti, tekuiti@doc.govt.nz, 0800 275 362. Council land and roads: the Drone Flight Form on the council's website or info@waitomo.govt.nz; qualified operators can apply for an annual permit.",
+      "sources": [
+        "drones-com",
+        "filming",
+        "guiding",
+        "area",
+        "wdc-drones",
+        "wdc-drone-form"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The Waitomo Glowworm Cave is managed by the Ruapuha Uekaha Hapu Trust and DOC through a joint management committee, with a lessee running the cave tours; Aranui and parts of Ruakuri Cave are on conservation land under lease or licence to the same concessionaire. DOC can limit or stop public access to protect caves and wāhi tapu, and wild caves are fragile, with controlled entry. Ruakuri Walk: no dogs, no mountain bikes, stay on the track, with steep drops, tomo (deep holes) and cave entrances near it and low ceilings in the caverns; take a torch at night. The Waitomo Walkway crosses private farmland (use the stiles, watch for electric fences) and can flood. On council land, booked events take priority over drone flights and staff can ask you to stop.",
+      "sources": [
+        "cms",
+        "ruakuri",
+        "walkway",
+        "wdc-drones"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The caves and lands of Waitomo have special value to Ngāti Maniapoto and the hapū of Hauāuru ki Uta. DOC's CMS describes caves through the idea of Te Kōpū o Te Whenua, the womb of the Earth Mother Papatūānuku, and notes urupā (burial sites), pā, battle sites and preserved Māori artefacts in the karst. Most of the Glowworm Cave was returned to the Ruapuha Uekaha Hapu Trust under a Waitangi Tribunal claim settled in 1990. Ruakuri ('den of dogs') is of much spiritual and cultural significance to Māori. DOC consults Treaty Partners on most concession applications and can put you in touch with local iwi, hapū and whānau.",
+      "sources": [
+        "cms",
+        "ruakuri",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The Waikato CMS (2014) defines remotely piloted aircraft so as to leave out model aircraft up to 25 kg flown for recreation, while DOC's current drone pages say every drone needs a DOC permit, recreational ones included. Treat a permit as needed and confirm with DOC.",
+      "sources": [
+        "cms",
+        "drones-rec"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cms",
+      "title": "DOC, Waikato Conservation Management Strategy 2014 to 2024, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/waikato-cms/waikato-cms-volume-one.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "area",
+      "title": "DOC, Waitomo area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/waikato/places/waitomo-area/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ruakuri",
+      "title": "DOC, Ruakuri Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/waikato/places/waitomo-area/tracks/ruakuri-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walkway",
+      "title": "DOC, Waitomo Walkway",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/waikato/places/waitomo-area/tracks/waitomo-walkway/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, apply for a recreational drone permit",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, apply for a commercial drone permit",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hwt-schedule",
+      "title": "DOC, Hauraki-Waikato-Taranaki region conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/hauraki-waikato-taranaki-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wdc-drones",
+      "title": "Waitomo District Council, Drone Policy 2026 (PDF)",
+      "url": "https://www.waitomo.govt.nz/media/zlgn3ohm/drone-policy-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wdc-drone-form",
+      "title": "Waitomo District Council, Drone Flight Form",
+      "url": "https://www.waitomo.govt.nz/DroneFlightForm-Other-14-08-2026",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wdc-rmp",
+      "title": "Waitomo District Council, Comprehensive Reserve Management Plan (PDF, adopted 24 February 2026)",
+      "url": "https://www.waitomo.govt.nz/media/pndbb2bg/waitomo-district-comprehensive-reserve-management-plan-updated-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wdc-fees",
+      "title": "Waitomo District Council, fees and charges 2026/27 (PDF)",
+      "url": "https://www.waitomo.govt.nz/media/umec1ryz/fees-and-charges-2026-27-website.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
