@@ -1,0 +1,74 @@
+{
+  "kind": "location",
+  "id": "wanaka-tree",
+  "name": "That Wanaka Tree",
+  "manager": "linz",
+  "jurisdiction": "nz-otago",
+  "searchTerms": [
+    "that wanaka tree drone",
+    "wanaka tree drone",
+    "wanaka tree photography",
+    "lake wanaka tree"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "depends",
+      "sources": [
+        "lakebeds"
+      ],
+      "text": "The tree stands in the shallows of Lake Wānaka. Many South Island lakebeds, including most major lakes, are Crown land managed by Toitū Te Whenua for the Commissioner of Crown Lands, and an activity involving a lakebed may need the Commissioner's permission. Filming and photography aren't named, so ask before a commercial shoot."
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "cost": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "leadTime": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "lakebeds"
+      ],
+      "text": "Toitū Te Whenua's Crown property applications explain how to apply to use Crown land, lakebeds included. Without an existing agreement, you start with an Expression of Interest."
+    },
+    "restrictions": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property)"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "lakebeds",
+      "title": "Toitū Te Whenua Land Information New Zealand, lakebeds and riverbeds",
+      "url": "https://www.linz.govt.nz/our-work/crown-property-management/lakebeds-and-riverbeds",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
