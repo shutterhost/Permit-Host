@@ -58,6 +58,7 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "bay-of-fires": { source: "capad-terrestrial", feature: "Bay of Fires Conservation Area and Mount William National Park", query: "PA_ID IN ('TAS_50015','TAS_50247')" },
   "flinders-ranges": { source: "capad-terrestrial", feature: "Ikara-Flinders Ranges National Park", query: "PA_ID='SA_0012'" },
   "noosa-national-park": { source: "capad-terrestrial", feature: "Noosa National Park", query: "PA_ID='QLD_0106NSA001'" },
+  kgari: { source: "capad-terrestrial", feature: "Great Sandy National Park, K'gari section (mainland Cooloola section left off)", query: "PA_ID='QLD_0182GSY001'" },
   grampians: { source: "capad-terrestrial", feature: "Grampians National Park", query: "PA_ID='VIC_3316'" },
   "wilsons-promontory": { source: "capad-terrestrial", feature: "Wilsons Promontory National Park", query: "PA_ID='VIC_3308'" },
   kakadu: { source: "capad-terrestrial", feature: "Kakadu National Park", query: "PA_ID='CWTH_06'" },
