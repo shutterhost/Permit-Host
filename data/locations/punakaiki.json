@@ -1,0 +1,203 @@
+{
+  "kind": "location",
+  "id": "punakaiki",
+  "name": "Punakaiki Pancake Rocks",
+  "preposition": "at the",
+  "manager": "doc",
+  "jurisdiction": "nz-west-coast",
+  "searchTerms": [
+    "punakaiki drone",
+    "pancake rocks drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "The Paparoa park plan says drones should not be allowed at Dolomite Point, the Pancake Rocks (policy 4.4.19), and recreational drone use there is not permitted. DOC's walk page says only that flying without a permit is strictly prohibited. In the plan's Filming only area nearby, drone landings are allowed for filming only.",
+      "sources": [
+        "plan",
+        "walk"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. The park plan defines commercial filming and photography as any done for gain or reward.",
+      "sources": [
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for photography or filming for gain or reward. The park plan grants one only where it fits the aircraft zones, conflicts with visitors are avoided or managed (for example by time or place), and effects on conservation and Ngāi Tahu/Ngāti Waewae values are avoided or mitigated. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "plan",
+        "fees"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Dolomite Point Walk is on DOC's Western South Island conforming tracks schedule (groups up to 15 including guides, 1 trip a day), so a guided day walk under 8 hours there can use a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "wsi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Other activities (form 7a, possibly covering weddings) from $740 one-off minimum. Parking at the Pancake Rocks $2.50 per half hour or $20 a day (free under 10 minutes).",
+      "sources": [
+        "filming",
+        "fees",
+        "conforming",
+        "other",
+        "walk"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Local information: Paparoa National Park Visitor Centre, 4294 Coast Road, Punakaiki, paparoavc@doc.govt.nz, +64 3 731 1895.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "walk"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Don't climb on the rocks: it's unsafe and protects nesting birds and rare lepidium plants. Keep to the formed path and behind the safety barriers. No dogs anywhere in the marine reserve that surrounds the rocks, and no fishing of any kind in it. Pounamu can only be collected by Ngāi Tahu Whānui or with Te Rūnanga o Ngāi Tahu's permission. Filming concessions must follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "walk",
+        "reserve",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park plan says Paparoa National Park lies wholly within the takiwā of Te Rūnanga o Ngāti Waewae, a hapū of Ngāi Tahu, and that Paparoa is a taonga to Ngāi Tahu/Ngāti Waewae. Filming concessions must follow A Guideline for Filming within the Takiwā of Ngāi Tahu, and concessions can carry conditions to protect Ngāi Tahu/Ngāti Waewae values. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "plan",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The Paparoa park plan says drones should not be allowed at Dolomite Point, Pancake Rocks; DOC's walk page says only that flying without a permit is strictly prohibited.",
+      "sources": [
+        "plan",
+        "walk"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "walk",
+      "title": "DOC, Punakaiki Pancake Rocks and Blowholes Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "reserve",
+      "title": "DOC, Punakaiki Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/punakaiki-marine-reserve/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Paparoa National Park Management Plan 2017 (incorporating 2021 changes)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/paparoa/paparoa-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wsi-schedule",
+      "title": "DOC, Western South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/western-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

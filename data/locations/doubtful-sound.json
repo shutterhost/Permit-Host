@@ -1,0 +1,230 @@
+{
+  "kind": "location",
+  "id": "doubtful-sound",
+  "name": "Doubtful Sound / Patea",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "doubtful sound drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's Fiordland National Park page says flying without one is strictly prohibited (see DOC's rules for all conservation land). DOC's Doubtful Sound page doesn't mention drones, and the zone colour on DOC's drone map is not stated.",
+      "sources": [
+        "fiordland"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed; the Fiordland park plan says commercial filming requires one. The plan allows filming only where effects on the park and other users can be minimised, keeps it to existing access, and bans bringing animals in for a shoot. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "plan",
+        "fees"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. No Doubtful Sound or Deep Cove track is on DOC's Southern South Island conforming tracks schedule, so guiding there needs a full land based guiding application. The park plan caps commercial kayaking groups camping beside the sound at ten people including guides, at set campsites only. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green or red) or $2,450 (orange), plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational green zone permit $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "fees",
+        "conforming",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Green zone commercial drone permits 5 working days; recreational green zone permits are issued online.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Green zone recreational drone permits online: https://permits-licences.doc.govt.nz/apply-to-fly-green-zones/ Local information: Te Rua-o-te-moko/Fiordland National Park Visitor Centre, Te Anau, fiordlandvc@doc.govt.nz, +64 3 249 7924. Taking your own vehicle over Wilmot Pass Road needs a DOC permit.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-rec",
+        "doubtful"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No road access: visitors come by boat across Lake Manapōuri and coach over Wilmot Pass, booked with a local operator. Dolphin protection zones reach 200 m from shore in parts of the sound: no motorised vessels in them while dolphins are there, five knots or idle inside, and don't seek out dolphins. The park plan says no aircraft or other landings and no tourism concessions on the Shelter Islands, Nee Islets and Seymore Island, which are penguin and fur seal sites. Three of Fiordland's marine reserves are in the sound. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "doubtful",
+        "dolphins",
+        "code",
+        "plan",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Fiordland park plan requires filming applicants to know the filming guidelines from Te Rūnanga o Ngāi Tahu and the Screen Production and Directors Association. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply. No Doubtful Sound specific guideline is stated.",
+      "sources": [
+        "plan",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "doubtful",
+      "title": "DOC, Doubtful Sound/Patea area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/doubtful-sound-patea-area/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fiordland",
+      "title": "DOC, Fiordland National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Fiordland National Park Management Plan 2007",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/fiordland/fnpmp-june-2007.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dolphins",
+      "title": "DOC, Doubtful Sound bottlenose dolphins",
+      "url": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/dolphins/bottlenose-dolphin/doubtful-sound-bottlenose-dolphins/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "code",
+      "title": "DOC, Doubtful Sound marine mammal (and other wildlife) code of management",
+      "url": "https://www.doc.govt.nz/about-us/science-publications/conservation-publications/native-animals/marine-mammals/doubtful-sound-marine-mammal-and-other-wildlife-code-of-management/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
