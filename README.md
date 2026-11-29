@@ -16,6 +16,7 @@ npm run validate   # check every file in data/
 npm test           # validator and resolver tests
 npm run typecheck
 npm run build      # validate, then write the public site to dist/ (SITE_URL sets its address)
+npm start          # serve dist/ on $PORT, as Railway does
 ```
 
 ## Layout
@@ -30,3 +31,9 @@ src/site/          the public pages: location pages, the home page, styles
 scripts/           npm run validate
 docs/              PLAN.md (product) and DATA.md (the data format)
 ```
+
+## Deploying
+
+Railway builds and serves the site (`railway.toml`): `npm run build`, then
+`npm start`, with a health check at `/health`. The live address is
+https://permits.shutterhost.com.au.
