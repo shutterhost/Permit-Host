@@ -4,6 +4,7 @@
 import { chain, resolve, type Data, type Layer } from "../shared/resolve.ts";
 import type { DroneState, Field, FieldName, Location, PermitAnswer, Source } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
+import { LOCATION_PHOTOS, img } from "./photos.ts";
 
 export const HUB_URL = "https://hub.shutterhost.com.au/";
 
@@ -166,6 +167,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   <p class="crumbs">${crumbs}</p>
   <h1>Can you fly a drone at ${esc(name)}?</h1>
   ${checked ? `<p class="checked">Checked ${esc(niceDate(checked))} against the official sources below. The land manager's word is final.</p>` : ""}
+  ${LOCATION_PHOTOS[id] ? `<figure class="banner">${img(LOCATION_PHOTOS[id], "../", { eager: true, className: "banner-img" })}</figure>` : ""}
   <div class="hero">
     <div class="verdict">
       <p class="label">Drones, for fun or for work</p>
