@@ -6,6 +6,7 @@ import { loadData } from "../../scripts/load.ts";
 import { indexEntries } from "../shared/resolve.ts";
 import type { Entry, Location } from "../shared/types.ts";
 import { esc } from "./html.ts";
+import { hubCountries, locationsIn, renderHub, summary } from "./hub.ts";
 import { renderIndex } from "./index.ts";
 import { LOCKED_FIELDS, renderLocation } from "./page.ts";
 
@@ -43,5 +44,26 @@ const page = renderLocation(withEvil, "evil", opts);
 assert.ok(!page.includes("<script>alert(1)</script>"));
 assert.ok(page.includes("&lt;script&gt;alert(1)&lt;/script&gt;"));
 assert.ok(!renderIndex(withEvil, opts).includes("<script>alert(1)</script>"));
+
+// Country hubs: Australia and New Zealand, counts match the data, no paid detail.
+const hubs = hubCountries(data).map((c) => c.id).sort();
+assert.deepEqual(hubs, ["au", "nz"]);
+for (const id of hubs) {
+  const country = data.jurisdictions.get(id)!;
+  const html = renderHub(data, country, opts);
+  const spots = locationsIn(data, country);
+  for (const l of spots) assert.ok(html.includes(`href="../${l.id}/"`), `${id} hub misses ${l.id}`);
+  assert.ok(html.includes(esc(summary(spots, country.name))));
+  for (const entry of entries) {
+    for (const field of LOCKED_FIELDS) {
+      const f = entry.rules[field];
+      if (f?.status === "stated") assert.ok(!html.includes(esc(f.text)), `${id} hub shows locked ${field}`);
+    }
+  }
+}
+assert.equal(
+  summary([data.locations.get("uluru")!, data.locations.get("blue-mountains")!, data.locations.get("bondi-beach")!], "Test"),
+  "Of the 3 places PermitHost covers in Test, 1 ban recreational flying, 1 need a permit and 1 don't say, so ask first.",
+);
 
 console.log(`site: ${data.locations.size} pages render, no paid detail, data escaped`);

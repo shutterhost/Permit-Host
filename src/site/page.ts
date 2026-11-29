@@ -4,7 +4,7 @@
 
 import { chain, resolve, type Data, type Layer } from "../shared/resolve.ts";
 import type { DroneState, Field, FieldName, Location, PermitAnswer, Source } from "../shared/types.ts";
-import { esc, layout, niceDate } from "./html.ts";
+import { countryPath, esc, layout, niceDate } from "./html.ts";
 
 /** Fields only members see. Never rendered on a public page. */
 export const LOCKED_FIELDS: readonly FieldName[] = ["cost", "leadTime"];
@@ -141,7 +141,17 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
     )
     .join("");
 
-  const crumbs = [...jurisdictions.map((j) => esc(j.name)), esc(manager?.name ?? ""), esc(name)].join(" / ");
+  const hasHub = (j: { id: string; parent: string | null }) =>
+    j.parent === null && [...data.locations.values()].filter((l) => chain(data, l).some((e) => e.id === j.id)).length >= 2;
+  const crumbs = [
+    ...jurisdictions.map((j) =>
+      j.kind === "jurisdiction" && hasHub(j as { id: string; parent: string | null })
+        ? `<a href="../${countryPath(j.name)}">${esc(j.name)}</a>`
+        : esc(j.name),
+    ),
+    esc(manager?.name ?? ""),
+    esc(name),
+  ].join(" / ");
   const sourceList = sources
     .map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a>. Checked ${esc(niceDate(s.checked))}.</li>`)
     .join("");
