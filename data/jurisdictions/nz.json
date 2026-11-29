@@ -1,0 +1,27 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz",
+  "name": "New Zealand",
+  "parent": null,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "CAA Part 101 applies to recreational and commercial flying alike, for drones under 25 kg (otherwise Part 102 certification). Daylight only, give way to all crewed aircraft and land if one approaches, get consent before flying over people and property, check airspace restrictions and get an air traffic control clearance in controlled airspace, keep the drone in your own sight. No higher than 120 m, not within 4 km of any aerodrome boundary, not in restricted airspace, military areas or low flying zones, not behind objects or through or above fog and cloud.",
+      "sources": [
+        "caa-101"
+      ],
+      "droneState": "allowed-with-conditions"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "caa-101",
+      "title": "CAA, Part 101 rules for drones",
+      "url": "https://www.aviation.govt.nz/drones/part-101-rules-for-drones/",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

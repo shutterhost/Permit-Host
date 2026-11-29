@@ -1,0 +1,111 @@
+{
+  "kind": "location",
+  "id": "rottnest-island",
+  "name": "Rottnest Island (Wadjemup)",
+  "manager": "rottnest-island-authority",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "rottnest island drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "RIA (only commercial drone filming is covered: allowed with RIA approval)"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "General ground-based photography and videography for personal use is welcomed.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed for any commercial, promotional or advertising filming or photography, phone shots included: influencers, monetised streaming and vlogging, brand and tourism promotion, documentary and educational filming. Commercial drone filming needs RIA approval, listed in the application with licence details and a risk management plan. News media and RIA staff are exempt.",
+      "sources": [
+        "filming",
+        "guidelines"
+      ]
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "RIA"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photographers and videographers need a commercial filming permit.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "From 1 July 2026: application $241, drone application $171 a year (repeat drone applications within 12 months are free). Photography $302 first day, $203 each extra day. Motion filming $606 first day, $404 each extra day. RIA guides $125 an hour, staff $129 an hour or $967 a day, vehicle $114 half day or $171 full day. A bond may be required. Fees due within 30 days of finishing.",
+      "sources": [
+        "filming",
+        "guidelines"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial still photography 14 days. Commercials, productions and documentaries 30 days, and drone paperwork the same. Any application can take up to 30 days to approve. Shorter notice may be considered.",
+      "sources": [
+        "filming",
+        "guidelines"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Commercial Filming Permit Application (Word form) with a content brief, schedule and script if any, emailed to marketing@rottnestisland.com.",
+      "sources": [
+        "filming",
+        "guidelines"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Don't stand on reefs or near cliff edges, salt lakes, vegetation or dunes. Keep a reasonable distance from wildlife: no feeding, handling or luring, and don't manipulate behaviour for a shot. Designated roads only, no structures without approval, no exclusive use. $10 million public liability. RIA may ask to preview the final product and for a credit. Penalties for commercial filming without permission. Events in public spaces need separate RIA event approval. Quokka specific rules: ask RIA.",
+      "sources": [
+        "filming",
+        "guidelines",
+        "events"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Respect the island's cultural heritage. Filming registered Aboriginal heritage sites, including the Aboriginal Burial Ground and The Quod, needs prior written consent from the Department of Planning, Lands and Heritage under the Aboriginal Heritage Regulations 1974.",
+      "sources": [
+        "filming",
+        "guidelines"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "RIA, commercial filming",
+      "url": "https://www.ria.wa.gov.au/permits-and-fees/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "guidelines",
+      "title": "RIA, Commercial Filming and Photography Guidelines (PDF)",
+      "url": "https://www.ria.wa.gov.au/docs/default-source/permits---fees/commercial-filming/commercial-filming-and-photography-guidelines.pdf?sfvrsn=9d400c05_9",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    },
+    {
+      "id": "events",
+      "title": "RIA, Event Planning Guide",
+      "url": "https://www.ria.wa.gov.au/permits-and-fees/events/event-planning-guide",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ]
+}

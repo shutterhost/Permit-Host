@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "rottnest-island-authority",
+  "name": "Rottnest Island Authority",
+  "jurisdiction": "au-wa",
+  "website": "https://www.ria.wa.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

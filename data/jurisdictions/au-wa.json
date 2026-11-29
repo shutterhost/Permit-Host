@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-wa",
+  "name": "Western Australia",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

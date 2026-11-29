@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-tas",
+  "name": "Tasmania",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

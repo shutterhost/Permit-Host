@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "npws-nsw",
+  "name": "NSW National Parks and Wildlife Service",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.nationalparks.nsw.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

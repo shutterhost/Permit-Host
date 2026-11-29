@@ -1,0 +1,92 @@
+{
+  "kind": "location",
+  "id": "bondi-beach",
+  "name": "Bondi Beach",
+  "manager": "waverley-council",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "bondi beach drone",
+    "bondi beach photoshoot"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Council approval is needed for all filming and commercial still photography in public spaces, on footpaths and roads (news crews exempt). Private property needs no permit. Drone filming or photography also needs a CASA pilot licence and a map of take-off and landing sites with a 30 m radius. Shoots follow the Local Government Filming Protocol 2025.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the council (fees are set by cast and crew numbers, and it isn't stated whether participants count)"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "No wedding specific permit is stated. Using a park or reserve may need a permit, with no exclusive use of any area. Glass, confetti and rice are prohibited on beaches and parks.",
+      "sources": [
+        "conditions"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial photography: $264 admin fee plus an hourly fee by group size. 1 to 3 people no hourly fee; 4 to 10 people $311 an hour at Bondi, Bronte and Tamarama ($238 elsewhere); 11 to 25 people $399 ($311); over 25 people $566 ($399). Filming: $105 assessment fee plus $188 to $700 on approval; ultra low (under 10 people) free.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial photography 5 to 10 working days. Filming 5 to 10 working days (ultra low 5). Late fees under 48 hours.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Waverley's online booking system, Photography Permit or Filming Permit form: https://epwgate.waverley.nsw.gov.au/ePathway/Production/Web/Default.aspx. Needs $10 million public liability naming Waverley Council. Nothing proceeds until the permit is issued.",
+      "sources": [
+        "filming",
+        "conditions"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No start before 7am. No exclusive use. No vehicles on promenades, paths, beaches or parks. Keep normal access open. Lighting and amplification must not be a nuisance. No alcohol or cooking. Carry the permit and receipt on site. Credit Waverley Council in film or photography credits. You're responsible for permits from other authorities.",
+      "sources": [
+        "conditions"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "the council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Waverley Council, filming and photography",
+      "url": "https://www.waverley.nsw.gov.au/recreation/use_of_public_spaces/filming_and_photography",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "conditions",
+      "title": "Waverley Council, public space usage conditions",
+      "url": "https://www.waverley.nsw.gov.au/recreation/use_of_public_spaces/public_space_usage_conditions",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

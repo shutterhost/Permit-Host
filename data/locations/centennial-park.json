@@ -1,0 +1,158 @@
+{
+  "kind": "location",
+  "id": "centennial-park",
+  "name": "Centennial Park",
+  "manager": "greater-sydney-parklands",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "centennial park drone",
+    "centennial park photography permit",
+    "centennial park photoshoot"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Prohibited on Parklands land, recreational flying included, and flying without written consent is an offence. Commercial drone use needs approval, only outside the restricted red area on the Parklands map, with a ReOC, a remote pilot licence per pilot, $20 million public liability, a risk assessment and a site map. Flying near the flying fox colonies also needs a biodiversity licence.",
+      "sources": [
+        "drones"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Greater Sydney Parklands (the policy needs approval for any professional or other type of photography, and doesn't mention casual personal photos)"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval is needed before the shoot, assessed case by case. Weekdays within gate hours; weekends, public holidays and night shoots need special approval.",
+      "sources": [
+        "filming",
+        "policy"
+      ]
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Greater Sydney Parklands (paid workshops likely count as commercial activity but aren't named)"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A ceremony booking includes a photography permit for the rest of the park during the booking. Otherwise a wedding photography permit, which also covers engagement shoots. Suppliers need $10 million public liability. No confetti, streamers, horses or carriages.",
+      "sources": [
+        "weddings",
+        "wedding-terms"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "FY 2026 to 2027, including GST: professional portrait $180 (under 2 hours, low impact). Low impact $600 half day, $880 full day. Medium $915 or $1,200. High $1,300 or $1,800. Night $1,400 to $1,900. Student $90 a day. Drone $860 (2 hours) or $1,600 half day. 20% late fee under 2 business days. Filming bond $1,000 to $10,000. Wedding photography permit $340 for 2 hours.",
+      "sources": [
+        "fees",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Photography and filming: at least 7 business days. Drones: see the conflict below.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and photography application: https://www.greatersydneyparklands.nsw.gov.au/filming-photography-application-form, or Book a wedding photography permit on the weddings page. Phone (02) 9339 6699.",
+      "sources": [
+        "filming",
+        "weddings"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "$10 million public liability for photography, $20 million for filming, naming Parklands. No filming on the islands, nothing in or over the ponds. Vehicles on sealed roads only. Animals and children under 15 need extra approval. A ranger, bond or risk assessment may be required.",
+      "sources": [
+        "terms",
+        "rules"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Greater Sydney Parklands"
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "Drone applications: at least 10 working days on the drone page, but at least 5 on the fees page. Confirm with Greater Sydney Parklands.",
+      "sources": [
+        "drones",
+        "fees"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Greater Sydney Parklands, filming and photography at Centennial Parklands",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/book-venue/filming-and-photography/filming-and-photography-centennial-parklands",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "Greater Sydney Parklands, filming and photography fees and charges",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/filming-and-photography-fees-and-charges",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "terms",
+      "title": "Greater Sydney Parklands, filming and photography terms and conditions",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/filming-and-photography-terms-and-conditions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Greater Sydney Parklands, use of drones",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/use-drones-greater-sydney-parklands-sites",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Greater Sydney Parklands, weddings at Centennial Parklands",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/book-venue/weddings/weddings-centennial-parklands",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-terms",
+      "title": "Greater Sydney Parklands, wedding ceremony terms and conditions",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/wedding-ceremony-terms-and-conditions-centennial-parklands",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rules",
+      "title": "Greater Sydney Parklands, Centennial Parklands rules and regulations",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/centennial-parklands-rules-and-regulations",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "Greater Sydney Parklands, visitor use and activities policy (PDF, 2025)",
+      "url": "https://www.greatersydneyparklands.nsw.gov.au/sites/default/files/2026-11/GSP%20Visitor%20use%20and%20activity%20policy%20Centennial%20Parklands%20-%202025.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

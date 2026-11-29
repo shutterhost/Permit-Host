@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "qldc",
+  "name": "Queenstown Lakes District Council",
+  "jurisdiction": "nz-otago",
+  "website": "https://www.qldc.govt.nz/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

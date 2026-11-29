@@ -1,0 +1,93 @@
+# PermitHost: the data
+
+All permit data lives in `data/` as JSON, one file per entry. `npm run validate`
+checks every file, and a build must run it first, so an unsourced or broken
+entry never ships. The exact shape is in `src/shared/types.ts`;
+`src/shared/validate.ts` enforces it.
+
+## Three kinds of entry
+
+| Folder | Kind | Example | Holds |
+| --- | --- | --- | --- |
+| `data/jurisdictions/` | `jurisdiction` | `au.json`, `au-nsw.json` | Rules that apply across a country or state. CASA and NZ CAA drone rules live on `au` and `nz`. `parent` is the next level up, `null` for a country |
+| `data/managers/` | `manager` | `doc.json` | Who runs the land, and rules that apply across everything they manage (DOC's drone permits for all conservation land) |
+| `data/locations/` | `location` | `uluru.json` | One place. Points at its `manager` and `jurisdiction` |
+
+A location page reads down the chain: the location, then its manager, then its
+jurisdictions up to the country (`src/shared/resolve.ts`). Nearest comes first.
+For Milford Sound the drone answer is the Milford rule, then DOC's rule for all
+conservation land, then the CAA rules for New Zealand.
+
+## The fields
+
+Every location answers all ten, in this order:
+
+| Field | Question it answers |
+| --- | --- |
+| `drones` | Can I fly my drone here? Carries a `droneState`: `allowed`, `allowed-with-conditions`, `permit-needed` or `banned` |
+| `personal` | Do I need anything for personal or hobby photos? |
+| `commercial` | When does a shoot count as commercial, and what does it need? |
+| `workshops` | What licence covers paid workshops and tours? Usually separate from filming permits |
+| `weddings` | Ceremony bookings and photographer permits |
+| `cost` | Fees and bonds, with the date the schedule applies from |
+| `leadTime` | How far ahead to apply |
+| `howToApply` | The official form or page |
+| `restrictions` | Closed areas, gear limits, wildlife buffers, insurance |
+| `cultural` | Traditional Owner or iwi guidelines on what can be photographed |
+
+Jurisdictions and managers state only the fields they have rules for.
+
+## Stated or not stated
+
+A field is one of two things:
+
+```json
+{ "status": "stated", "text": "No approval needed for personal photos.", "sources": ["policy"] }
+{ "status": "not-stated", "ask": "the council" }
+```
+
+A stated field cites at least one id from the file's own `sources`. A field no
+official source states is `not-stated`, with who to ask. Gaps are shown on the
+page, never filled in.
+
+## Sources
+
+```json
+{
+  "id": "policy",
+  "title": "NSW NPWS, filming and photography policy",
+  "url": "https://www.environment.nsw.gov.au/...",
+  "checked": "2026-11-29",
+  "readBy": "fetched",
+  "recheck": "auto"
+}
+```
+
+- `readBy`: `fetched` (read by a script or agent), `pasted` (text copied from
+  the page by a person), or `supplied-file` (the PDF or document itself).
+- `recheck`: `auto` if the monthly recheck script can read the page, `manual`
+  if the site blocks automated access (bot checks), so a person rechecks it.
+  Waverley Council, Rottnest Island Authority, the Opera House, CASA and the NZ
+  CAA are all manual today.
+
+Only official sources count. A search snippet, an AI summary, a tour operator's
+or a directory's page is not a source, however accurate it looks.
+
+## Conflicts
+
+When two official pages disagree, both go in `conflicts`, and the page shows
+both with "confirm with the land manager":
+
+```json
+{ "field": "leadTime", "text": "10 working days on the drone page, 5 on the fees page.", "sources": ["drones", "fees"] }
+```
+
+## What the validator checks
+
+- Every file parses, its `kind` matches its folder, its `id` matches its file name.
+- Every location has all ten fields.
+- Every stated field cites at least one source, and every cited id exists.
+- The drones field has a `droneState`; no other field does.
+- Sources are https, checked on a real date that isn't in the future.
+- Managers, jurisdictions and parents all exist, and no jurisdiction chain loops.
+- No en or em dashes and no emoji anywhere in the data.

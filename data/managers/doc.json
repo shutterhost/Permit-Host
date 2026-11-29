@@ -1,0 +1,64 @@
+{
+  "kind": "manager",
+  "id": "doc",
+  "name": "Department of Conservation (DOC)",
+  "jurisdiction": "nz",
+  "website": "https://www.doc.govt.nz/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Every drone needs a DOC permit to take off, land or hover over conservation land or water, recreational or commercial. Zones on DOC's drone map: green is approved online ($180 + GST, valid a year), orange is case by case (from $2,450 + GST), red is rarely approved. Conditions: line of sight, under 120 m, daylight and clear weather, log flights in AirShare, no hovering over people without consent, away from huts, campsites, car parks and picnic areas, 50 m from wildlife (take off and land 100 m away), 150 m from marine mammals, 25 kg maximum, and CAA rules as well.",
+      "sources": [
+        "doc-drones",
+        "doc-drones-rec",
+        "doc-drones-com",
+        "doc-drones-cond",
+        "doc-drones-safety"
+      ],
+      "droneState": "permit-needed"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "doc-drones",
+      "title": "DOC, drone use on conservation land",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "doc-drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "doc-drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "doc-drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "doc-drones-safety",
+      "title": "DOC, drone safety",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-safety/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

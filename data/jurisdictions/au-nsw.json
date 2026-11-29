@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-nsw",
+  "name": "New South Wales",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

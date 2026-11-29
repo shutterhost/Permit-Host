@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "parks-australia",
+  "name": "Parks Australia",
+  "jurisdiction": "au",
+  "website": "https://parksaustralia.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "sydney-opera-house-trust",
+  "name": "Sydney Opera House Trust",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.sydneyoperahouse.com/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

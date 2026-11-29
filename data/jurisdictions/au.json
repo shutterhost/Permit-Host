@@ -1,0 +1,36 @@
+{
+  "kind": "jurisdiction",
+  "id": "au",
+  "name": "Australia",
+  "parent": null,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "CASA rules apply everywhere in Australia. Flying for fun: no registration, licence or accreditation, and no age limit, but you must follow the drone safety rules: no higher than 120 m, at least 30 m from people and never over anyone, one drone at a time, daylight only, within your own line of sight (not only through a screen or goggles), not through cloud, fog or smoke, not over a populous area (populated beaches, parks, events, sports ovals during games), and clear of emergency operations. Over 250 g: not within 5.5 km of a controlled airport or in its approach and departure paths. 250 g or less: up to 45 m within 5.5 km, outside the airport boundary and clear of the paths. Near smaller airports or within 1.4 km of a helicopter landing site, land quickly if crewed aircraft appear. Flying for any paid work or business, any size: register the drone and hold operator accreditation or a remote pilot licence. National parks, wildlife zones and private property may need separate approval.",
+      "sources": [
+        "casa-safety",
+        "casa-rules"
+      ],
+      "droneState": "allowed-with-conditions"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "casa-safety",
+      "title": "CASA, drone safety rules",
+      "url": "https://www.casa.gov.au/drones/drone-rules/drone-safety-rules",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "casa-rules",
+      "title": "CASA, drone rules for flying for fun (page and video transcript)",
+      "url": "https://www.casa.gov.au/knowyourdrone/drone-rules",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-southland",
+  "name": "Southland",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

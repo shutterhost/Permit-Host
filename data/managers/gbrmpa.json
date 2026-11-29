@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "gbrmpa",
+  "name": "Great Barrier Reef Marine Park Authority",
+  "jurisdiction": "au-qld",
+  "website": "https://www.gbrmpa.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

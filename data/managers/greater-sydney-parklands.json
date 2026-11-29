@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "greater-sydney-parklands",
+  "name": "Greater Sydney Parklands",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.greatersydneyparklands.nsw.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "location",
+  "id": "sydney-opera-house",
+  "name": "Sydney Opera House",
+  "manager": "sydney-opera-house-trust",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "sydney opera house drone",
+    "sydney opera house photoshoot"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "the Opera House"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Allowed without permission, including posting to personal social media, as long as the profile earns no revenue and isn't tied to a commercial brand.",
+      "sources": [
+        "brand-use"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "All commercial filming and photography on site, inside and outside, needs prior written approval. Given only in limited circumstances, and a brand licence is needed if approved. Media outlets go through the Communications Team.",
+      "sources": [
+        "brand-use"
+      ]
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the Opera House"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Allowed outside the building when the images are for the couple's personal use. Photographers can use the shots to promote their services if the House is a small part of the backdrop.",
+      "sources": [
+        "brand-use"
+      ]
+    },
+    "cost": {
+      "status": "not-stated",
+      "ask": "the Opera House"
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "At least 3 business days to review a request.",
+      "sources": [
+        "brand-use"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Brand Use Request Application Form: https://www.sydneyoperahouse.com/form/brand-usage-request",
+      "sources": [
+        "brand-use"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "If the House is the dominant subject, commercial use needs approval; sharing the frame equally with other harbour elements (Bridge, skyline) is allowed. Drones and professional cameras are prohibited items under the ticket and event terms, which apply to events and performances.",
+      "sources": [
+        "brand-use",
+        "terms"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "the Opera House"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "brand-use",
+      "title": "Sydney Opera House, brand use requests",
+      "url": "https://www.sydneyoperahouse.com/brand-use-requests",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "terms",
+      "title": "Sydney Opera House, general terms and conditions for tickets and attendance at events (December 2025)",
+      "url": "https://www.sydneyoperahouse.com/general-terms-and-conditions-tickets-and-attendance-events",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "manual"
+    }
+  ]
+}

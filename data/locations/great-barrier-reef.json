@@ -1,0 +1,134 @@
+{
+  "kind": "location",
+  "id": "great-barrier-reef",
+  "name": "Great Barrier Reef Marine Park",
+  "manager": "gbrmpa",
+  "jurisdiction": "au-qld",
+  "searchTerms": [
+    "great barrier reef drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No permission needed if it counts as low impact: under 5 kg, out of aircraft exclusion areas, at least 20 m from turtles, 30 m from crocodiles and dugongs, 75 m from seabirds, whale and dolphin approach distances apply, and CASA rules followed. Drones over 2 kg on island national parks need a QPWS permit.",
+      "sources": [
+        "assessment",
+        "guidelines",
+        "cairns"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Allowed without permission in most zones if low impact: hand-held or free-standing gear, nothing left unattended, no tripods on coral, no touching, feeding or disturbing wildlife. Permission in Preservation Zones is unlikely.",
+      "sources": [
+        "guidelines",
+        "assessment"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial photography that meets the low impact rules needs no permission; anything else needs a permit. On island national parks (Cairns area guide): 10 people or fewer with hand-held gear needs no permit but an online notification 14 days ahead; more people, props, lighting or shade needs a QPWS permit.",
+      "sources": [
+        "guidelines",
+        "cairns"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a tourist program or other commercial activity, such as a tour or workshop from a vessel, needs a Marine Parks permit. Guided tours on island national parks also need a QPWS Commercial Activity Permit.",
+      "sources": [
+        "cairns"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Small beach weddings without large groups or structures may count as low impact. Organised events and functions need a QPWS permit, and event vessels or aircraft need a Marine Parks permit. Advice: permitsGBR@des.qld.gov.au.",
+      "sources": [
+        "cairns"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Marine Parks permit assessment fee 2026: $980 (fewer than 25 passengers), $1,410 (25 to 50), $2,560 (51 to 100), non-refundable. QPWS permit and notification fees not stated.",
+      "sources": [
+        "fee"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Assessment can take more than eight weeks. The QPWS island notification is due at least 14 days before entry.",
+      "sources": [
+        "cairns"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Pre-lodgement meeting: assessments@gbrmpa.gov.au or 07 4750 0700, then the Reef Authority's permit application with the filming checklist. Islands: permitsGBR@des.qld.gov.au.",
+      "sources": [
+        "checklist",
+        "cairns"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Recording in Preservation Zones unlikely. Raine Island, Moulter Cay and Maclennan Cay have their own rules. No filming at Michaelmas Cay. No strobe lighting or pyrotechnics. No lights near nesting turtles or hatchlings.",
+      "sources": [
+        "guidelines",
+        "cairns"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Consider Traditional Owner heritage and cultural intellectual property, talk with Traditional Owners when recording it (the Ask First guide is recommended), and don't disturb cultural sites.",
+      "sources": [
+        "guidelines",
+        "checklist"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "assessment",
+      "title": "GBRMPA, activity assessment: photography, filming and sound recording",
+      "url": "https://elibrary.gbrmpa.gov.au/entities/publication/af8d89ea-0666-4e72-b25a-26ced1d39f28/full",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guidelines",
+      "title": "GBRMPA, photography, filming and sound recording guidelines, Revision 1 (2019)",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/ddfb4e3d-afc8-40dd-afab-b7c847f851e5/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee",
+      "title": "GBRMPA, permit application assessment fee 2026",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/9fdb7ba0-ad51-4e46-8fdd-ad217e43d8f0/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "checklist",
+      "title": "GBRMPA, filming application checklist",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/069fd138-8f99-4755-b85a-2ac4a83f2f29/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cairns",
+      "title": "GBRMPA and QPWS, guide to tourism and commercial activities in the Cairns area (2023)",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/9ad5705c-59ec-4565-b83c-f63772345027/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

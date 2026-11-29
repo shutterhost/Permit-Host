@@ -1,0 +1,132 @@
+{
+  "kind": "location",
+  "id": "queenstown",
+  "name": "Queenstown",
+  "manager": "qldc",
+  "jurisdiction": "nz-otago",
+  "searchTerms": [
+    "queenstown drone",
+    "queenstown photoshoot"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "QLDC isn't approving drone flights over its land or property unless the operator holds CAA Part 102 certification, which rules out ordinary recreational flying over council land. DOC land around town needs a DOC permit.",
+      "sources": [
+        "drones"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the council (permits cover commercial work only)"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A film permit is needed for any commercial filming or photography on council land, roads included. Low impact (crew of up to 5, handheld, no disruption) still needs a permit. Commercial drone filming also needs Part 102 certification.",
+      "sources": [
+        "film",
+        "fee-schedule"
+      ]
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Wedding and Civil Union Reserve Permit for ceremonies in parks and reserves. Up to 30 people (40 at Queenstown Gardens), photographer included, for 2 hours at most including set-up. No arches, decorations, confetti, amplified sound or exclusive use. Photographers stay on paths and lawns.",
+      "sources": [
+        "weddings",
+        "wedding-guide"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Film permits: low impact free, medium $250 + GST a day, high $500 + GST a day (schedule dated July 2022). Wedding permits: an hourly rate by zone, figures not stated.",
+      "sources": [
+        "fee-schedule",
+        "wedding-guide"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Film permits: 5 working days from a complete application, longer for roads, water or set builds. Weddings: not stated.",
+      "sources": [
+        "film"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Film: the FilmApp portal, with a site map, $2 million public liability and a health and safety plan; film@qldc.govt.nz, 03 441 0486. Weddings: services@qldc.govt.nz, 03 441 0499.",
+      "sources": [
+        "film",
+        "weddings"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Filming at Queenstown or Wānaka airports needs a separate permit from Queenstown Airport Corporation. Reserve permits are under the Reserves Act 1977, and public access must stay open.",
+      "sources": [
+        "film",
+        "reserve-terms"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "the council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "film",
+      "title": "QLDC, film permits",
+      "url": "https://www.qldc.govt.nz/community/event-planning-and-venues/useful-event-resources/film-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "QLDC, tiered film permit fee schedule (PDF)",
+      "url": "https://www.qldc.govt.nz/media/unwhr1qj/qldc-tiered-film-permit-fee-schedule-2023-revised-per-day.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "QLDC, drones",
+      "url": "https://www.qldc.govt.nz/services/permits/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "QLDC, weddings and civil unions",
+      "url": "https://www.qldc.govt.nz/community/event-planning-and-venues/useful-event-resources/weddings-and-civil-unions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-guide",
+      "title": "QLDC, wedding and civil union guidelines (PDF, September 2025)",
+      "url": "https://www.qldc.govt.nz/media/l11pjql2/qldc_venue-guide-a4_wedding-civil-union-guidelines_sep25.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "reserve-terms",
+      "title": "QLDC, terms and conditions of reserve permits",
+      "url": "https://www.qldc.govt.nz/community/event-planning-and-venues/terms-and-conditions-of-reserve-permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-qld",
+  "name": "Queensland",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

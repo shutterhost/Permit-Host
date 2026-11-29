@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "waverley-council",
+  "name": "Waverley Council",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.waverley.nsw.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

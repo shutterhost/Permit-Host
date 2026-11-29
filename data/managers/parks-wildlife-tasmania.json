@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "parks-wildlife-tasmania",
+  "name": "Parks and Wildlife Service Tasmania",
+  "jurisdiction": "au-tas",
+  "website": "https://parks.tas.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

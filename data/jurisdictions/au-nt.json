@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-nt",
+  "name": "Northern Territory",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "location",
+  "id": "milford-sound",
+  "name": "Milford Sound / Piopiotahi",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "milford sound drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit (see DOC's rules for all conservation land). Milford's zone colour on DOC's drone map is not stated.",
+      "sources": [
+        "milford"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. One-off concession: up to 3 months, minor effects, not the same spot more than once in three years. Longer than 3 months needs a longer term concession. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "news-media",
+        "business"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. Guided day walks under 8 hours on listed tracks may use a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming"
+      ]
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category, from $740 + GST, may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green) or $2,450 (orange) plus a $360 management fee, then $250 half day or $500 full day.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi consultation takes 20 to 40 working days and complex applications take months. Conforming tracks about 20 working days. Green zone commercial drone permits 5 working days.",
+      "sources": [
+        "processing",
+        "conforming",
+        "drones-com"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms to permissions@doc.govt.nz (free pre-application advice). Green zone recreational drone permits online: https://permits-licences.doc.govt.nz/apply-to-fly-green-zones/",
+      "sources": [
+        "process",
+        "filming",
+        "drones-com"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Concession holders follow the DOC and Film New Zealand code of practice for filming on conservation land. Aircraft at Milford need noise abatement certification, and landings on DOC land need a concession.",
+      "sources": [
+        "filming",
+        "aircraft"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply. No Milford specific guideline is stated.",
+      "sources": [
+        "process",
+        "news-media"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "milford",
+      "title": "DOC, Milford Sound / Piopiotahi area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-sound-piopiotahi-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "business",
+      "title": "DOC, running your business or activity on DOC land",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aircraft",
+      "title": "DOC, aircraft activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/aircraft-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "news-media",
+      "title": "DOC, news media access",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/news-media-access/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

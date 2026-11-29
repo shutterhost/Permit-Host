@@ -1,0 +1,20 @@
+{
+  "name": "permithost",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PermitHost: drone and photography permit rules by location, for Australia, New Zealand and Antarctica. Part of the Shutter Host family.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "tsx scripts/validate-data.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

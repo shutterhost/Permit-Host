@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-otago",
+  "name": "Otago",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

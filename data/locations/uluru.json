@@ -1,0 +1,144 @@
+{
+  "kind": "location",
+  "id": "uluru",
+  "name": "Uluru-Kata Tjuta National Park",
+  "manager": "parks-australia",
+  "jurisdiction": "au-nt",
+  "searchTerms": [
+    "uluru drone",
+    "uluru photography permit"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Banned under the EPBC Act and the park's management plan, with penalties. A permit is approved only in exceptional circumstances, after consultation with the Central Land Council.",
+      "sources": [
+        "permits",
+        "media-guide"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit for personal use, but the media guidelines still apply: no photos of signed sensitive sites, and ask before photographing Anangu. The park closes at night, so night sky shots are taken from outside it.",
+      "sources": [
+        "photography",
+        "media-guide",
+        "culture"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed for any commercial use or public display, including selling images, influencers, bloggers and tour operators, and even images of the park taken from outside it. Small one-off shoots use a permit, bigger ones a licence. Images must go to the Media Office for approval before use.",
+      "sources": [
+        "media-guide",
+        "media-centre"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running commercial tours or other activities needs its own permit. After-hours astrophotography only through an authorised tour operator.",
+      "sources": [
+        "permits",
+        "media-guide"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photographers need a permit, and hosting an event also needs a permit. Wedding fees are not stated.",
+      "sources": [
+        "media-guide",
+        "permits"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Filming $250 a day; still photography $20 a day, non-refundable and paid in advance. Licence fees are negotiated. Fees for Anangu involvement are paid directly to them.",
+      "sources": [
+        "media-guide"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Up to 14 days for a permit, 28 days for a licence. Drone proposals take longer.",
+      "sources": [
+        "media-guide"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Online through DCCEEW's media and artists permits page, after an online induction and the briefing videos. Enquiries: Uluru.Info@dcceew.gov.au.",
+      "sources": [
+        "photography",
+        "dcceew"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Public roads, car parks, viewing platforms and paths only. No photography in the Cultural Centre. No images of the old climb. VR and 360 degree photography generally not allowed. Advertising limited (no cars, fashion or alcohol).",
+      "sources": [
+        "media-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Photographing sensitive sites is prohibited. Kata Tjuta: no images on the Valley of the Winds walk; sunset area shots must show three complete domes, dune area shots five; Walpa Gorge with both sides in frame. Uluru's north-east face: wide shots from a distance only. No rock art without approval and Anangu present. No images of people who have died. A talent release for Anangu at work.",
+      "sources": [
+        "media-guide",
+        "culture"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "permits",
+      "title": "Uluru-Kata Tjuta National Park, permits",
+      "url": "https://uluru.gov.au/plan/buy-your-pass/permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "photography",
+      "title": "Uluru-Kata Tjuta National Park, photography",
+      "url": "https://uluru.gov.au/things-do/activities/photography/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media-centre",
+      "title": "Uluru-Kata Tjuta National Park, media centre",
+      "url": "https://uluru.gov.au/news/media-centre/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media-guide",
+      "title": "Uluru-Kata Tjuta National Park, media guidelines (PDF, updated 2021)",
+      "url": "https://uluru.gov.au/static/27cb169f475f558b006a4173fbd846f0/uktnp-document-uktnp-media-guidelines-apr22.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "culture",
+      "title": "Uluru-Kata Tjuta National Park, respecting culture",
+      "url": "https://uluru.gov.au/discover/culture/respecting-culture/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dcceew",
+      "title": "DCCEEW, Uluru media and artists permits (linked, page blocked automated access)",
+      "url": "https://www.dcceew.gov.au/parks-heritage/national-parks/uluru-kata-tjuta-national-park/permits-licences-and-leases/media-and-artists",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "manual"
+    }
+  ]
+}

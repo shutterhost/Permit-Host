@@ -1,0 +1,73 @@
+# PermitHost: product plan
+
+The working plan, with the keyword research and the first entries, is kept in
+the PermitHost plan document. This is the short version for the repo.
+
+## What it is
+
+PermitHost answers two questions: can I fly my drone here, and do I need a
+permit to shoot here? Search a location in Australia, New Zealand or
+Antarctica and get the drone rules first, then the photo rules, the land
+manager and a link to the official source.
+
+Drones lead because that is what people search for. Keyword research across 77
+candidate locations found drone searches carried almost all the demand, and
+"photography permit" searches barely registered.
+
+## Who it's for
+
+- Hobbyists and drone pilots bring the search traffic.
+- Workshop and tour leaders are the paying audience for the commercial permit
+  detail, and reach it through EventHost and Shutter Host rather than Google.
+
+## Launch scope
+
+24 locations where people actually search, plus three drone rules hubs.
+
+- Australia (15): Bondi Beach, Centennial Park, Uluru, Sydney Opera House, Blue
+  Mountains, Bruny Island, Cradle Mountain, Great Barrier Reef, Jervis Bay,
+  Kangaroo Island, Kings Park, Phillip Island, Rottnest Island, Royal National
+  Park, Whitehaven Beach
+- New Zealand (8): Queenstown, Lake Tekapo, Abel Tasman, Cathedral Cove,
+  Milford Sound, Piha, Roys Peak, Tongariro Alpine Crossing
+- Antarctica (1): one general page
+- Hubs (3): drone rules in Australian national parks, in New Zealand, and in
+  Antarctica
+
+10 of the 24 are researched and in `data/locations/`.
+
+## Free and paid
+
+- Free on every page: the drone rules and the basic photo answer. That is what
+  ranks.
+- Paid, through the Hub's billing and included in the Shutter Host bundle:
+  commercial, workshop and wedding permit detail, saved locations, alerts when a
+  saved location's rules change, a permit checklist per EventHost event, and
+  renewal and lead time reminders. Standalone price to be set once the free
+  site has traffic.
+
+## Hosting
+
+Its own subdomain. Paid features use the Hub's sign-in and billing, enforced on
+the server.
+
+## Keeping it accurate
+
+- Every source is rechecked monthly. Pages that allow it are checked by a
+  script that flags changes; pages behind bot checks are checked by hand.
+- Flagged entries are reviewed by a person before the next check.
+- Entries not verified in 6 months show a "may be out of date" note.
+- A short disclaimer on every page: this is a guide, the land manager's word is
+  final.
+
+## Build steps
+
+1. Plan and name agreed.
+2. Keyword research: done.
+3. Data schema and validator: done (this repo).
+4. First 10 entries: done.
+5. Static site on its own subdomain: location, land manager and state pages,
+   search, schema markup, sitemap.
+6. The remaining 14 locations and the 3 hubs, then launch the free site.
+7. Recheck script and changelog.
+8. Paid tier: saved locations, alerts, EventHost link.
