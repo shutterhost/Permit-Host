@@ -1,0 +1,96 @@
+{
+  "kind": "location",
+  "id": "brighton-bathing-boxes",
+  "name": "Brighton Bathing Boxes",
+  "preposition": "at the",
+  "manager": "bayside-council",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "brighton bathing boxes drone",
+    "brighton beach boxes drone",
+    "brighton bathing boxes photography permit",
+    "brighton bathing boxes photoshoot"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "A filming production that takes off or lands drones on Council land needs an additional permit from Council. The page doesn't cover recreational flying, so ask Bayside City Council.",
+      "sources": [
+        "filming"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Council needs a permit for all professional and amateur filming and photography on its parks, road reserves and foreshore, including student, community and emerging productions. It doesn't say whether casual holiday photos count, so ask Council if you're unsure.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A Council filming and photography permit is needed for any commercial filming or photography on the foreshore. Filming below the low water line (on piers or the water) needs a Parks Victoria permit instead.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Bayside City Council"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Private wedding photography and filming don't need a permit. Council suggests checking availability with its Recreation and Events Liaison Officer (03 9599 4687) before shooting in its significant gardens: Bililla, Kamesburgh or the Brighton Town Hall Gardens.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial photography $705 a day, $372 for each consecutive extra day. Commercial filming $1,620 a full day, $904 for a half day (4 hours or less), $826 for each consecutive extra day. Low impact filming (10 people or less) $192 a booking. Amateur or emerging filming $891 a day. Community or student filming $122 a booking. Unit base $280 a day, oversized vehicles (7.5 m or longer) $168 each a day. Late application fee $110.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Apply at least 5 days ahead to avoid the $110 late fee. Letter drop every affected resident and business at least 48 hours before filming.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Apply on Council's filming and photography permit page with a detailed site map (showing where oversized vehicles will park), $20 million public liability insurance, and a copy of the letter you'll drop to affected residents and businesses.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Large scale filming permits aren't issued for beaches between 1 November and 31 March unless an exception is formally approved. A unit base or oversized vehicles need an additional Council permit. All filming must follow Council's local laws and EPA rules.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Bayside City Council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Bayside City Council, filming and photography permit",
+      "url": "https://www.bayside.vic.gov.au/services/facilities-and-venues/filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

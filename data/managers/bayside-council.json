@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "bayside-council",
+  "name": "Bayside City Council",
+  "jurisdiction": "au-vic",
+  "website": "https://www.bayside.vic.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
