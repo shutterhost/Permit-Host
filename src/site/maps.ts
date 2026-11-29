@@ -73,6 +73,7 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "lucky-bay": { source: "capad-terrestrial", feature: "Cape Le Grand National Park", query: "PA_ID='WA_22795'" },
   "mount-field": { source: "capad-terrestrial", feature: "Mount Field National Park", query: "PA_ID='TAS_50246'" },
   "tasman-national-park": { source: "capad-terrestrial", feature: "Tasman National Park", query: "PA_ID='TAS_50254'" },
+  "rainbow-valley": { source: "capad-terrestrial", feature: "Rainbow Valley Conservation Reserve", query: "PA_ID='NT_PA61'" },
   grampians: { source: "capad-terrestrial", feature: "Grampians National Park", query: "PA_ID='VIC_3316'" },
   "wilsons-promontory": { source: "capad-terrestrial", feature: "Wilsons Promontory National Park", query: "PA_ID='VIC_3308'" },
   kakadu: { source: "capad-terrestrial", feature: "Kakadu National Park", query: "PA_ID='CWTH_06'" },
