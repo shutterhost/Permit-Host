@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "australian-antarctic-division",
+  "name": "Australian Antarctic Division (AAD)",
+  "jurisdiction": "aq",
+  "website": "https://www.antarctica.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

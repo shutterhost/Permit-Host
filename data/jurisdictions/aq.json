@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "aq",
+  "name": "Antarctica",
+  "parent": null,
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

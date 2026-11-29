@@ -11,9 +11,10 @@
   "rules": {
     "drones": {
       "status": "stated",
-      "text": "Allowed with conditions. On the island national park, a drone up to 2 kg (with attachments) can be used for commercial filming without a permit; over 2 kg needs a QPWS permit. Over the water, the Marine Park low impact rules apply: under 5 kg, out of aircraft exclusion areas, at least 20 m from turtles, 30 m from dugongs and 75 m from seabirds. CASA rules are harder here: helicopters and seaplanes land on a marked landing area in the middle of the beach, and Hamilton Island airport is close. Birds of prey have attacked drones at the Tongue Point lookout.",
+      "text": "Allowed with conditions. On the island national park, a drone counts as a prescribed structure for commercial filming, but one of 2 kg or less (with attachments) can be exempt from a permit if it is outside a drone restriction area; over 2 kg needs a QPWS permit. Over the water, the Marine Park low impact rules apply: under 5 kg, out of aircraft exclusion areas, at least 20 m from turtles, 30 m from dugongs and 75 m from seabirds. CASA rules are harder here: helicopters and seaplanes land on a marked landing area in the middle of the beach, and Hamilton Island airport is close. Birds of prey have attacked drones at the Tongue Point lookout.",
       "sources": [
         "whitsundays",
+        "bq-filming",
         "guidelines"
       ],
       "droneState": "allowed-with-conditions"
@@ -29,9 +30,10 @@
     },
     "commercial": {
       "status": "stated",
-      "text": "On the island national park: 10 people or fewer, hand-held gear only and no structures needs no permit, but you must lodge an online filming and photography notification before entering. More than 10 people, structures (tables, props, lighting, shade) or a drone over 2 kg needs a QPWS permit. In the Marine Park, filming that isn't low impact needs a Marine Parks permit, and beach (intertidal) work may need one because of crowding and amenity.",
+      "text": "On the island national park: up to 10 people with no prescribed structures needs no permit, but everyone must lodge an online filming and photography notification before entering. 11 or more people, or structures (towers, platforms, generators, vehicles, shelters, or a drone over 2 kg), needs a QPWS Commercial Activity Permit. Cameras, tripods and a one person hide don't count as structures. In the Marine Park, filming that isn't low impact needs a Marine Parks permit, and beach (intertidal) work may need one because of crowding and amenity.",
       "sources": [
         "whitsundays",
+        "bq-filming",
         "guidelines"
       ],
       "permit": "depends"
@@ -54,41 +56,48 @@
     },
     "cost": {
       "status": "stated",
-      "text": "Marine Parks permit assessment fee 2026: $980 (fewer than 25 passengers), $1,410 (25 to 50), $2,560 (51 to 100), non-refundable, due within 21 days of the fee notice. Guided tour operators also pay QPWS daily site fees each quarter. QPWS filming permit fees not stated.",
+      "text": "QPWS filming and photography fees from 1 July 2026: 11 or more people without structures, $434.60 application plus $217.90 a day. With structures, application and daily fee each $217.90 (1 to 5 people), $1,077 (6 to 25), $2,171 (26 to 50), $4,356 (51 or more). Application fees are non-refundable. Guided tour CAP: $413.90 application, permit from $82.80 (3 months or less) to $330.60 (up to a year), plus daily site fees of $2.70 (under 3 hours) or $4.75 a person in national parks, paid quarterly. Marine Parks permit assessment fee 2026: $980 (fewer than 25 passengers), $1,410 (25 to 50), $2,560 (51 to 100), due within 21 days of the fee notice.",
       "sources": [
-        "fee",
-        "whitsundays"
+        "bq-filming",
+        "bq-fees",
+        "whitsundays",
+        "fee"
       ]
     },
     "leadTime": {
       "status": "stated",
-      "text": "The QPWS filming and photography notification is due at least 14 days before entering a QPWS area. Lead time for a full permit not stated, so ask for a pre-lodgement meeting as early as possible.",
+      "text": "The QPWS filming and photography notification is due at least 14 days before entering a QPWS area. Assessment times for a full permit are given at the free pre-lodgement meeting, so ask for one as early as possible.",
       "sources": [
-        "whitsundays"
+        "whitsundays",
+        "bq-filming"
       ]
     },
     "howToApply": {
       "status": "stated",
-      "text": "Island national park permits and notifications through QPWS Online Services (the Parks and Forests Permits Hub). Free pre-lodgement meeting: permitsGBR@des.qld.gov.au. Marine Parks: assessments@gbrmpa.gov.au, then the Reef Authority's permit application with the filming checklist.",
+      "text": "Pay fees and apply through QPWS Online Services, and lodge the filming and photography notification online. Free pre-lodgement meeting: permitsGBR@des.qld.gov.au for the Whitsundays, general enquiries parkaccess@qld.gov.au or (07) 3199 7514. Marine Parks: assessments@gbrmpa.gov.au, then the Reef Authority's permit application with the filming checklist.",
       "sources": [
+        "bq-filming",
+        "bq-fees",
         "whitsundays",
         "checklist"
       ]
     },
     "restrictions": {
       "status": "stated",
-      "text": "The northern end of the beach is a protected area for endorsed commercial operators only. Don't set up in front of the campground. Drone exclusions over nearby significant bird sites (Gulnare Inlet on Whitsunday Island all year, others seasonal). Strict island biosecurity: clean gear and check for seeds and pests. No strobe lighting or pyrotechnics.",
+      "text": "The northern end of the beach is a protected area for endorsed commercial operators only. Don't set up in front of the campground. Drone exclusions over nearby significant bird sites (Gulnare Inlet on Whitsunday Island all year, others seasonal). Filming permit holders need $20 million public liability insurance. Strict island biosecurity: clean gear and check for seeds and pests. No strobe lighting or pyrotechnics.",
       "sources": [
         "whitsundays",
+        "bq-filming",
         "guidelines"
       ]
     },
     "cultural": {
       "status": "stated",
-      "text": "The Traditional Owners of the Whitsundays keep strong connections to the area. Don't touch or disturb cultural sites. Consider Traditional Owner cultural heritage and how it is shown in images, and tell the Reef Authority about any engagement with Traditional Owners in a filming application (the Ask First guide is recommended).",
+      "text": "The Traditional Owners of the Whitsundays keep strong connections to the area. Don't touch or disturb cultural sites. The QPWS filming notification is shared with First Nations people so culturally sensitive areas aren't filmed. Consider Traditional Owner cultural heritage and how it is shown in images, and describe any engagement with Traditional Owners in a Marine Parks filming application (the Ask First guide is recommended).",
       "sources": [
         "whitsundays",
         "recreational",
+        "bq-filming",
         "guidelines",
         "checklist"
       ]
@@ -100,6 +109,22 @@
       "id": "whitsundays",
       "title": "GBRMPA and QPWS, guide to tourism operations and other commercial activities in the Whitsundays (2022)",
       "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/88c627bb-acb7-4cc6-bcf3-813653aecb80/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "bq-filming",
+      "title": "Business Queensland, commercial filming and photography in national parks",
+      "url": "https://www.business.qld.gov.au/industries/hospitality-tourism-sport/tourism/starting-up/regulations/parks-recreation-forests/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "bq-fees",
+      "title": "Business Queensland, forms and fees for Commercial Activity Permits",
+      "url": "https://www.business.qld.gov.au/industries/hospitality-tourism-sport/tourism/starting-up/regulations/parks-recreation-forests/forms-fees",
       "checked": "2026-11-29",
       "readBy": "fetched",
       "recheck": "auto"

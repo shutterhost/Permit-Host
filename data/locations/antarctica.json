@@ -1,0 +1,201 @@
+{
+  "kind": "location",
+  "id": "antarctica",
+  "name": "Antarctica",
+  "manager": "australian-antarctic-division",
+  "jurisdiction": "aq",
+  "searchTerms": [
+    "antarctica drone",
+    "antarctica drone permit"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Needs approval, and who gives it depends on the nationality of the expedition or operator. Australian expeditions and Australian tour operators must list every drone (RPA) flight, by crew or passengers, in their environmental approval application to the AAD, and follow AAD environmental policies, CASA requirements and the IAATO drone rules the AAD points to. Flying over an Antarctic Specially Protected Area counts as entering it and needs a permit. For New Zealand activities, MFAT assesses drone use, and flying in, over or near protected areas needs a permit under the Antarctica (Environmental Protection) Act 1994. Other nationalities go to their own country's competent authority.",
+      "sources": [
+        "aad-tourism",
+        "aad-considerations",
+        "aad-form",
+        "nz-guide"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Every trip south of 60 degrees S needs environmental approval, but a tour operator's approval covers its voyages and the activities on them, so a passenger taking holiday photos needs nothing extra. Private expeditions need their own approval: from the AAD if organised by Australians, from MFAT if organised by New Zealanders, in New Zealand, or departing from it. Don't photograph wildlife in ways that change its behaviour.",
+      "sources": [
+        "aad-approvals",
+        "aad-tourism",
+        "aad-visitors",
+        "mfat-planning"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Any Australian activity, commercial or not, needs AAD environmental approval before it starts, and it can't be approved after the fact. Passengers on an Australian tourist voyage who want to fly drones for their own commercial work are declared in the operator's application, preferably under one approval. In New Zealand, documentary filmmaking and commercial operations need MFAT approval; a documentary using drones from a tourist ship is typically a Preliminary Environmental Evaluation.",
+      "sources": [
+        "aad-approvals",
+        "aad-form",
+        "mfat-planning",
+        "nz-guide"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running tours counts as a tourism operation. Australian operators, departing from anywhere, need AAD environmental approval each season, plus an advance notice, a post visit report and a report of activities. New Zealand tour operators must advise MFAT and get the Minister's permission, and may have to carry an Antarctic Observer to check compliance.",
+      "sources": [
+        "aad-approvals",
+        "aad-tourism",
+        "mfat-travel",
+        "mfat-planning"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "the AAD (eia@aad.gov.au) or MFAT (Antarctica@mfat.govt.nz), or your country's competent authority"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "No application fee is stated by the AAD or MFAT. New Zealand tour operators pay the cost of carrying an Antarctic Observer, and New Zealand approval needs insurance or other arrangements covering search and rescue and medical evacuation. The AAD treats that insurance as good practice rather than mandatory.",
+      "sources": [
+        "mfat-planning",
+        "nz-guide",
+        "aad-form"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Australia: advance notice by 1 September each year for tourist and non-government expeditions, and the application at least 3 months before the start (5 months for large or complex proposals). A Preliminary Assessment takes about 3 months, an Initial Environmental Evaluation at least 5. New Zealand: Advance Notification at least 6 months ahead, EIA by July (October to December trips) or September (January to March), authorisation about a month before you go.",
+      "sources": [
+        "aad-tourism",
+        "aad-steps",
+        "mfat-planning",
+        "nz-guide"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Australians: the AAD's Environmental Approval application form (and advance notification form for tourist and non-government vessels) to eia@aad.gov.au. New Zealand: the Activities in Antarctica Advance Notification form to Antarctica@mfat.govt.nz (+64 4 439 8000), then the EIA template MFAT sends. Everyone else: the national competent authority of their own country. Permits (protected areas, wildlife) are applied for within the same assessment.",
+      "sources": [
+        "aad-approvals",
+        "aad-steps",
+        "mfat-planning",
+        "nz-guide"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Entering an Antarctic Specially Protected Area needs a permit, and activity in a Specially Managed Area must follow its management plan. Disturbing birds or seals, or using an aircraft in a way that disturbs a concentration of them, is an offence without a permit. Take nothing (rocks, bones, feathers, fossils). Get permission before visiting a research station and reconfirm 24 to 72 hours ahead. Heard Island and McDonald Islands need an AAD permit whatever your nationality; Macquarie Island is managed by Tasmania.",
+      "sources": [
+        "aad-legislation",
+        "aad-considerations",
+        "aad-visitors"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Historic sites and monuments are protected: damaging or removing them or their artefacts is an offence that can't be permitted. All the historic huts in the Ross Sea region are Specially Protected Areas and need a permit to enter; the Antarctic Heritage Trust has a code of conduct for hut visitors.",
+      "sources": [
+        "aad-legislation",
+        "aad-visitors",
+        "nz-guide"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "MFAT's planning page says to submit the Advance Notification at least 6 months before the activity, but MFAT's guide (and the same page) gives indicative dates of 1 June for October to December activities and 1 August for January to March, which can be under 6 months.",
+      "sources": [
+        "mfat-planning",
+        "nz-guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "aad-approvals",
+      "title": "Australian Antarctic Division, environmental approval requirements",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-steps",
+      "title": "Australian Antarctic Division, environmental impact assessment: key steps",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/environmental-impact-assessment-key-steps/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-considerations",
+      "title": "Australian Antarctic Division, environmental impact assessment: key considerations",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/environmental-impact-assessment-key-considerations/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-tourism",
+      "title": "Australian Antarctic Division, tourism and non-government expeditions",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/tourism-and-non-government-expeditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-legislation",
+      "title": "Australian Antarctic Division, Antarctic environmental legislation",
+      "url": "https://www.antarctica.gov.au/about-antarctica/environment/environmental-impact-assessment-approvals-and-permits/legislation/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-visitors",
+      "title": "Australian Antarctic Division, Antarctic visitor guidelines",
+      "url": "https://www.antarctica.gov.au/about-antarctica/tourism/visitor-guidelines/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-form",
+      "title": "Australian Antarctic Division, environmental approval application form 2026 to 2028 (PDF)",
+      "url": "https://www.antarctica.gov.au/site/assets/files/49282/environmental_approval_application_form_2026-2028.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mfat-travel",
+      "title": "MFAT, travelling to Antarctica",
+      "url": "https://www.mfat.govt.nz/en/environment/antarctica-and-the-southern-ocean/travelling-to-antarctica",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mfat-planning",
+      "title": "MFAT, considering or planning activities in Antarctica",
+      "url": "https://www.mfat.govt.nz/en/environment/antarctica-and-the-southern-ocean/travelling-to-antarctica/considering-planning-activities-in-antarctica",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nz-guide",
+      "title": "MFAT, Planning Activities in Antarctica: New Zealand Processes for Approval (PDF, July 2026)",
+      "url": "https://www.mfat.govt.nz/assets/Environment/Antarctica-and-the-Southern-Ocean/Planning-activities-in-Antarctica/Planning-Activities-in-Antarctica-New-Zealand-Processes-for-Approval.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
