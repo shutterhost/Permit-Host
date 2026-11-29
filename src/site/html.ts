@@ -28,6 +28,16 @@ export function niceDate(iso: string): string {
   return `${d} ${MONTHS.at(m - 1)} ${y}`;
 }
 
+/**
+ * A short hash of the stylesheets, set by the build. Added to their links so a
+ * browser fetches the new styles as soon as they change, instead of pairing a
+ * new page with an old cached stylesheet.
+ */
+let assetVersion = "";
+export function setAssetVersion(version: string): void {
+  assetVersion = version;
+}
+
 export interface PageMeta {
   title: string;
   description: string;
@@ -53,8 +63,8 @@ export function layout(meta: PageMeta, body: string): string {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap">
-<link rel="stylesheet" href="${meta.root}tokens.css">
-<link rel="stylesheet" href="${meta.root}styles.css">
+<link rel="stylesheet" href="${meta.root}tokens.css${assetVersion ? `?v=${assetVersion}` : ""}">
+<link rel="stylesheet" href="${meta.root}styles.css${assetVersion ? `?v=${assetVersion}` : ""}">
 ${ld}
 </head>
 <body>
