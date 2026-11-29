@@ -6,6 +6,7 @@ import { countryPath, esc, layout } from "./html.ts";
 import { DRONE_QUESTION, HOME_PHOTO, credit, img } from "./photos.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 import { searchForm } from "./search.ts";
+import { regionOf } from "./hub.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
   const countries = [...data.jurisdictions.values()].filter((j) => j.parent === null);
@@ -15,12 +16,27 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
         .filter((l) => chain(data, l).some((e) => e.id === country.id))
         .sort((a, b) => a.name.localeCompare(b.name));
       if (!spots.length) return "";
-      const items = spots
-        .map(
-          (l) => `<a class="spot" href="${locationPath(l)}"><strong>${esc(l.name)}</strong>${dronePill(l)}<small>${esc(data.managers.get(l.manager)?.name ?? "")}</small></a>`,
-        )
-        .join("");
-      return `<section class="band pt0"><div class="wrap"><h2>${spots.length >= 2 ? `<a href="${countryPath(country.name)}">${esc(country.name)}</a>` : esc(country.name)}</h2><div class="list">${items}</div></div></section>`;
+      const card = (l: (typeof spots)[number]) =>
+        `<a class="spot" href="${locationPath(l)}"><strong>${esc(l.name)}</strong>${dronePill(l)}<small>${esc(data.managers.get(l.manager)?.name ?? "")}</small></a>`;
+      // Group by state or region, each a collapsed section (plain <details>,
+      // so it opens without scripts). A country with one region shows its
+      // places directly.
+      const regions = new Map<string, typeof spots>();
+      for (const l of spots) {
+        const r = regionOf(data, l, country);
+        regions.set(r, [...(regions.get(r) ?? []), l]);
+      }
+      const inner =
+        regions.size < 2
+          ? `<div class="list">${spots.map(card).join("")}</div>`
+          : [...regions.entries()]
+              .sort(([a], [b]) => a.localeCompare(b))
+              .map(
+                ([region, list]) =>
+                  `<details class="region"><summary><span>${esc(region)}</span><small>${list.length} ${list.length === 1 ? "place" : "places"}</small></summary><div class="list">${list.map(card).join("")}</div></details>`,
+              )
+              .join("");
+      return `<section class="band pt0"><div class="wrap"><h2>${spots.length >= 2 ? `<a href="${countryPath(country.name)}">${esc(country.name)}</a>` : esc(country.name)}</h2>${inner}</div></section>`;
     })
     .join("");
   const body = `<section class="cover">

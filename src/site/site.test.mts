@@ -112,3 +112,11 @@ for (const [id, m] of maps) {
 assert.ok(!renderLocation(data, "bondi-beach", { ...opts, maps }).includes('class="map"'));
 
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);
+
+// The home page groups each country by state or region, in collapsed sections.
+{
+  const home = renderIndex(data, opts);
+  assert.ok(home.includes('<details class="region"><summary><span>Victoria</span>'), "home: Victoria section");
+  assert.ok(!home.includes("<details open"), "home: sections start collapsed");
+  for (const l of data.locations.values()) assert.ok(home.includes(`href="${l.id}/"`), `home: ${l.id} listed`);
+}

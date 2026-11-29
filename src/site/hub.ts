@@ -31,7 +31,7 @@ export function locationsIn(data: Data, country: Jurisdiction): Location[] {
 }
 
 /** The state or region a location sits in (its jurisdiction below the country). */
-function regionOf(data: Data, location: Location, country: Jurisdiction): string {
+export function regionOf(data: Data, location: Location, country: Jurisdiction): string {
   const j = data.jurisdictions.get(location.jurisdiction);
   return j && j.id !== country.id ? j.name : country.name;
 }
