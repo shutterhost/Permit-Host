@@ -148,6 +148,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "coorong": { source: "capad-terrestrial", feature: "Coorong National Park", query: "PA_ID='SA_0014'" },
   "deep-creek": { source: "capad-terrestrial", feature: "Deep Creek National Park", query: "PA_ID='SA_0001'" },
   "mount-remarkable": { source: "capad-terrestrial", feature: "Mount Remarkable National Park", query: "PA_ID='SA_0002'" },
+  "barrington-tops": { source: "capad-terrestrial", feature: "Barrington Tops National Park", query: "PA_ID='NSW_N0002'" },
+  "mount-kaputar": { source: "capad-terrestrial", feature: "Mount Kaputar National Park", query: "PA_ID='NSW_N0038'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
