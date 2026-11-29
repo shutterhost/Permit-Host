@@ -19,9 +19,9 @@ the product and `docs/DATA.md` for the data.
 
 ## Security
 
-- The free pages are public. Paid features (saved locations, alerts, the
-  commercial and workshop detail) will sit behind the Hub's sign-in and billing,
-  enforced on the server, never only by hiding things in the UI.
+- All permit content is free and public. Account features (saved locations and
+  rule change alerts, on a free Shutter Host account) will use the Hub's
+  sign-in, enforced on the server, never only by hiding things in the UI.
 - Do not add an external service, analytics or a remote font without a clear
   reason, and send no personal data to a service that does not need it.
 

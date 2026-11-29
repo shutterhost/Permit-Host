@@ -1,13 +1,9 @@
-// Renders one location's public page. Costs and lead times are paid detail:
-// they are never written into these pages, so they cannot be read from the
-// page source. The Hub will serve them to members.
+// Renders one location's public page. Everything is free to read, fees and
+// lead times included: the full answer is what ranks and what people trust.
 
 import { chain, resolve, type Data, type Layer } from "../shared/resolve.ts";
 import type { DroneState, Field, FieldName, Location, PermitAnswer, Source } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
-
-/** Fields only members see. Never rendered on a public page. */
-export const LOCKED_FIELDS: readonly FieldName[] = ["cost", "leadTime"];
 
 export const HUB_URL = "https://hub.shutterhost.com.au/";
 
@@ -31,8 +27,6 @@ const PERMIT_LABEL: Record<PermitAnswer, string> = {
   licence: "Licence",
   depends: "Depends",
 };
-
-const LOCK = `<span class="lock"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 5V4a3 3 0 0 1 6 0v1h1v7H2V5zm2 0h2V4a1 1 0 0 0-2 0z"/></svg>Members</span>`;
 
 export function droneState(location: Location): DroneState | null {
   const f = location.rules.drones;
@@ -85,10 +79,9 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   const own = (name: FieldName) => resolved[name][0];
   const name = location.name;
 
-  // Every source cited by what this page shows (locked fields excluded).
+  // Every source cited by what this page shows.
   const shown = new Map<string, Source>();
-  for (const [field, list] of Object.entries(resolved) as [FieldName, Layer[]][]) {
-    if (LOCKED_FIELDS.includes(field)) continue;
+  for (const list of Object.values(resolved) as Layer[][]) {
     for (const layer of list) for (const s of layer.sources) shown.set(s.url, s);
   }
   const sources = [...shown.values()];
@@ -113,12 +106,11 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   // Quick table.
   const row = (label: string, field: FieldName) => {
     const f = location.rules[field];
-    const free = f?.status === "stated" && f.permit === "no";
-    return `<tr><td>${esc(label)}</td><td data-l="Permit">${permitCell(f)}</td><td data-l="Cost and lead time">${free ? "None needed" : LOCK}</td></tr>`;
+    return `<tr><td>${esc(label)}</td><td data-l="Permit">${permitCell(f)}</td></tr>`;
   };
-  const droneRow = `<tr><td>Drone, for fun</td><td data-l="Permit">${state ? esc(state === "permit-needed" ? "Yes" : state === "banned" ? "Banned" : state === "allowed" ? "No" : "Conditions") : `<span class="ask">Not stated</span>`}</td><td data-l="Cost and lead time">${state === "banned" ? "-" : LOCK}</td></tr>`;
+  const droneRow = `<tr><td>Drone, for fun</td><td data-l="Permit">${state ? esc(state === "permit-needed" ? "Yes" : state === "banned" ? "Banned" : state === "allowed" ? "No" : "Conditions") : `<span class="ask">Not stated</span>`}</td></tr>`;
 
-  // What no source states (locked fields included: saying a gap exists gives nothing away).
+  // What no source states.
   const gaps = (Object.keys(location.rules) as FieldName[])
     .map((f) => [f, location.rules[f]] as const)
     .filter(([, f]) => f?.status === "not-stated")
@@ -126,7 +118,6 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
     .join("");
 
   const conflicts = location.conflicts
-    .filter((c) => !LOCKED_FIELDS.includes(c.field))
     .map((c) => `<li>${esc(FIELD_NAMES[c.field])}: ${esc(c.text)}</li>`)
     .join("");
 
@@ -189,7 +180,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
 <section class="band pt0"><div class="wrap">
   <h2>Do I need a permit to shoot here?</h2>
   <div class="scroll"><table class="stack">
-    <thead><tr><th>Shoot type</th><th>Permit</th><th>Cost and lead time</th></tr></thead>
+    <thead><tr><th>Shoot type</th><th>Permit</th></tr></thead>
     <tbody>${row("Personal photos", "personal")}${row("Commercial", "commercial")}${row("Paid workshop or tour", "workshops")}${row("Wedding", "weddings")}${droneRow}</tbody>
   </table></div>
 </div></section>
@@ -201,6 +192,8 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   ${card("Weddings", own("weddings"))}
   ${card("Cultural guidelines", own("cultural"))}
   ${card("Restrictions", own("restrictions"))}
+  ${card("Fees", own("cost"))}
+  ${card("How far ahead to apply", own("leadTime"))}
   ${card("How to apply", own("howToApply"))}
   ${gaps ? `<div class="card gap"><h3>Not stated by the sources</h3><ul>${gaps}</ul></div>` : ""}
   ${conflicts ? `<div class="card gap"><h3>Official pages disagree</h3><ul>${conflicts}</ul><p class="src">Confirm with the land manager.</p></div>` : ""}
@@ -208,8 +201,8 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
 
 <section class="band pt0"><div class="wrap">
   <div class="paid">
-    <div><h2>Running a workshop, tour or wedding here?</h2><p>Members get every fee and lead time, and an email when ${esc(manager?.name ?? "the land manager")} changes any of it.</p></div>
-    <a class="btn" href="${HUB_URL}">Unlock with Shutter Host</a>
+    <div><h2>Running a workshop, tour or wedding here?</h2><p>Shutter Host has tools for photographers who run events: listings, bookings, gear and more.</p></div>
+    <a class="btn" href="${HUB_URL}">See Shutter Host</a>
   </div>
 </div></section>
 
@@ -218,7 +211,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
     <h2>Last changed</h2>
     <ul class="log"><li><b>${esc(checked ? niceDate(checked) : "Not yet checked")}</b>First checked. <span>No changes recorded yet.</span></li></ul>
   </div>
-  <div class="alert"><h3>Get told when these rules change</h3><p>Save ${esc(name)} and get an email when its rules change.</p><a class="btn" href="${HUB_URL}">Save and get alerts</a></div>
+  <div class="alert"><h3>Get told when these rules change</h3><p>Rule change alerts are coming for free Shutter Host accounts: save ${esc(name)} and get an email when its rules change.</p><a class="btn" href="${HUB_URL}">Get a free account</a></div>
 </div></section>
 
 <section class="band pt0"><div class="wrap">
