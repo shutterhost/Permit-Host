@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-auckland",
+  "name": "Auckland",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

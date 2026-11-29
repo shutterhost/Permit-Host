@@ -1,0 +1,207 @@
+{
+  "kind": "location",
+  "id": "kalbarri",
+  "name": "Kalbarri National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "kalbarri drone",
+    "kalbarri national park drone",
+    "natures window drone",
+    "kalbarri skywalk drone",
+    "kalbarri photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational flying needs no DBCA approval. The park's visitor guide says drones mustn't endanger or bother visitors or disturb wildlife, must never fly above people, and CASA rules apply (30 m from people). DBCA asks you to contact the district office before each flight. Commercial drone work needs a filming licence or lawful authority, and must not fly over recreation sites, day use areas, car parks, trails, beaches, lookouts or gorges, nor over known Aboriginal cultural sites without the Traditional Owners' permission. Licensed tour operators must also keep drones out of gorges and 100 m back from gorge mouths and rims.",
+      "sources": [
+        "drones",
+        "visitor-guide",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay off Nature's Window and cliff overhangs.",
+      "sources": [
+        "filming-handbook",
+        "natures-window"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. Crews must not climb or stand on top of Nature's Window or on cliff overhangs, and must not take images that show people doing so.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators in Kalbarri must complete an activity registration form from the park office before overnight bushwalks, climbing, abseiling, canoeing, kayaking or rafting, agree climbing and abseiling sites with the senior ranger in charge, and tell the ranger when a trip finishes or changes.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Kalbarri specific wedding rules are published, including for the Skywalk.",
+      "sources": [
+        "filming-handbook",
+        "activities"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people, $10 per motorcycle, paid at entry stations or the Kalbarri Visitor Centre; filming authority holders don't pay entry. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "filming",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Midwest region or Murchison district your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contacts: Kalbarri National Park office (08) 9937 1140, or the Geraldton Parks and Wildlife Office (08) 9964 0901.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "skywalk"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Don't climb on the fragile rock in or above Nature's Window, and keep clear of cliff and gorge edges and overhangs, which are unstable and undercut. From November to March the Loop Trail closes from 7 am and overnight hikes aren't allowed; summer temperatures in the gorge can reach 50 degrees. Keep well back from the water's edge near the coastal cliffs (wave surges). No camping in the park, no fires (gas appliances are fine), and no pets, because 1080 fox baits are laid throughout. Canoeing the Murchison after heavy rain is extremely hazardous. $10 million public liability for commercial work.",
+      "sources": [
+        "natures-window",
+        "visitor-guide",
+        "park",
+        "skywalk",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Nanda people are the Traditional Owners of Kalbarri National Park and welcome visitors who respect its cultural and natural heritage. The park has many Aboriginal heritage sites, including artefacts, mythological places, paintings, a quarry and middens. No park specific photography protocol is published, so DBCA's statewide rules apply: cultural content needs the written consent of the relevant Native Title group or Traditional Owners, and commercial photography on registered Aboriginal sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "visitor-guide",
+        "plan",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Kalbarri National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/kalbarri-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "skywalk",
+      "title": "Explore Parks WA, Kalbarri Skywalk",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/kalbarri-skywalk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "natures-window",
+      "title": "Explore Parks WA, The Loop and Nature's Window",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/loop-and-natures-window",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Kalbarri National Park visitor guide, September 2025 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/5360/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DBCA, Kalbarri National Park management plan 2015 (plan page)",
+      "url": "https://www.dbca.wa.gov.au/management/plans/kalbarri-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 9.1 Kalbarri National Park",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 12.10 Kalbarri National Park",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

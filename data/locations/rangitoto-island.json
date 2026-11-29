@@ -1,0 +1,262 @@
+{
+  "kind": "location",
+  "id": "rangitoto-island",
+  "name": "Rangitoto Island",
+  "preposition": "on",
+  "manager": "doc",
+  "jurisdiction": "nz-auckland",
+  "searchTerms": [
+    "rangitoto island drone",
+    "rangitoto drone",
+    "rangitoto summit photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's Rangitoto pages say flying without one is strictly prohibited (see DOC's rules for all conservation land). The Auckland CMS also says aircraft landings on Rangitoto should not be allowed, and counts hovering above conservation land as a landing; DOC says drones are aircraft. The island's reserve bylaws also need written permission to land or fly any aircraft from the park. The zone colour on DOC's drone map is not stated on any page we could read.",
+      "sources": [
+        "island",
+        "summit",
+        "cms",
+        "drones-com",
+        "bylaws"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated for personal photos. DOC concessions cover filming for commercial purposes. Bookings aren't needed for the summit walk; you get there by ferry, private boat, water taxi or kayak.",
+      "sources": [
+        "filming",
+        "summit"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming needs a DOC permit (a filming concession). The Auckland CMS tests applications outside national parks for conflict with visitors (kept apart in space and time or minimised), protection of conservation values and sites significant to tangata whenua, aircraft use under the aircraft policies, and fit with the outcome for the place. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "island",
+        "filming",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Commercial guides need a DOC permit. Rangitoto isn't on DOC's Auckland conforming tracks schedule, so the conforming tracks permit doesn't cover it: apply for a land based guiding concession. The reserve bylaws also need written permission for an organised meeting or gathering of a club, company or other group. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "island",
+        "guiding",
+        "conforming",
+        "akl-schedule",
+        "bylaws"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings on Rangitoto need a DOC event permit under the Hauraki Gulf Maritime Park bylaws. Family gatherings and informal group walks don't. Business activities need a concession instead.",
+      "sources": [
+        "island",
+        "events"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Event permits (weddings): $100 application fee (not refunded if declined) plus a $150 site fee, or $300 with a marquee, with possible extra site or staff costs. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green or red) or $2,450 (orange), plus a $360 management fee, then $250 half day or $500 full day for photography.",
+      "sources": [
+        "events",
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Event permits: DOC arranges payment within 3 working days of your application and processes it within 10 working days. Concessions: one-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Green zone commercial drone permits 5 working days.",
+      "sources": [
+        "events",
+        "process",
+        "processing",
+        "drones-com"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Events and weddings: email the Hauraki Gulf Maritime Park bylaw permit form to aucklandpermissions@doc.govt.nz, with your name and type of application in the subject line. Filming and guiding: email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz; DOC offers an hour of free pre-application advice. Local information: Kauaeranga Visitor Centre, kauaerangavc@doc.govt.nz, +64 7 867 9080.",
+      "sources": [
+        "events",
+        "filming",
+        "guiding",
+        "process",
+        "island"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Rangitoto is pest free: check, clean and seal your gear before you leave the mainland, and rangers may recheck it on arrival. No dogs or other pets anywhere on the island. Total fire ban (no fires, cigarettes, barbecues or cookers), no camping and no rubbish bins. The controlled mine base is closed because of asbestos. Private boats can drop off and pick up at the wharves but not moor there. The lava fields are rough and very hot in summer, and there is no food or water on the island. The waters around it are the Rangitoto and Motutapu High Protection Area (no recreational fishing). The bylaws also need written permission for tents and other structures and for selling anything, and you must stop amplified sound if an authorised officer asks. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "island",
+        "summit",
+        "pest-free",
+        "hpa",
+        "bylaws",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The summit, Ngā Pona-toru-a-Peretū, is its own scenic reserve. The Auckland CMS says it remains vested in the trustee for the 13 iwi and hapū of Ngā Mana Whenua o Tāmaki Makaurau under the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014, with DOC managing it. Ancient burial caves on the island hold bones brought from Motutapu, and the carved gateway at Rangitoto Wharf represents the ancestor Peretū. DOC says future management will follow a conservation management plan (the Tāmaki Makaurau motu plan), to be jointly approved by Ngā Mana Whenua o Tāmaki Makaurau and the Auckland Conservation Board. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "nature",
+        "cms",
+        "history",
+        "summit",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "island",
+      "title": "DOC, Rangitoto Island",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/rangitoto-island/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "summit",
+      "title": "DOC, Rangitoto Summit Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/rangitoto-island/tracks/rangitoto-summit-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nature",
+      "title": "DOC, Rangitoto Island nature and conservation",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/rangitoto-island/nature-and-conservation/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "history",
+      "title": "DOC, Rangitoto Island history",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/rangitoto-island/historic-rangitoto/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pest-free",
+      "title": "DOC, visiting pest free islands",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/visiting-pest-free-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hpa",
+      "title": "DOC, Rangitoto and Motutapu High Protection Area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/rangitoto-and-motutapu/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "DOC, Hauraki Gulf Marine Park event permits",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/hauraki-gulf-marine-park/hauraki-gulf-maritime-park-bylaw-permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "bylaws",
+      "title": "DOC, Hauraki Gulf Maritime Park and Bay of Islands Maritime and Historic Park bylaws (1984)",
+      "url": "https://www.doc.govt.nz/about-us/our-role/legislation/guides-and-bylaws/hauraki-gulf-maritime-park-and-the-bay-of-islands-maritime-and-historic-park-bylaws/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Auckland Conservation Management Strategy 2014 to 2024, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/auckland-cms/auckland-cms-volume-one.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "akl-schedule",
+      "title": "DOC, Auckland region conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/auckland-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
