@@ -1,0 +1,217 @@
+{
+  "kind": "location",
+  "id": "coorong",
+  "name": "Coorong National Park",
+  "preposition": "in",
+  "manager": "national-parks-sa",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "coorong drone",
+    "coorong national park drone",
+    "younghusband peninsula drone",
+    "42 mile crossing drone",
+    "coorong lagoon drone",
+    "coorong photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Flying a drone over any SA national park, conservation park or other reserve without a permit is an offence, and permits are only considered for scientific research and commercial filming. So there is no recreational flying in Coorong National Park, the Younghusband Peninsula, 42 Mile Crossing and the lagoons included. A commercial drone shoot is applied for as part of the filming permit. The park is bordered by the Encounter and Upper South East Marine Parks, and the same permit rule covers marine park restricted access zones. There are extra rules for drones near whales and other marine mammals. The Coorong is not one of the areas listed with a CASA approved Special Procedure or Fly Neighbourly Advice.",
+      "sources": [
+        "drones",
+        "dew-filming",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for amateur filming or photography in SA's national parks.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed when the shoot is meant to promote a product or service or make money. It is issued as a Commercial Filming Agreement or Photography Permit under the National Parks and Wildlife Act 1972, and the commercial filming guidelines must be followed. The Coorong has no park specific form, so use the one-off projects application. DEW lists the Coorong among its co-managed parks, where processing can take longer, so get in touch early. News media go through the DEW media team instead.",
+      "sources": [
+        "filming",
+        "dew-filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running tours, instructional or educational courses or other activities for a fee in SA's parks needs a Commercial Tour Operator licence, from two months to five years. Three and five year licences need tourism accreditation. Applicants need $10 million public liability and send their current promotional material. Photography workshops aren't named specifically, so confirm with DEW.",
+      "sources": [
+        "cto",
+        "cto-licensed",
+        "cto-costs"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings are among the events that may need an event agreement, for example if there is a paid service, structures, amplified sound, generators or floral arrangements brought in. Exclusive use of a site needs a separate booking. Commercial photography at an event needs a filming and photography permit. Events in co-managed parks need extra approvals and 12 weeks' notice. DEW's filming page counts the Coorong as co-managed but its list of co-management boards and committees doesn't include it, so ask DEW which lead time applies.",
+      "sources": [
+        "events",
+        "dew-filming",
+        "co-management"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Vehicle entry is free; camping from $12.30 a night, paid before you arrive. Commercial Tour Operator licence for 1 April 2026 to 30 March 2027 (GST exempt): 2 months $304, 1 year $434, 3 years $1045, 5 years $1654. From 1 April 2027: $310, $443, $1065 and $1687. Tour operators also pay visitor use fees per guest, per park, per day. Filming applications sent less than 14 days ahead attract late fees. Events may pay entry or hire fees and a bond. The filming permit fee itself is not stated on the pages read.",
+      "sources": [
+        "park",
+        "cto-costs",
+        "dew-filming",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 21 days is recommended, under 14 days attracts late fees, and co-managed parks like this one can take longer, so make contact early. Events and weddings: at least 8 weeks, or 12 weeks for a co-managed park (confirm which applies). Campsites book up to 12 months ahead. Commercial Tour Operator licence: not stated.",
+      "sources": [
+        "dew-filming",
+        "events",
+        "park"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including drones: the one-off projects filming and photography application form on the DEW filming page, emailed to DEW.CTOandFilming@sa.gov.au (enquiries (08) 8204 9060). Tours: the operator application form, insurance and promotional material to the same address. Events and weddings: the event agreement application form, DEW.ParksLicensingandEvents@sa.gov.au. Coorong National Park Information Office: (08) 7133 7270. NPWS Mount Gambier office: (08) 7424 5770. Camping bookings: DEW.SEOnlineBookings@sa.gov.au.",
+      "sources": [
+        "dew-filming",
+        "filming",
+        "cto-licensed",
+        "events",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "To protect nesting hooded plovers, the ocean beach from Tea Tree Crossing north to the Murray Mouth is closed to vehicles from 24 October to 24 December every year. A current alert warns that erosion and dune collapses make Ocean Beach driving high risk; drive only between the high and low water marks, and never behind or within the dunes off designated tracks (off track driving damages Indigenous sites and wildlife, and fines apply). Only registered motorbikes, no quad bikes, and no jet skis or hovercraft in the Coorong. Dogs only on Ocean Beach below the high water mark, on a lead of 2 m or less and driven straight to and from the beach; none in the lagoon waters or anywhere else in the park. No public access to the Tauwitchere barrage, no fishing within 150 m of the barrages or in the Coorong Beach North and South sanctuary zones, and no recreational cockle collecting. Wood fires are banned all year except on the ocean beach foreshore and in designated areas at 42 Mile Crossing (not from 1 November 2026 to 24 March 2027); no fires of any kind on Total Fire Ban days. The park closes on Catastrophic Fire Danger days and may close on Extreme ones. Aircraft can't land or take off in the park. Don't approach or disturb nesting birds. No generators (except where permitted), chainsaws or firearms, and no bins. A filming application has to show it won't affect the park or other visitors, and permits can carry special conditions.",
+      "sources": [
+        "park",
+        "alert",
+        "drones",
+        "dew-filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Coorong is of great cultural significance to the Ngarrindjeri people, and shell middens across the park record Aboriginal campsites over thousands of years. Kurrangk, meaning long narrow neck, is the Ngarrindjeri name for the area, and Coorong is an anglicised form of it. NPWS says Ngarrindjeri involvement in cultural heritage is tied to how the park is managed today, and DEW's Healthy Coorong, Healthy Basin program works in partnership with the Ngarrindjeri Aboriginal Corporation and First Nations of the South East. DEW's filming page lists the Coorong as co-managed, though no co-management board or committee is listed for it. Where cultural protocols such as restricted access are promoted, visitors are asked to respect them; elsewhere, touch or remove nothing. No photography specific cultural guideline is stated on the pages read.",
+      "sources": [
+        "park",
+        "dew-filming",
+        "co-management",
+        "hchb-first-nations"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "DEW's filming page lists Coorong National Park among the co-managed parks, which take longer for filming and need 12 weeks' notice for events. DEW's list of national park co-management boards and advisory committees doesn't include the Coorong, which would make the usual 8 weeks apply to events.",
+      "sources": [
+        "dew-filming",
+        "co-management",
+        "events"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "NPWS SA, Coorong National Park",
+      "url": "https://www.parks.sa.gov.au/parks/coorong-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "alert",
+      "title": "NPWS SA, Coorong National Park ocean beach alert",
+      "url": "https://www.parks.sa.gov.au/know-before-you-go/closures-and-alerts/coorong-national-park-7",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "co-management",
+      "title": "SA Department for Environment and Water, national park co-management boards and committees",
+      "url": "https://www.environment.sa.gov.au/about-us/boards-and-committees/park-co-management",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hchb-first-nations",
+      "title": "SA Department for Environment and Water, Healthy Coorong, Healthy Basin First Nations Partnerships",
+      "url": "https://www.environment.sa.gov.au/topics/water-and-river-murray/projects-plans-security-and-legislation/water-projects/coorong/current-projects/first-nations-partnerships",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "NPWS SA, drones and aircraft",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/drones-and-aircraft",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NPWS SA, photography and filming permits",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/photography-and-filming-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dew-filming",
+      "title": "SA Department for Environment and Water, filming and photography in national parks and reserves",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto",
+      "title": "NPWS SA, commercial tour operators",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-licensed",
+      "title": "NPWS SA, becoming a licensed operator",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/becoming-a-licensed-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-costs",
+      "title": "NPWS SA, commercial tour operator licence costs",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/licence-costs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "SA Department for Environment and Water, event agreements",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/event-agreements",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

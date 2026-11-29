@@ -142,6 +142,12 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "southwest-national-park": { source: "capad-terrestrial", feature: "Southwest National Park", query: "PA_ID='TAS_50252'" },
   "hastings-caves": { source: "capad-terrestrial", feature: "Hastings Caves State Reserve", query: "PA_ID='TAS_50435'" },
   "narawntapu": { source: "capad-terrestrial", feature: "Narawntapu National Park", query: "PA_ID='TAS_50248'" },
+  "stirling-range": { source: "capad-terrestrial", feature: "Stirling Range National Park", query: "PA_ID='WA_01090'" },
+  "torndirrup": { source: "capad-terrestrial", feature: "Torndirrup National Park", query: "PA_ID='WA_05225'" },
+  "porongurup": { source: "capad-terrestrial", feature: "Porongurup National Park", query: "PA_ID='WA_18987'" },
+  "coorong": { source: "capad-terrestrial", feature: "Coorong National Park", query: "PA_ID='SA_0014'" },
+  "deep-creek": { source: "capad-terrestrial", feature: "Deep Creek National Park", query: "PA_ID='SA_0001'" },
+  "mount-remarkable": { source: "capad-terrestrial", feature: "Mount Remarkable National Park", query: "PA_ID='SA_0002'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 

@@ -1,0 +1,194 @@
+{
+  "kind": "location",
+  "id": "deep-creek",
+  "name": "Deep Creek National Park",
+  "preposition": "in",
+  "manager": "national-parks-sa",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "deep creek national park drone",
+    "deep creek drone",
+    "blowhole beach drone",
+    "deep creek waterfall drone",
+    "fleurieu peninsula national park drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Flying a drone over any SA national park, conservation park or other reserve without a permit is an offence, and permits are only considered for scientific research and commercial filming. So there is no recreational flying in Deep Creek National Park, Blowhole Beach and Deep Creek Waterfall included. A commercial drone shoot is applied for as part of the filming permit. Whales pass this coast from about May to October, and planes and drones must stay at least 300 m from any whale or other marine mammal, on top of CASA's rules. Deep Creek is not one of the areas listed with a CASA approved Special Procedure or Fly Neighbourly Advice, though nearby Waitpinga Cliffs has one from 1 June to 31 December each year.",
+      "sources": [
+        "drones",
+        "dew-filming",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for amateur filming or photography in SA's national parks.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed when the shoot is meant to promote a product or service or make money. It is issued as a Commercial Filming Agreement or Photography Permit under the National Parks and Wildlife Act 1972, and the commercial filming guidelines must be followed. Deep Creek has no park specific form, so use the one-off projects application. News media go through the DEW media team instead.",
+      "sources": [
+        "filming",
+        "dew-filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running tours, instructional or educational courses or other activities for a fee in SA's parks needs a Commercial Tour Operator licence, from two months to five years. Three and five year licences need tourism accreditation. Applicants need $10 million public liability and send their current promotional material. Photography workshops aren't named specifically, so confirm with DEW.",
+      "sources": [
+        "cto",
+        "cto-licensed",
+        "cto-costs"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings are among the events that may need an event agreement, for example if there is a paid service, structures, amplified sound, generators or floral arrangements brought in. Exclusive use of a site needs a separate booking. Commercial photography at an event needs a filming and photography permit.",
+      "sources": [
+        "events"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Vehicle entry $14.40 per vehicle, paid before you arrive; accommodation from $27.50 a night. Vehicle entry is included when you book the Southern Ocean Retreats accommodation in the park. Commercial Tour Operator licence for 1 April 2026 to 30 March 2027 (GST exempt): 2 months $304, 1 year $434, 3 years $1045, 5 years $1654. From 1 April 2027: $310, $443, $1065 and $1687. Tour operators pay visitor use fees per guest, per park, per day instead of vehicle entry. Filming applications sent less than 14 days ahead attract late fees. Events may pay entry or hire fees and a bond. The filming permit fee itself is not stated on the pages read.",
+      "sources": [
+        "park",
+        "cto-costs",
+        "dew-filming",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 21 days is recommended, and under 14 days attracts late fees. Events and weddings: at least 8 weeks. Commercial Tour Operator licence: not stated.",
+      "sources": [
+        "dew-filming",
+        "events"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including drones: the one-off projects filming and photography application form on the DEW filming page, emailed to DEW.CTOandFilming@sa.gov.au (enquiries (08) 8204 9060). Tours: the operator application form, insurance and promotional material to the same address. Events and weddings: the event agreement application form, DEW.ParksLicensingandEvents@sa.gov.au. Deep Creek National Park Headquarters: (08) 8598 0263. NPWS Victor Harbor office: dew.victorharboroffice@sa.gov.au. Online bookings: DEW.FleurieuOnlineBookings@sa.gov.au.",
+      "sources": [
+        "dew-filming",
+        "filming",
+        "cto-licensed",
+        "events",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Parts of the park are still closed for bushfire recovery: both Deep Creek Waterfall hikes (from Tapanappa Lookout and from Tent Rock Road), the Deep Creek Circuit Hike and the Aaron Creek Hike are closed until further notice, and nearby Talisker Conservation Park is closed too. No pets. The Blowhole Beach and Boat Harbour tracks are 4WD only, and 2WD vehicles on them are fined. Camp only in designated campground sites. Bikes only on public roads and the Spring Wildflower Walk. Wood and solid fuel fires are banned from 1 December 2026 to 24 March 2027, and at all times at Eagle Waterhole hike-in camp; gas fires are allowed except on Total Fire Ban days, and never collect firewood. The park closes on Catastrophic Fire Danger days and may close on Extreme ones. Strong currents and rips make swimming dangerous; don't climb on or fish from the rocks, and don't cross Deep Creek in flood. Keep at least 30 m from a whale on land (50 m if it is distressed, stranded or entangled). Obey 'No public access' signs. Aircraft can't land or take off in the park. No generators (except where permitted), chainsaws or firearms, and no bins. A filming application has to show it won't affect the park or other visitors, and permits can carry special conditions.",
+      "sources": [
+        "park",
+        "closure",
+        "drones",
+        "dew-filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Aboriginal people of the southern Fleurieu Peninsula belong to two language groups, the Kaurna and the Ngarrindjeri, and Dreaming stories from both explain the landforms here: the Kaurna story of Tjirbuk for the western side of the peninsula, and the Ngarrindjeri journey of Ngurunderi along the River Murray and the south coast. Ramindjeri elders share cultural stories of the Wild South Coast Way in the SA National Parks Tours app. Where cultural protocols such as restricted access are promoted, visitors are asked to respect them; elsewhere, touch or remove nothing. Off track driving can damage Indigenous sites. Deep Creek is not on DEW's lists of co-managed parks. No photography specific cultural guideline is stated on the pages read.",
+      "sources": [
+        "park",
+        "dew-filming",
+        "co-management"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "NPWS SA, Deep Creek National Park",
+      "url": "https://www.parks.sa.gov.au/parks/deep-creek-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "closure",
+      "title": "NPWS SA, part closure of Deep Creek National Park",
+      "url": "https://www.parks.sa.gov.au/know-before-you-go/closures-and-alerts/deep-creek-national-park-14",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "co-management",
+      "title": "SA Department for Environment and Water, national park co-management boards and committees",
+      "url": "https://www.environment.sa.gov.au/about-us/boards-and-committees/park-co-management",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "NPWS SA, drones and aircraft",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/drones-and-aircraft",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NPWS SA, photography and filming permits",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/photography-and-filming-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dew-filming",
+      "title": "SA Department for Environment and Water, filming and photography in national parks and reserves",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto",
+      "title": "NPWS SA, commercial tour operators",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-licensed",
+      "title": "NPWS SA, becoming a licensed operator",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/becoming-a-licensed-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-costs",
+      "title": "NPWS SA, commercial tour operator licence costs",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/licence-costs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "SA Department for Environment and Water, event agreements",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/event-agreements",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

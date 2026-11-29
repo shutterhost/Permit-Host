@@ -67,7 +67,7 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
 4. First 10 entries: done.
 5. Static site on its own subdomain: started. Location pages and the home page
    build from the data with FAQ and breadcrumb schema, a sitemap and
-   robots.txt. Maps with park boundaries from official data: done for 106
+   robots.txt. Maps with park boundaries from official data: done for 112
    places. State and region pages (each with two or more places, e.g.
    /australia/victoria/): done. Still to come: land manager pages. Search by
    place, other name, state or land manager: done, run on the server. Deployed
@@ -90,7 +90,9 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
    Marian, Tane Mahuta, the Warrumbungles, Mungo, Dorrigo, Kati Thanda-Lake
    Eyre, Tower Hill, Walpole-Nornalup, Nelson Lakes, the Kepler Track, Cape
    Foulwind, Southwest National Park, Hastings Caves, Narawntapu, the Alpine
-   National Park, Werribee Gorge and Organ Pipes, among others. Pages that block
+   National Park, Werribee Gorge, Organ Pipes, the Stirling Range,
+   Torndirrup, Porongurup, the Coorong, Deep Creek and Mount Remarkable, among
+   others. Pages that block
    automated reading (Queensland and NT parks, the Great Ocean Road authority,
    several councils) were pasted by hand. Not reachable from the build
    environment: Lake Burley Griffin (National Capital Authority) and kunanyi /
