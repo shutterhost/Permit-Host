@@ -1,0 +1,302 @@
+{
+  "kind": "location",
+  "id": "mungo",
+  "name": "Mungo National Park",
+  "preposition": "in",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "mungo drone",
+    "mungo national park drone",
+    "lake mungo drone",
+    "walls of china drone",
+    "mungo lunette photography",
+    "mungo astrophotography",
+    "mungo photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones are effectively banned in Mungo National Park. NPWS says flying a drone here is not permitted without written agreement from the park office before your visit, and that consent is given only in exceptional circumstances, with endorsement from the Traditional Owners. The same rule is repeated on the Walls of China viewing platform page. The 2006 plan of management doesn't mention drones. Commercial drone filming goes through a filming application, and the plan adds that every commercial filming applicant must also be approved by the park's Aboriginal joint management advisory body. Park alerts override any approval.",
+      "sources": [
+        "visitor-info",
+        "walls-info",
+        "drones-policy",
+        "plan",
+        "filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval needed for anything commercial, including monetised influencer content, student films and stock uploads. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50. Any commercial drone use is low impact or above. At Mungo the plan of management adds a step: every commercial filming or photography applicant must also be approved by the Joint Management Advisory Committee, which has a majority of Traditional Owner elders. NPWS may charge $110 an hour (3 hour minimum) for an Aboriginal board review of an application in a jointly managed park.",
+      "sources": [
+        "filming",
+        "more-info",
+        "plan",
+        "fees"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Photography workshops aren't named specifically, so confirm with NPWS. Operators need $10 million public liability and complete an Aboriginal cultural awareness module. Mungo is a high value park. The plan of management says group tours may only go to areas open to the general public, groups of more than 12 need prior permission, and a commercial licence includes accreditation by the 3 Traditional Tribal Groups and protocols for visiting sensitive areas. The Mungo lunette (the Walls of China) is open by guided tour only, so check with NPWS before planning any workshop time on it. The Eco Pass handbook says licences in a jointly managed park are reviewed by the park's board and can take up to 12 weeks longer; ask NPWS how that applies here.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook",
+        "plan",
+        "lunette-tour",
+        "what-doing",
+        "joint"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office at least 15 days ahead, up to 12 months ahead. Private events under 40 people generally need no permission. Mungo's plan of management also requires prior permission for any group of more than 12.",
+      "sources": [
+        "more-info",
+        "policy",
+        "host-event",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Park entry is $8 per vehicle per day, paid in the self registration envelopes outside the Mungo Visitor Centre, with different fees for commercial tour operators and vehicles with 8 or more seats. The NPWS Mungo lunette guided tour costs $50 an adult, $35 concession or child, $135 a family, under 5 free. Filming, per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Mungo isn't on the high use park list, so weddings are $300 for a 3 hour ceremony, $100 extra on less than 15 business days notice, supervision $110 an hour (3 hour minimum) if needed. Parks Eco Pass 2026 to 2027 (Mungo is a high value park): $584.05 a year on a 1 year licence, plus $3.75 per client.",
+      "sources": [
+        "visitor-info",
+        "lunette-tour",
+        "fees",
+        "wedding-fees",
+        "eco-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days. Parks Eco Pass about 2 weeks once all documents are in. Eco Pass applications for jointly managed parks can take up to 12 weeks longer. A recreational drone needs written agreement before your visit, but no lead time is stated. Lunette tours need booking in advance. Small scale filming: not stated.",
+      "sources": [
+        "more-info",
+        "host-event",
+        "eco-pass",
+        "eco-handbook",
+        "visitor-info",
+        "lunette-tour"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval. Weddings: email the local park office. Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082). Recreational drones: ask the park office for written agreement before you visit. Lunette tours: book online or on 1300 072 757. Local office: Buronga office, 4 Melaleuca Street, Buronga, 03 5021 8900 (weekdays 8.30am to 4.30pm) or npws.lowerdarling@environment.nsw.gov.au.",
+      "sources": [
+        "filming",
+        "host-event",
+        "eco-pass",
+        "visitor-info",
+        "lunette-tour"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The Mungo lunette is fragile, culturally significant and open only on guided tours (including a twilight tour). On your own, the Walls of China viewing platform, the first stop on the self guided drive, looks across the lunette, and NPWS calls it a magnificent sight at sunrise or sunset. The park is remote: summer can reach 50C, winter nights drop below 0C, there's no food or fuel in or near the park (the closest fuel is about 110 km away at Buronga or Mildura), Telstra reception is limited, and a ranger can be reached on UHF channel 3 in an emergency. Roads can close after rain. The park can close in bad weather or high fire danger, and no filming is allowed in a closed park. No filming in a park that is closed to the public. Written consent to film NPWS staff or use NPWS logos or uniforms, and equipment and construction need approval. The plan of management keeps cycling to public roads and bans firewood collecting. No pets or smoking.",
+      "sources": [
+        "what-doing",
+        "lunette-tour",
+        "walls",
+        "visitor-info",
+        "policy",
+        "more-info",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Mungo is of great significance to the Ngiyampaa, Mutthi Mutthi and Paakantyi (Barkindji) people, the 3 Traditional Tribal Groups, whose role in managing the park with NPWS was formalised in 2001. Mungo Lady and Mungo Man were buried on the lake shore more than 42,000 years ago, the world's oldest known ritual burials, and 20,000 year old human footprints have been found here. The Walls of China (the Mungo lunette) are culturally significant and protected by allowing visits on guided tours only. The wider World Heritage area holds human skeletal material, stone tools, middens and animal bones. Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application. Here the plan of management also requires every commercial filming applicant to be approved by the joint management advisory body.",
+      "sources": [
+        "overview",
+        "joint",
+        "what-doing",
+        "learn-more",
+        "plan",
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cultural",
+      "text": "NPWS pages name different Aboriginal bodies for the park: the 2006 plan of management says commercial filming applicants are approved by the Joint Management Advisory Committee (with the 3TTG Elders Council), the joint management program page says the 3 groups set up the Aboriginal Advisory Group in 2015 as the peak advisory body, and the park's what we're doing page says NPWS works with the Willandra Lakes First People's Consultative Group. Confirm with the Buronga office who endorses a shoot.",
+      "sources": [
+        "plan",
+        "joint",
+        "what-doing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Mungo National Park visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/mungo-national-park/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "overview",
+      "title": "NSW National Parks, Mungo National Park",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/mungo-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "learn-more",
+      "title": "NSW National Parks, Mungo National Park, learn more",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/mungo-national-park/learn-more",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "what-doing",
+      "title": "NSW National Parks, Mungo National Park, what we're doing",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/mungo-national-park/what-we-are-doing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "joint",
+      "title": "NSW National Parks, Mungo National Park joint management program",
+      "url": "https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walls",
+      "title": "NSW National Parks, Walls of China viewing platform",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/walls-of-china-viewing-platform",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walls-info",
+      "title": "NSW National Parks, Walls of China viewing platform visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/walls-of-china-viewing-platform/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lunette-tour",
+      "title": "NSW National Parks, Mungo lunette guided tour",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/guided-tours/mungo-lunette-guided-tour",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "NSW NPWS, Mungo National Park plan of management, 2006 (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/mungo-national-park-plan-of-management-060633.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "kind": "location",
+  "id": "tower-hill",
+  "name": "Tower Hill Wildlife Reserve",
+  "preposition": "at",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "tower hill drone",
+    "tower hill wildlife reserve drone",
+    "tower hill photography permit",
+    "tower hill wedding",
+    "koroitj drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, and the Tower Hill Circuit Drive page lists no drones without a permit, so you can't fly one over the crater lakes or the wildlife for fun. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map.",
+      "sources": [
+        "circuit-drive",
+        "filming",
+        "media"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. A permit can cover several named dates and parks for up to six months.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. Parks Victoria's Tower Hill page notes local tourism operators already run eco-tourism experiences in the reserve.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "park"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the reserve, applied for at least 8 weeks ahead. Tower Hill has no named wedding rate in the fee schedule. No confetti, rice, petals or balloon releases, and nothing fixed to buildings or trees.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. Tower Hill has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each Tower Hill site isn't stated. Tour operator licence from $435.40 a year plus use fees. No entry fee is mentioned on the reserve's page or visitor guide.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "park",
+        "guide"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Reserve enquiries: Parks Victoria, 13 19 63 (Entrance Road, Tower Hill VIC 3283).",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No fires in the reserve at any time, and it closes on days of extreme weather, Catastrophic fire danger days included. No dogs or other pets, no camping and no overnight stays in campervans, caravans or tents. There's no drinking water and no bins, so take rubbish home. Admire the emus, kangaroos and koalas but don't feed them. The Peak Walk is steep and uneven, with no vehicles, bikes, horses or firearms; watch for snakes and falling limbs. The Robin Boyd visitor centre is closed while its future operation is planned after conservation works (see conflicts). The reserve is on the Victorian Heritage Register. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "guide",
+        "visitor-centre",
+        "peak-walk",
+        "picnic-ground",
+        "park",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Tower Hill as part of an Aboriginal cultural landscape known as Koroitj. Its visitor guide names the Koroitj Gundidj as the Traditional Owners, and its news pages place the reserve on Eastern Maar Country, with Parks Victoria and the Eastern Maar Aboriginal Corporation working together on the visitor centre, the cultural dance ground and other upgrades. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early so a shoot fits their cultural norms and doesn't infringe their intellectual property. Any organised activity that involves Indigenous heritage sites needs an event permit.",
+      "sources": [
+        "park",
+        "guide",
+        "news-2023",
+        "news-2024",
+        "filming-guide",
+        "events"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The Tower Hill Visitor Centre page and the 2026 visitor guide say the visitor centre is currently closed, but the visitor centre and picnic ground site pages still describe it as a first stop where you can join a walking tour or step inside. Confirm with Parks Victoria.",
+      "sources": [
+        "visitor-centre",
+        "guide",
+        "visitor-centre-site",
+        "picnic-ground"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Tower Hill Wildlife Reserve",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/tower-hill-wildlife-reserve",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-centre",
+      "title": "Parks Victoria, Tower Hill Visitor Centre (things to do)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/tower-hill-wildlife-reserve/things-to-do/tower-hill-visitor-centre",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-centre-site",
+      "title": "Parks Victoria, Tower Hill Visitor Centre site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/tower-hill-visitor-centre",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "circuit-drive",
+      "title": "Parks Victoria, Tower Hill Circuit Drive site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/tower-hill-circuit-drive",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "peak-walk",
+      "title": "Parks Victoria, Tower Hill Peak Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/tower-hill-peak-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "picnic-ground",
+      "title": "Parks Victoria, Tower Hill Picnic Ground site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/tower-hill-picnic-ground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Tower Hill Reserve visitor guide 2026 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/tower-hill-wildlife-reserve/tower-hill-reserve-visitor-guide-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "news-2023",
+      "title": "Parks Victoria, Tower Hill heritage works get going (June 2023)",
+      "url": "https://www.parks.vic.gov.au/news/2023/06/12/23/48/tower-hill-heritage-works-get-going",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "news-2024",
+      "title": "Parks Victoria, new facilities and new artwork for Tower Hill (March 2024)",
+      "url": "https://www.parks.vic.gov.au/news/2024/03/06/01/57/New-facilities-and-new-artwork-for-Tower-Hill",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "Parks Victoria, apply for an event permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-an-event-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

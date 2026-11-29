@@ -1,0 +1,245 @@
+{
+  "kind": "location",
+  "id": "walpole-nornalup",
+  "name": "Walpole-Nornalup National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "walpole nornalup drone",
+    "walpole nornalup national park drone",
+    "valley of the giants drone",
+    "tree top walk drone",
+    "tree top walk photography",
+    "giant tingle tree drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DBCA publishes no drone rule of its own for Walpole-Nornalup National Park, so its statewide rule applies, the Valley of the Giants included: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or bother other visitors, keep 60 m from whales, dolphins and seals (whales pass this coast in season), stay in areas open to the public, respect Aboriginal heritage and keep clear of burns and emergencies. DBCA asks you to call the Frankland District office in Walpole on (08) 9840 0400 before each flight. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over recreation sites, day use areas, car parks, trails, beaches or lookouts, which takes in the Tree Top Walk, Ancient Empire, Giant Tingle Tree, Hilltop Lookout and the Bibbulmun Track. The 2008 management plan predates drones; it limits aircraft landings in gazetted wilderness areas and proposes a Fly Neighbourly Advice for them.",
+      "sources": [
+        "drones",
+        "filming-handbook",
+        "visitor-guide",
+        "management-plan",
+        "park"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. Entry to the park is free; only the Tree Top Walk charges admission, and the Ancient Empire walk and Discovery Centre are free.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "tree-top-walk"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. The filming handbook sets no Walpole-Nornalup or Tree Top Walk specific conditions, but shoots on the Bibbulmun Track (which runs through the park and past the Valley of the Giants) must reach it on foot except where it crosses public roads, keep vehicles on formed roads, obey closure signs, keep groups to 17 people and use fuel stoves only. Whether a filming licence covers Tree Top Walk admission isn't stated, so ask the Tree Top Walk office.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. An operator touring the Valley of the Giants, including the Tree Top Walk and Ancient Empire, must be licensed for Walpole-Nornalup National Park, keep guests on paths, take rubbish out and stick to the walk's load limits of 20 people per span and 10 per pylon. Coaches are only allowed at the Valley of the Giants, Knoll Drive and Conspicuous Cliff, some areas have group size limits (ask the Frankland District), and abseiling or climbing is only at Thompson Cove.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. The management plan assesses special events case by case against the park's values, other visitors' enjoyment and its drinking water source rules. No Walpole-Nornalup or Tree Top Walk wedding sites are published.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "management-plan"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry is free. Tree Top Walk admission: adult $21, concession $15.50, child (6 to 15) $10.50, family (2 adults, 2 children) $52.50, under 6 free; the Ancient Empire walk and Discovery Centre are free. Commercial tour guests pay $21 an adult and $10.50 a child for the Tree Top Walk ($23 and $11 from 1 September 2027), and concessions don't apply to them. Walpole-Nornalup isn't on DBCA's list of parks that charge the per passenger tour entry fee. Commercial filming: application fee (see conflicts) plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. No separate drone fee is published.",
+      "sources": [
+        "park",
+        "tree-top-walk",
+        "licensing",
+        "filming",
+        "filming-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Frankland District your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks. Coach operators are strongly advised to book the Tree Top Walk ahead, as coach parking is limited.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities",
+        "operator-handbook"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Parks and Wildlife Service Frankland District, South Coast Highway, Walpole, (08) 9840 0400, frankland.district@dbca.wa.gov.au. Tree Top Walk tickets, school and tour group bookings: (08) 9840 8263 or online. Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "cols",
+        "filming-handbook",
+        "visitor-guide",
+        "park",
+        "tree-top-walk",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other pets: 1080 baits are laid through the park. The Tree Top Walk opens 9 am to 5 pm daily, with longer hours from 26 December to 26 January, and closes on Christmas Day and in hazardous conditions, sometimes without warning (see conflicts for the last ticket time). It's a 600 m walkway 40 m up, so plan on the load limits and stay on the paths. Campfires only in supplied fire rings and never in the bushfire season; bring your own wood. Stay on paths, leave what you find and watch for falling branches, especially in wind. The Nuyts Wilderness is walk-in only with unmarked trails and no facilities. Take care on coastal rocks, where large waves can wash over without warning, and the Peaceful Bay coast is hazardous in big swells. The park is a public drinking water source area. Licensed shoots: $10 million public liability, and the Bibbulmun Track conditions (on foot, groups of 17 at most, fuel stoves only).",
+      "sources": [
+        "park",
+        "tree-top-walk",
+        "operator-handbook",
+        "visitor-guide",
+        "nuyts",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Menang people as the Traditional Owners of Walpole-Nornalup National Park, and the Walpole Wilderness visitor guide opens with a Noongar welcome to 'old big tree country'. The management plan lists Aboriginal sites and landscapes of mythological, ceremonial, cultural and spiritual significance among the area's values, and says all Aboriginal sites and objects are protected under the Aboriginal Heritage Act 1972, registered or not. DBCA's statewide rules apply: Aboriginal cultural content needs the written consent of the relevant Native Title group or Traditional Owners, commercial drones mustn't fly over or film known cultural sites without their permission, and commercial photography on registered sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "management-plan",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "Explore Parks WA gives the Tree Top Walk's last ticket sale as 4 pm, but DBCA's Commercial Operator Handbook says 4.15 pm (with gates closing at 5 pm, and during 26 December to 26 January opening at 8 am, last entry 5.15 pm and gates closing at 6 pm). Confirm with the Tree Top Walk office.",
+      "sources": [
+        "tree-top-walk",
+        "operator-handbook"
+      ]
+    },
+    {
+      "field": "cost",
+      "text": "The DBCA commercial filming page gives the filming licence application fee as $50 near the top of the page and $117 further down, and the commercial operations licensing page says $117 applies to all licence applications. Confirm with DBCA.",
+      "sources": [
+        "filming",
+        "licensing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Walpole-Nornalup National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/walpole-nornalup-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tree-top-walk",
+      "title": "Explore Parks WA, Valley of the Giants Tree Top Walk",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/valley-giants-tree-top-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Exploring the Walpole Wilderness and surrounding areas visitor guide, August 2022 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/2244/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nuyts",
+      "title": "DBCA, Walpole-Nornalup National Park, Nuyts Wilderness brochure (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/2266/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "management-plan",
+      "title": "DBCA, Walpole Wilderness and adjacent parks and reserves management plan 61, 2008 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/1389/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 17 Bibbulmun Track and section 18 contacts",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), sections 7.7, 16.4 and 16.5",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cols",
+      "title": "DBCA, Commercial Operator Licensing System",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operator-licensing-system",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
