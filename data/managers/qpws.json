@@ -4,7 +4,25 @@
   "name": "Queensland Parks and Wildlife Service",
   "jurisdiction": "au-qld",
   "website": "https://parks.qld.gov.au/",
-  "rules": {},
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "allowed-with-conditions",
+      "sources": [
+        "drones"
+      ],
+      "text": "Recreational drones can be flown in Queensland parks and forests under CASA's rules, but never in camping areas: keep a drone stored in a container in your vehicle or vessel there. Some parks and forests restrict drones where signs say so, and drones may only be used there under an authority. Keep at least 100 m from whales and dolphins. A Queensland Government permit is needed for commercial or promotional filming, research, or any drone over 2 kg."
+    }
+  },
   "conflicts": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "drones",
+      "title": "Queensland Parks and Wildlife Service, drone safety and regulation",
+      "url": "https://parks.qld.gov.au/before-you-visit/visit-with-care/drone-safety",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
 }
