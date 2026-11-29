@@ -1,0 +1,244 @@
+{
+  "kind": "location",
+  "id": "liffey-falls",
+  "name": "Liffey Falls State Reserve",
+  "preposition": "at",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "liffey falls drone",
+    "liffey falls state reserve drone",
+    "liffey falls photography",
+    "liffey falls photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Liffey Falls State Reserve, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The reserve is also part of the Tasmanian Wilderness World Heritage Area, whose 2016 management plan rules out recreational and private drone use in every zone. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "park",
+        "twwha-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. The viewing platforms along the track to the falls are good spots for photos, and no parks pass is needed to visit.",
+      "sources": [
+        "filming",
+        "faq",
+        "walk",
+        "park"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. The World Heritage Area plan allows commercial filming in every zone under a licence.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "twwha-plan"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. Photography workshops aren't named specifically, so confirm with PWS. Buses can't use the road to the upper car park, so groups in a bus start from the lower car park.",
+      "sources": [
+        "leases",
+        "park"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Liffey Falls isn't one of PWS's featured wedding locations, but couples can choose another reserve. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "No parks pass is needed to visit Liffey Falls State Reserve, and camping at the lower car park is free. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Local questions: Great Western Tiers Field Office, PO Box 13, Deloraine, 03 6701 2104, GreatWesternTiers@parks.tas.gov.au.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The upper car park is day use only and is reached on Riversdale Road, which is unsealed, narrow and winding and not suitable for buses, caravans, motorhomes, trailers or vans; larger vehicles use the lower car park and campground via Liffey township on Gulf Road. The gravel roads are steep with sharp bends and carry logging trucks, so keep left, and avoid driving at night because of wildlife. From the top car park the falls walk is 2 km return (about 45 minutes, Grade 2); from the lower car park it's longer, less well formed and has many stairs (2 to 3 hours return). Supervise children near the flowing water, and expect the weather to change quickly. Campfires only in the designated fireplaces at the lower camping area (free gas barbecues at the upper day use area). No bikes on the trails and no dogs in the reserve. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "walk",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "For thousands of years the area was a meeting place for three groups of Tasmanian Aboriginal people, the Big River, North and North Midlands peoples, who sheltered under its sandstone overhangs and used local stone to make tools. Logging camps and sawmills followed from the early 1900s until the 1960s, and the picnic area was once a logging camp. The reserve was included in the Tasmanian Wilderness World Heritage Area in 1989 and 2013. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval before they're filmed.",
+      "sources": [
+        "park",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "weddings",
+      "text": "The weddings page says every guest, the couple included, needs a valid parks pass, but the Liffey Falls page says no parks pass is needed to visit the reserve. Confirm with PWS when booking.",
+      "sources": [
+        "weddings",
+        "park"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Liffey Falls State Reserve",
+      "url": "https://parks.tas.gov.au/explore-our-parks/liffey-falls-state-reserve",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk",
+      "title": "PWS Tasmania, Liffey Falls Walk",
+      "url": "https://parks.tas.gov.au/explore-our-parks/liffey-falls-state-reserve/liffey-falls-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "twwha-plan",
+      "title": "PWS Tasmania, Tasmanian Wilderness World Heritage Area Management Plan 2016 (PDF), table 1.1 land tenure and table of use",
+      "url": "https://parks.tas.gov.au/Documents/TWWHA_Management_Plan_2016.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

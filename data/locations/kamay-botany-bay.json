@@ -1,0 +1,296 @@
+{
+  "kind": "location",
+  "id": "kamay-botany-bay",
+  "name": "Kamay Botany Bay National Park",
+  "preposition": "in",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "kamay botany bay drone",
+    "botany bay national park drone",
+    "cape solander drone",
+    "cape baily drone",
+    "la perouse drone",
+    "kurnell drone",
+    "kamay botany bay photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones are banned in Kamay Botany Bay National Park. The plan of management rules out launching drones or model aircraft for fun anywhere in the park, because large parts of it sit in Sydney Airport's prescribed airspace and near the La Perouse helicopter base. The La Perouse area is within 5.5 km of an airfield or helicopter landing site, and the Kurnell area page (Cape Solander, Cape Baily) says recreational flying is prohibited there too. NPWS policy bans drones in parks close to controlled aerodromes such as Sydney Airport. A drone can still be approved for commercial filming: contact the park office for consent, and CASA's rules apply on top. Anyone flying with approval must keep the drone more than 100 metres above and away from any marine mammal, whales included, in every direction, or risk a fine.",
+      "sources": [
+        "plan",
+        "visitor-info",
+        "laperouse-info",
+        "kurnell-info",
+        "drones-policy"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval needed for anything commercial, including monetised influencer content, student films and stock uploads; the Kurnell area page says commercial filming or photography is prohibited without prior consent, and the plan of management says every commercial filming or photography group needs consent, whatever its size. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50. Any commercial drone use is low impact or above.",
+      "sources": [
+        "filming",
+        "more-info",
+        "kurnell-info",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Photography workshops aren't named specifically, so confirm with NPWS. Operators need $10 million public liability and complete an Aboriginal cultural awareness module. The plan of management says commercial tours need consent whatever the group size, and operators may be asked to consult Aboriginal communities on the material they give participants. A non-commercial group of more than 40 also needs consent; on La Perouse Headland, Randwick City Council gives that consent.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office at least 15 days ahead, up to 12 months ahead. The plan of management goes further than the statewide rule for private events: every wedding ceremony in Kamay Botany Bay needs NPWS consent, whatever its size.",
+      "sources": [
+        "more-info",
+        "policy",
+        "host-event",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Park entry: free in the La Perouse area; $8 per vehicle per day in the Kurnell area (Cape Solander and Cape Baily), except the Potter Point section, paid by coin or card at the machines or with the Park'nPay app. Tours of Bare Island cost extra. Filming, per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Kamay Botany Bay is a high use park for weddings, from 1 July 2026: $400 for a 3 hour ceremony, $200 extra on less than 15 business days notice, supervision $110 an hour (3 hour minimum) if needed. Parks Eco Pass 2026 to 2027 (Kamay Botany Bay is a high value park): $584.05 a year on a 1 year licence, plus $3.75 per client.",
+      "sources": [
+        "visitor-info",
+        "kurnell-info",
+        "fees",
+        "wedding-fees",
+        "eco-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days. Parks Eco Pass about 2 weeks once all documents are in. Small scale filming: not stated.",
+      "sources": [
+        "more-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval, after talking to the park office. Weddings and groups of more than 40: email the park office. Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082). Kurnell area: Kurnell Visitor Centre (closed to visitors, phone and email only), 02 9668 2010. La Perouse area: Nielsen Park office, 02 9337 5511. Both use npws.sydneysouth@environment.nsw.gov.au.",
+      "sources": [
+        "filming",
+        "visitor-info",
+        "host-event",
+        "eco-pass",
+        "kurnell-info",
+        "laperouse-info"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Gates: the Kurnell area is open 7am to 7.30pm all year; La Perouse is open 7am to 8.30pm November to March and 7am to 7.30pm April to October, with the vehicle gate shut from 7pm to 5am. Plan sunrise and sunset shoots around those times. Parts of the Kurnell area are closed during upgrades running through 2025 and 2026, parking is affected, and Cape Solander parking often fills in whale season (best in June and July, possible May to October). Cliffs at Cape Solander and along the coast are unfenced and the overhangs can be thin, so stay on marked tracks. The Cape Baily track is 8 km return with no water or shade. No filming in a park that is closed to the public. Written consent to film NPWS staff or use NPWS logos or uniforms. The plan of management rules out hang gliding, and allows marquees, amplified sound or drones at events only case by case. No cycling on walking tracks, no pets and no smoking.",
+      "sources": [
+        "kurnell-info",
+        "laperouse-info",
+        "solander",
+        "baily-walk",
+        "more-info",
+        "plan",
+        "visitor-info"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The plan of management names the Bidjigal (or Bediagal) clan, associated with the Sydney coast, and the Gweagal clan of the Dharawal language group, associated with Kurnell and southern Sydney, among the local clans, and says the local Aboriginal community are mainly saltwater people. Kurnell is where Aboriginal people met the crew of the Endeavour in 1770. The park holds middens, engravings and burials, and the Dharawal Resting Place (Coast Hospital Cemetery) at La Perouse is a declared Aboriginal Place. The Gamay Rangers work alongside NPWS as honorary rangers. Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application.",
+      "sources": [
+        "plan",
+        "kurnell-learn",
+        "laperouse-learn",
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The park's visitor info says recreational drones are not permitted in the La Perouse area, naming only that area, while the Kurnell area page says recreational flying is prohibited there as well and the plan of management rules it out across the whole park. Confirm with NPWS before assuming any part of the park is open to recreational drones.",
+      "sources": [
+        "visitor-info",
+        "kurnell-info",
+        "plan"
+      ]
+    },
+    {
+      "field": "cultural",
+      "text": "The plan of management names the Bidjigal (Bediagal) and Gweagal clans among the local Aboriginal clans, while the Kurnell and La Perouse learn more pages say people of 2 nations, the Goorawal and the Gweagal, were living here at first contact. Confirm with NPWS and the La Perouse Local Aboriginal Land Council.",
+      "sources": [
+        "plan",
+        "kurnell-learn",
+        "laperouse-learn"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Kamay Botany Bay National Park visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kurnell-info",
+      "title": "NSW National Parks, Kurnell area visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kurnell-area/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kurnell-learn",
+      "title": "NSW National Parks, Kurnell area, learn more",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kurnell-area/learn-more",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "laperouse-info",
+      "title": "NSW National Parks, La Perouse area visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/la-perouse-area/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "laperouse-learn",
+      "title": "NSW National Parks, La Perouse area, learn more",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/la-perouse-area/learn-more",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "solander",
+      "title": "NSW National Parks, Cape Solander",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/cape-solander",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "baily-walk",
+      "title": "NSW National Parks, Cape Baily walking track",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/cape-baily-walking-track",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "NSW NPWS, Kamay Botany Bay National Park plan of management, 2019 (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/kamay-botany-bay-national-park-plan-of-management-20200019.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
