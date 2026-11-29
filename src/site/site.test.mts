@@ -53,7 +53,7 @@ for (const id of hubs) {
 }
 assert.equal(
   summary([data.locations.get("uluru")!, data.locations.get("blue-mountains")!, data.locations.get("bondi-beach")!], "Test"),
-  "Of the 3 places PermitHost covers in Test, 1 ban recreational flying, 1 need a permit and 1 don't say, so ask first.",
+  "Of the 3 places PermitHost covers in Test, 1 bans recreational flying, 1 needs a permit and 1 doesn't say, so ask first.",
 );
 
 // alerts.json: every location, valid ids and fingerprints, stable across a
@@ -112,3 +112,25 @@ for (const [id, m] of maps) {
 assert.ok(!renderLocation(data, "bondi-beach", { ...opts, maps }).includes('class="map"'));
 
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);
+
+// The home page groups each country by state or region, in collapsed sections.
+{
+  const home = renderIndex(data, opts);
+  assert.ok(home.includes('<details class="region"><summary><span>Victoria</span>'), "home: Victoria section");
+  assert.ok(!home.includes("<details open"), "home: sections start collapsed");
+  for (const l of data.locations.values()) assert.ok(home.includes(`href="${l.id}/"`), `home: ${l.id} listed`);
+}
+
+// State and region pages: one per state with two or more places, linked
+// from the home page, and every place on its state's page.
+{
+  const { regionHubs, regionPath, renderRegion } = await import("./region.ts");
+  const hubs = regionHubs(data);
+  const vic = hubs.find((h) => h.region.id === "au-vic");
+  assert.ok(vic && regionPath(vic) === "australia/victoria/", "victoria page path");
+  const page = renderRegion(data, vic!, opts);
+  assert.ok(page.includes("<h1>Can you fly a drone in Victoria&#39;s parks?</h1>"));
+  for (const l of vic!.locations) assert.ok(page.includes(`href="../../${l.id}/"`), `victoria page lists ${l.id}`);
+  assert.ok(renderIndex(data, opts).includes('href="australia/victoria/"'), "home links the victoria page");
+  assert.ok(hubs.every((h) => h.locations.length >= 2), "no single-place state pages");
+}

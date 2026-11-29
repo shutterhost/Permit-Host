@@ -1,0 +1,268 @@
+{
+  "kind": "location",
+  "id": "tasman-national-park",
+  "name": "Tasman National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "tasman national park drone",
+    "cape hauy drone",
+    "three capes track drone",
+    "fortescue bay drone",
+    "cape hauy photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Tasman National Park, including Cape Hauy, Fortescue Bay and the whole Three Capes Track, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). PWS cites disturbance to wildlife (eagles, other raptors and shorebirds especially), visitor privacy and the risk to helicopter and fire operations, and the park's sea cliffs have nesting seabirds and seal haul outs. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification first, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. That includes photos taken while walking the Three Capes Track on an ordinary booking.",
+      "sources": [
+        "filming",
+        "faq"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. A filming licence doesn't book you a place on the Three Capes Track: walking it overnight still needs a track booking.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "three-capes"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need an activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. The Three Capes Track is limited to 48 walkers departing a day, and groups share the cabins with everyone else; educational groups book through the Three Capes Track team. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "three-capes",
+        "three-capes-faq"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Tasman National Park isn't on PWS's list of suggested wedding sites, but you can propose your own. Book through PWS, up to 12 months and at least 4 weeks ahead. Every guest needs a parks pass. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. A parks pass is needed to enter the park. Three Capes Track: $650 an adult, $515 concession or child, reviewed each year in line with CPI, covering three nights in the cabins, the boat cruise from Port Arthur, Port Arthur Historic Site entry, the bus back from Fortescue Bay, the guidebook and park entry for the walk plus a day either side. Drone application fee not stated.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings",
+        "park",
+        "three-capes"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks. Three Capes Track bookings are essential and there's no waitlist; demand is highest from September to April.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings",
+        "three-capes",
+        "three-capes-faq"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the PWS southern regional office (PWS.AdminSouth@parks.tas.gov.au). Weddings: the wedding booking enquiry form. Nature Based Tourism: 03 6169 9015. Three Capes Track: book online through PWS, or the booking team on 1300 827 727 (weekdays 9 am to 4:30 pm) or threecapestrack@parks.tas.gov.au. Local questions: Tasman Field Centre, Taranna, 03 6250 3980, TasmanNP@parks.tas.gov.au; Fortescue Bay Campground 03 6250 2433.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "three-capes",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park is a Fuel Stove Only Area, apart from designated fireplaces in the Banksia and Mill Creek campgrounds at Fortescue Bay when no seasonal campfire ban is on; the Three Capes Track is fuel stove only all year. The Three Capes Track, Bare Knoll campground, Old Cape Pillar Track and Cape Hauy Track close for about two weeks each April for maintenance and burns (5 to 18 April in 2027). The track runs close to unfenced cliff edges: keep at least 2 m back and stay on the track. Three Capes walkers must stay one night at each cabin and carry out all rubbish. No pets. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks and beaches only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "hauy",
+        "three-capes",
+        "three-capes-faq",
+        "three-capes-notes",
+        "fortescue",
+        "weddings",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Tasman Peninsula is in the homelands of the Pydairerme clan of the Oyster Bay nation. Its middens, quarries and artefact scatters make the park and nearby reserves an area of high cultural significance, with a strong and continuing connection to the Tasmanian Aboriginal community. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval first.",
+      "sources": [
+        "park",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Tasman National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hauy",
+      "title": "PWS Tasmania, Cape Hauy",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/cape-hauy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "three-capes",
+      "title": "PWS Tasmania, Three Capes Track",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "three-capes-faq",
+      "title": "PWS Tasmania, Three Capes Track frequently asked questions",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "three-capes-notes",
+      "title": "PWS Tasmania, Three Capes Track walk notes",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track/walk-notes",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fortescue",
+      "title": "PWS Tasmania, Fortescue Bay camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/fortescue-bay-camping",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

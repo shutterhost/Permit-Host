@@ -7,12 +7,14 @@ import type { DroneState, Jurisdiction, Location } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
 import { HUB_PHOTOS, credit, img } from "./photos.ts";
 import { droneState, locationPath, type SiteOptions } from "./page.ts";
+import { regionHubs, regionPath } from "./region.ts";
 
-const STATE_WORDS: Record<DroneState, string> = {
-  banned: "ban recreational flying",
-  "permit-needed": "need a permit",
-  "allowed-with-conditions": "allow it with conditions",
-  allowed: "allow it",
+/** How the summary describes each answer: [several places, one place]. */
+const STATE_WORDS: Record<DroneState, [string, string]> = {
+  banned: ["ban recreational flying", "bans recreational flying"],
+  "permit-needed": ["need a permit", "needs a permit"],
+  "allowed-with-conditions": ["allow it with conditions", "allows it with conditions"],
+  allowed: ["allow it", "allows it"],
 };
 
 export function hubPath(country: Jurisdiction): string {
@@ -31,7 +33,7 @@ export function locationsIn(data: Data, country: Jurisdiction): Location[] {
 }
 
 /** The state or region a location sits in (its jurisdiction below the country). */
-function regionOf(data: Data, location: Location, country: Jurisdiction): string {
+export function regionOf(data: Data, location: Location, country: Jurisdiction): string {
   const j = data.jurisdictions.get(location.jurisdiction);
   return j && j.id !== country.id ? j.name : country.name;
 }
@@ -53,7 +55,11 @@ export function summary(locations: Location[], countryName: string): string {
   const order: (DroneState | "ask")[] = ["banned", "permit-needed", "allowed-with-conditions", "allowed", "ask"];
   const parts = order
     .filter((s) => counts.get(s))
-    .map((s) => `${counts.get(s)} ${s === "ask" ? "don't say, so ask first" : STATE_WORDS[s]}`);
+    .map((s) => {
+      const n = counts.get(s)!;
+      const words = s === "ask" ? ["don't say, so ask first", "doesn't say, so ask first"] : STATE_WORDS[s];
+      return `${n} ${n === 1 ? words[1] : words[0]}`;
+    });
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0] ?? "";
   return `Of the ${locations.length} places PermitHost covers in ${countryName}, ${list}.`;
 }
@@ -70,6 +76,7 @@ export function renderHub(data: Data, country: Jurisdiction, opts: SiteOptions):
     const region = regionOf(data, l, country);
     groups.set(region, [...(groups.get(region) ?? []), l]);
   }
+  const pages = new Map(regionHubs(data).map((h) => [h.region.name, regionPath(h)]));
   const rows = [...groups.entries()]
     .sort(([a], [b]) => a.localeCompare(b))
     .flatMap(([region, list]) =>
@@ -78,7 +85,7 @@ export function renderHub(data: Data, country: Jurisdiction, opts: SiteOptions):
         const pill = s
           ? `<span class="pill ${PILL[s][0]}">${esc(PILL[s][1])}</span>`
           : `<span class="pill q">Ask first</span>`;
-        return `<tr><td><a href="../${locationPath(l)}">${esc(l.name)}</a></td><td data-l="Area">${esc(region)}</td><td data-l="Land manager">${esc(data.managers.get(l.manager)?.name ?? "")}</td><td data-l="Drones">${pill}</td></tr>`;
+        return `<tr><td><a href="../${locationPath(l)}">${esc(l.name)}</a></td><td data-l="Area">${pages.has(region) ? `<a href="../${pages.get(region)}">${esc(region)}</a>` : esc(region)}</td><td data-l="Land manager">${esc(data.managers.get(l.manager)?.name ?? "")}</td><td data-l="Drones">${pill}</td></tr>`;
       }),
     )
     .join("");

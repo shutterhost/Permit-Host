@@ -1,0 +1,256 @@
+{
+  "kind": "location",
+  "id": "mount-aspiring",
+  "name": "Mount Aspiring National Park / Tititea",
+  "preposition": "in",
+  "manager": "doc",
+  "jurisdiction": "nz-otago",
+  "searchTerms": [
+    "mount aspiring drone",
+    "mount aspiring national park drone",
+    "wanaka drone",
+    "rob roy glacier drone",
+    "tititea drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's park page says flying a drone without a permit is strictly prohibited (see DOC's rules for all conservation land). On DOC's drone zone map data the park is red for recreational flying (rarely approved) and orange for commercial flying (case by case). The park plan confines aircraft landings to designated sites with yearly limits and keeps mechanised access out of the Olivine Wilderness Area, but it does not name drones. The Rob Roy Track page does not mention drones.",
+      "sources": [
+        "park",
+        "zones",
+        "plan",
+        "robroy"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed. The park plan says its commercial filming and photography rules don't cover photos taken by recreational visitors.",
+      "sources": [
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC concession is needed for any commercial filming or photography, still photography included. The park plan says shoots should fit the park zones and places, use only the access allowed there, limit effects on other visitors and park values, and may have to show there's no practical location outside the park. Productions with a conservation message are more likely to be seen as appropriate. Filming that needs aircraft is also assessed under the aircraft rules; the Forbes aircraft landing area is set aside for filming landings. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "plan",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Rob Roy Track is not on any conforming tracks schedule, so guiding there needs a full land-based guiding application; the park plan caps guided walking on it at 7,500 clients a year with parties of up to 13 including guides. Elsewhere in the back country the plan limits guided parties to 13 and 260 people per concession a year. The Fantail Falls, Pleasant Flat and Thunder Creek Falls walks on the Haast Pass side are on the Western South Island conforming schedule (up to 15, 2 trips a week), and the Routeburn Nature Walk is on the Southern South Island schedule (up to 15, 1 trip a week), so a guided day walk under 8 hours there can use a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "plan",
+        "conforming",
+        "wsi-schedule",
+        "ssi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "fees",
+        "conforming",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: Wānaka Tititea/Mount Aspiring National Park Visitor Centre, wanakavc@doc.govt.nz, +64 3 443 7660.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs. Avalanches can cross the Rob Roy Track, the Cascade Saddle Route and the valley beyond Pearl Flat, so DOC strongly recommends ending the Rob Roy walk at the lower lookout in avalanche season. DOC advises against going beyond the upper lookout at any time, as the ground there is dangerous. The track crosses private farmland, so stay on it and leave gates as you find them. The road to the Raspberry Creek car park has fords that can become impassable after heavy rain. Don't feed the kea. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "park",
+        "robroy",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park plan recognises Ngāi Tahu's mana whenua and tangata whenua status and their role as kaitiaki of the park. Tititea/Mount Aspiring, Pikirakatahi/Mount Earnslaw and Te Korokā (Dart/Slip Stream) are tōpuni of particular significance to Ngāi Tahu, and DOC says Tititea means steep peak of glistening white. The plan tells filming applicants to consult A Guideline for Filming within the Rohe of Ngāi Tahu, and says filming should not harm sites of significance to tangata whenua. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "plan",
+        "plan-page",
+        "park",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "DOC's park page gives the Rob Roy Track's avalanche season as June to November; the Rob Roy Track page says May to November.",
+      "sources": [
+        "park",
+        "robroy"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Mount Aspiring National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "robroy",
+      "title": "DOC, Rob Roy Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/rob-roy-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan-page",
+      "title": "DOC, Mount Aspiring National Park Management Plan page",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/statutory-plans/statutory-plan-publications/national-park-management/mount-aspiring-national-park-management-plan/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Mount Aspiring National Park Management Plan 2011",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/mount-aspiring/mount-aspiring-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wsi-schedule",
+      "title": "DOC, Western South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/western-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

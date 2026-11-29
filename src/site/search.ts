@@ -8,6 +8,7 @@ import { chain } from "../shared/resolve.ts";
 import type { SearchEntry } from "../../scripts/search.mjs";
 import { layout } from "./html.ts";
 import { hubCountries, hubPath } from "./hub.ts";
+import { regionHubs, regionPath } from "./region.ts";
 import { DRONE_CLASS, DRONE_LABEL, droneState, locationPath, type SiteOptions } from "./page.ts";
 
 /** Extra words a jurisdiction is searched by, from its id: "au-vic" gives "vic". */
@@ -39,6 +40,17 @@ export function searchIndex(data: Data): SearchEntry[] {
       manager: "",
       pill: null,
       terms: [country.name, ...idWords(country.id), "national parks"],
+    });
+  }
+  for (const hub of regionHubs(data)) {
+    entries.push({
+      kind: "hub",
+      name: `Drone rules in ${hub.region.name}, park by park`,
+      path: regionPath(hub),
+      place: `${hub.region.name}, ${hub.country.name}`,
+      manager: "",
+      pill: null,
+      terms: [hub.region.name, ...idWords(hub.region.id), "national parks"],
     });
   }
   return entries;

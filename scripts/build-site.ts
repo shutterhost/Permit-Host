@@ -14,6 +14,7 @@ import { setAssetVersion } from "../src/site/html.ts";
 import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
 import { renderSearchTemplate, searchIndex } from "../src/site/search.ts";
+import { regionHubs, regionPath, renderRegion } from "../src/site/region.ts";
 import { loadData } from "./load.ts";
 
 const siteUrl = (process.env.SITE_URL ?? "https://permits.shutterhost.com.au").replace(/\/$/, "");
@@ -57,6 +58,13 @@ for (const country of hubCountries(data)) {
   urls.push(`${siteUrl}/${hubPath(country)}`);
 }
 
+for (const hub of regionHubs(data)) {
+  const dir = join(out, regionPath(hub));
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), renderRegion(data, hub, { siteUrl }));
+  urls.push(`${siteUrl}/${regionPath(hub)}`);
+}
+
 const lastmod = new Date().toISOString().slice(0, 10);
 writeFileSync(
   join(out, "sitemap.xml"),
@@ -70,4 +78,4 @@ writeFileSync(join(out, "search", "index.html"), renderSearchTemplate({ siteUrl 
 writeFileSync(join(out, "search-index.json"), `${JSON.stringify(searchIndex(data))}\n`);
 writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /search/\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
-console.log(`Built ${data.locations.size} location pages and ${hubCountries(data).length} country hubs to ${out}/ for ${siteUrl}`);
+console.log(`Built ${data.locations.size} location pages and ${hubCountries(data).length} country hubs and ${regionHubs(data).length} state and region pages to ${out}/ for ${siteUrl}`);
