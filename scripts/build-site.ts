@@ -7,6 +7,7 @@ import { join } from "node:path";
 import { indexEntries } from "../src/shared/resolve.ts";
 import type { Entry } from "../src/shared/types.ts";
 import { validate } from "../src/shared/validate.ts";
+import { renderAlerts } from "../src/site/alerts.ts";
 import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
 import { setAssetVersion } from "../src/site/html.ts";
 import { renderIndex } from "../src/site/index.ts";
@@ -59,6 +60,7 @@ writeFileSync(
     .map((u) => `  <url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`)
     .join("\n")}\n</urlset>\n`,
 );
+writeFileSync(join(out, "alerts.json"), renderAlerts(data, { siteUrl }));
 writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
 console.log(`Built ${data.locations.size} location pages and ${hubCountries(data).length} country hubs to ${out}/ for ${siteUrl}`);
