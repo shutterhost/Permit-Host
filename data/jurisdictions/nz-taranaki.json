@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-taranaki",
+  "name": "Taranaki",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
