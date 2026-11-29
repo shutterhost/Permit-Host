@@ -1,0 +1,261 @@
+{
+  "kind": "location",
+  "id": "te-waikoropupu-springs",
+  "name": "Te Waikoropupū Springs",
+  "manager": "doc",
+  "jurisdiction": "nz-tasman",
+  "searchTerms": [
+    "te waikoropupu springs drone",
+    "pupu springs drone",
+    "te waikoropupu springs photography",
+    "pupu springs golden bay photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "You need a DOC permit (see DOC's rules for all conservation land). On DOC's drone zone map data, Te Waikoropupū Springs Scenic Reserve is red for recreational flying (rarely approved) and orange for commercial flying (case by case). The 2009 management plan uses the Civil Aviation Act meaning of aircraft (any machine that gets its support from the air), says the reserve has no aircraft landing area and that any application to land an aircraft there should be declined, and allows commercial filming only where no special permit, such as for air access, is needed. The reserve bylaws printed in the plan ban landing on or taking off from the springs' waters, and nothing may touch or be thrown into the water. DOC's conditions keep drones away from car parks and from people. DOC's springs pages say nothing about drones.",
+      "sources": [
+        "zones",
+        "plan",
+        "drones-cond",
+        "place",
+        "walk"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes, and the management plan says organised recreational groups with no gain or reward don't need one. Don't let any gear touch the water (see Restrictions).",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed, and the bar here is high. The management plan allows commercial filming only where the shoot is specifically about the reserve's values and brings real conservation and cultural benefits, follows the filming code of practice, can be conditioned to keep effects minimal, and needs no special permits such as for air or vehicle access or any structures, temporary or not. The plan says commercial use comes second to protecting the springs, that DOC should consult Manawhenua ki Mohua on cultural effects, and that permission shouldn't be granted if effects may be more than minor or are unknown. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "plan",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Te Waikoropupū Springs Walk is not on DOC's Northern South Island conforming tracks schedule, so it needs a full land-based guiding application. The management plan says guided group concessions should be limited to 20 visitors plus one or two guides, with controls on where and when trips run, a high standard of interpretation, cultural material approved by Manawhenua ki Mohua, no loud hailers, and guides who stop clients touching the water. Buses using the car park need a concession. Non-guided group activities with a commercial component also need one. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "nsi-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "The management plan treats weddings as an activity that doesn't need a concession, to be controlled by bylaws instead: groups of no more than 20, no marquees or other temporary structures, no generators, no public address systems and no excessive noise. It also says any activity with a commercial component needs a concession, so a paid photographer may need one. The current bylaws (2011) are on the legislation website, which we couldn't read, so confirm the rules with DOC.",
+      "sources": [
+        "plan",
+        "plan-page"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "filming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: DOC Whakatū/Nelson visitor services, nelsonvc@doc.govt.nz, +64 3 546 9339.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "place"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The springs, Fish Creek and Springs River are closed to all contact: no swimming, wading, diving, boating, fishing or filling bottles, and the bylaws count contact by any item, so keep tripods, cameras and other gear out of the water. Don't throw anything in. No dogs. Boardwalks and viewing platforms over the swift, cold water are partly unfenced. Signs ask you not to eat near the springs, and there are no rubbish bins (take it all away). The management plan says camping, fires, mountain bikes, vending and sporting events should not be allowed in the reserve. The 1 km loop walk is wheelchair accessible and takes about 45 minutes. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "place",
+        "walk",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC says the springs are a taonga and wāhi tapu, held in high cultural and spiritual regard locally and nationally, and they are registered as a wāhi tapu under the Historic Places Act 1993 at the request of Manawhenua ki Mohua (the umbrella body for Ngāti Tama, Ngāti Rārua and Te Ātiawa, mana whenua of Mohua/Golden Bay). DOC manages the reserve in consultation with them. In Māori tradition the springs are waiora, the purest water, guarded by the taniwha Huriawa, and were a place of blessings at birth, death and the leaving and return of travellers. The no contact rule protects water quality and respects these values. Panels at the Whare Mātauranga at the entrance tell the story. In 2018 the NZ Conservation Authority supported an application, made jointly by Ngāti Tama ki Te Waipounamu Trust, for a Water Conservation Order over the springs and connected waters. No rule on photographing the springs is stated; DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "place",
+        "walk",
+        "plan",
+        "plan-page",
+        "nzca",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The 2009 management plan says any application to land an aircraft in the reserve should be declined, using the Civil Aviation Act meaning of aircraft (any machine that gets its support from the air); DOC's drone zone map data puts the reserve in the orange zone for commercial flying, which is case by case.",
+      "sources": [
+        "plan",
+        "zones"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "place",
+      "title": "DOC, Te Waikoropupū Springs",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/takaka-area/te-waikoropupu-springs/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk",
+      "title": "DOC, Te Waikoropupū Springs Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/takaka-area/things-to-do/tracks/te-waikoropupu-springs-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan-page",
+      "title": "DOC, Te Waikoropupū Springs Management Plan (summary page)",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/statutory-plans/statutory-plan-publications/conservation-management-plans/te-waikoropupu-springs-management-plan/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Te Waikoropupū Springs Management Plan 2009 (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/te-waikoropupu-springs-mp/pupu-springs-mp-for-web.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nzca",
+      "title": "NZ Conservation Authority, evidence on the Te Waikoropupū Springs Water Conservation Order (5 April 2018)",
+      "url": "https://www.doc.govt.nz/about-us/statutory-and-advisory-bodies/nz-conservation-authority/submissions/evidence-on-te-waikoropupu-springs/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nsi-schedule",
+      "title": "DOC, Northern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

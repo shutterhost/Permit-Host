@@ -1,0 +1,282 @@
+{
+  "kind": "location",
+  "id": "tane-mahuta",
+  "name": "Tāne Mahuta",
+  "manager": "doc",
+  "jurisdiction": "nz-northland",
+  "searchTerms": [
+    "tane mahuta drone",
+    "waipoua forest drone",
+    "tane mahuta photography",
+    "waipoua forest photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "You need a DOC permit (see DOC's rules for all conservation land). On DOC's drone zone map data, Waipoua Forest (part of Northland Conservation Park), where the walk is, is orange for both recreational and commercial flying, so every application is reviewed case by case. The Northland CMS counts remotely piloted aircraft as aircraft, makes aircraft landings in this area subject to its aircraft zone map, and expects visitors to meet aircraft only occasionally here. DOC's conditions keep drones away from car parks, picnic areas and people, and the walk starts from a roadside car park with a picnic area. DOC's Tāne Mahuta and Waipoua Forest pages say nothing about drones.",
+      "sources": [
+        "zones",
+        "cms",
+        "drones-cond",
+        "walk",
+        "waipoua"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. The Northland CMS needs a concession only for filming and photography done for a specific gain or reward. The walk is open 9 am to 4 pm daily and the gate is locked outside those hours.",
+      "sources": [
+        "cms",
+        "walk"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. The Northland CMS weighs filming applications on avoiding clashes with visitors (for example by time or place), protecting conservation values including sites of significance to tangata whenua, following its aircraft, vehicle and animal rules, and fitting the outcomes for the place. Concessions here must not be inconsistent with the Te Roroa values and protection principles set out under Te Tarehu, and the CMS asks concessionaires in kauri forest to adopt kauri dieback hygiene standards for people and gear. All filming concessions follow the DOC and Film New Zealand filming code of practice. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "cms",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. DOC's Northern North Island conforming tracks schedule lists no conforming tracks in the Kauri Coast district, so guiding at Tāne Mahuta needs a full land-based guiding application. The Northland CMS says DOC works with Te Roroa and concessionaires on the visitor experience in Waipoua, and that concessions must not be inconsistent with the Te Roroa values under Te Tarehu. In 2024 DOC said it and Te Roroa were exploring guided walks and a park and ride option for Waipoua. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "nni-schedule",
+        "cms",
+        "release-2024"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Te Tai Kauri / Kauri Coast office and Te Roroa (DOC's Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Drone processing in an orange zone from $2,450, recreational or commercial; commercial permits add a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications, recreational or commercial, have no set time: DOC says they vary.",
+      "sources": [
+        "process",
+        "processing",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange zones use DOC's orange and red category form, sent to the same address. Local information: DOC Te Tai Kauri / Kauri Coast Office, 150 Colville Road, Dargaville, dargaville@doc.govt.nz, 0800 275 362 (call ahead, the office isn't open to the public). Rākau Rangatira project enquiries: rakaurangatira@doc.govt.nz.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "office",
+        "rakau"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Open 9 am to 4 pm, with the gate and toilets locked overnight, which rules out a dawn or night shoot on the walk. Kauri dieback has been found within 60 m of Tāne Mahuta, so scrub all soil off shoes and gear, use the wash station going in and coming out, and stay on the boardwalk and viewing platform at all times: the tree's surface roots are very sensitive. No cycling on the track or boardwalk. No pets; dogs only with a DOC permit for hunting or management. Beware of falling branches in strong winds, and of wasps, especially from January to April. The walk is 166 m one way, wheelchair accessible, off SH12 about 65 km from Dargaville. Te Matua Ngahere and the Kauri Walks were closed for a boardwalk upgrade from March 2026, so check DOC's alerts for that site.",
+      "sources": [
+        "walk",
+        "waipoua",
+        "rakau",
+        "kauri",
+        "release-2026"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC says Te Roroa are the tangata whenua of the Waipoua valley, and the Northland CMS says they have been kaitiaki of the forest for hundreds of years. Their 2008 Treaty settlement created Te Tarehu, an overlay across much of Waipoua that recognises Te Roroa's spiritual, cultural and historic values and sets protection principles DOC must follow. Te Roroa's general manager describes Tāne Mahuta as a living ancestor, and Te Roroa reopened the new boardwalk with a dawn blessing in December 2024. The name comes from Tāne, son of Ranginui and Papatūānuku, who clothed the earth in forest. DOC and Te Roroa run the site together through the Rākau Rangatira project. No rule on photographing the tree is stated; for commercial work, DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "waipoua",
+        "cms",
+        "release-reopen",
+        "walk",
+        "rakau",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "walk",
+      "title": "DOC, Tāne Mahuta Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/things-to-do/tane-mahuta-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "waipoua",
+      "title": "DOC, Waipoua Forest",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/waipoua-forest/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rakau",
+      "title": "DOC, Rākau Rangatira project",
+      "url": "https://www.doc.govt.nz/our-work/rakau-rangatira-project/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "release-reopen",
+      "title": "DOC, media release: Tāne Mahuta reopens with blessing (21 December 2024)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2024-media-releases/tane-mahuta-reopens-with-blessing/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "release-2024",
+      "title": "DOC, media release: project launched to protect Tāne Mahuta and transform Waipoua Forest (16 September 2024)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2024-media-releases/project-launched-to-protect-tane-mahuta-and-transform-waipoua-forest/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "release-2026",
+      "title": "DOC, media release: Waipoua Forest Kauri Walks expansion (11 March 2026)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/waipoua-forest-embarks-on-bold-kauri-walks-expansion-to-enhance-visitor-experience-and-protect-trees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kauri",
+      "title": "DOC, kauri disease",
+      "url": "https://www.doc.govt.nz/nature/pests-and-threats/diseases/kauri-disease/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "office",
+      "title": "DOC, Te Tai Kauri / Kauri Coast Office",
+      "url": "https://www.doc.govt.nz/footer-links/contact-us/office-by-name/north-island/te-tai-kauri-kauri-coast-office/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Northland Conservation Management Strategy 2014-2024, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/northland-cms/northland-cms-volume-one.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nni-schedule",
+      "title": "DOC, Northern North Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-north-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -124,6 +124,15 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "abel-tasman": { source: "doc-pcl", feature: "Abel Tasman National Park", query: "NaPALIS_ID=2803470" },
   "tongariro-alpine-crossing": { source: "doc-pcl", feature: "Tongariro National Park", query: "NaPALIS_ID=2793719" },
   "roys-peak": { source: "doc-pcl", feature: "The Stack Conservation Area", query: "NaPALIS_ID=2804495" },
+  "warrumbungle": { source: "capad-terrestrial", feature: "Warrumbungle National Park", query: "PA_ID='NSW_N0035'" },
+  "mungo": { source: "capad-terrestrial", feature: "Mungo National Park", query: "PA_ID='NSW_N0049'" },
+  "dorrigo": { source: "capad-terrestrial", feature: "Dorrigo National Park", query: "PA_ID='NSW_N0011'" },
+  "te-waikoropupu-springs": { source: "doc-pcl", feature: "Te Waikoropupu Springs Scenic Reserve", query: "NaPALIS_ID=2803480" },
+  "lake-marian": { source: "doc-pcl", feature: "Fiordland National Park", query: "NaPALIS_ID=2801633" },
+  "tane-mahuta": { source: "doc-pcl", feature: "Waipoua Forest (Pt Northland Conservation Park)", query: "NaPALIS_ID=2796069" },
+  "lake-eyre": { source: "capad-terrestrial", feature: "Kati Thanda-Lake Eyre National Park", query: "PA_ID='SA_0227'" },
+  "tower-hill": { source: "capad-terrestrial", feature: "Tower Hill Wildlife Reserve", query: "PA_ID='VIC_446'" },
+  "walpole-nornalup": { source: "capad-terrestrial", feature: "Walpole-Nornalup National Park", query: "PA_ID='WA_13045'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
