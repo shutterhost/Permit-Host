@@ -26,6 +26,10 @@ the product and `docs/DATA.md` for the data.
   Google Fonts, as the marketing site loads them). Do not add another external
   service, analytics or font without a clear reason, and send no personal data
   to a service that does not need it.
+- The site loads no scripts (`script-src 'none'`). Search runs on the server
+  (`scripts/serve.mjs`, `scripts/search.mjs`): forms may only submit to the
+  site itself (`form-action 'self'`), the query is cut to 100 characters, and
+  it is escaped everywhere it reaches the page.
 
 ## Design
 
