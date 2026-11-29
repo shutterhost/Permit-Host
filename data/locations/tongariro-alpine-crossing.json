@@ -1,0 +1,220 @@
+{
+  "kind": "location",
+  "id": "tongariro-alpine-crossing",
+  "name": "Tongariro Alpine Crossing",
+  "manager": "doc",
+  "jurisdiction": "nz-waikato",
+  "searchTerms": [
+    "tongariro alpine crossing drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's Crossing and national park pages say flying a drone without a permit is strictly prohibited (see DOC's rules for all conservation land). DOC's summer brochure says simply no drones. The zone colour on DOC's drone map is not stated on any page we could read.",
+      "sources": [
+        "crossing",
+        "park",
+        "brochure"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed. The park plan says its filming rules don't cover private photography, and visitors recording their World Heritage experience are encouraged.",
+      "sources": [
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Advertising, promotion, filming and commercial photography need a DOC concession. The park plan says applications that conflict with park, cultural or recreation values should be declined, should not clash with established visitor use, and that filming the peaks above 2300 m should not be permitted unless tāngata whenua support it and it benefits conservation. Access must be the same as the public's.",
+      "sources": [
+        "plan",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided trips need a guiding concession; the Crossing is not on DOC's conforming tracks schedule. New Crossing concessions require customers to hold a free DOC track booking, an audited safety plan, a one-day cultural wānanga for all staff, starting at Mangatepōpō and finishing at Ketetahi, following DOC closures, and no operating for a set time after a fatality. The plan says guided parties stay on the formed track, terms are 5 years or less, and operators are encouraged to get the Ketetahi Trust's approval for the private section first. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "concessionaires",
+        "plan",
+        "guiding",
+        "cni-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST unless noted. Crossing concessionaires pay a $3 per visitor Community Contribution Charge. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. One-off guiding processing fee from $930. Commercial drone processing from $180 (green or red) or $2,450 (orange), plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational green zone permit $180. The track booking is free.",
+      "sources": [
+        "concessionaires",
+        "filming",
+        "guiding",
+        "drones-com",
+        "drones-rec",
+        "booking"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "The park plan says guiding concession applications for the Crossing should be publicly notified, and so should filming applications that may conflict with park values; public notification takes at least 20 working days, typically more. Iwi and hapū engagement usually takes 20 to 40 working days. Green zone commercial drone permits 5 working days.",
+      "sources": [
+        "plan",
+        "processing",
+        "drones-com"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms to permissions@doc.govt.nz (free pre-application advice). Book the track online (free): https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing-bookings/tongariro-alpine-crossing-booking-system/",
+      "sources": [
+        "filming",
+        "guiding",
+        "booking"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "A 10-year restorative rāhui covers the area burnt in the late 2025 fires near the start of the track: stay on the track. Parking at the road ends is limited to 4 hours in summer, so DOC suggests a shuttle. Active volcanic area, alpine weather, and an expert route from May to October. The Ketetahi Block is private land: stay on the formed track. No dogs or mountain bikes. The park plan says the bylaws prohibit aircraft landing, take-off and hovering except for emergencies, wild animal control or authorised management, and that other landing applications should be declined; the plan does not name drones.",
+      "sources": [
+        "crossing",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Tongariro is a dual World Heritage area, listed in part for its cultural values. The mountains are sacred to Ngāti Hikairo ki Tongariro of Ngāti Tūwharetoa, the kaitiaki. They ask visitors not to climb the summits, not to touch or enter any waterways, and not to enter the alpine lakes. The plan names Ngāti Tūwharetoa and Ngāti Rangi as kaitiaki of the park, and DOC consults tāngata whenua on commercial filming and guiding applications.",
+      "sources": [
+        "crossing",
+        "park",
+        "brochure",
+        "plan-summary",
+        "plan"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's Crossing web page says no drones without a permit; DOC's 2019 summer brochure lists no drones at all.",
+      "sources": [
+        "crossing",
+        "brochure"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "crossing",
+      "title": "DOC, Tongariro Alpine Crossing",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "park",
+      "title": "DOC, Tongariro National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "brochure",
+      "title": "DOC, Tongariro Alpine Crossing summer brochure",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/tongariro-taupo/tongariro-alpine-crossing-day-hikes-factsheet.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "booking",
+      "title": "DOC, Tongariro Alpine Crossing booking system",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing-bookings/tongariro-alpine-crossing-booking-system/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "concessionaires",
+      "title": "DOC, Tongariro Alpine Crossing booking system information for concessionaires",
+      "url": "https://www.doc.govt.nz/our-work/sustainable-visitor-management-for-tongariro/tongariro-alpine-crossing-booking-system-information-for-concessionaires/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan-summary",
+      "title": "DOC, Tongariro National Park Management Plan",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/statutory-plans/statutory-plan-publications/national-park-management/tongariro-national-park-management-plan/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Tongariro National Park Management Plan 2006",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/tongariro-national-park/tongariro-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cni-schedule",
+      "title": "DOC, Central North Island conforming tracks schedule",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/central-north-island-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
