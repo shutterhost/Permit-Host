@@ -1,0 +1,82 @@
+{
+  "kind": "location",
+  "id": "port-willunga",
+  "name": "Port Willunga",
+  "manager": "onkaparinga-council",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "port willunga drone",
+    "port willunga photography permit",
+    "port willunga photoshoot"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "City of Onkaparinga (08 8384 0666, mail@onkaparinga.sa.gov.au)"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "City of Onkaparinga (08 8384 0666, mail@onkaparinga.sa.gov.au)"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed to do or take part in any filming or photography for a commercial purpose on Council land. Commercial businesses, production companies, not for profits and media students may all need to apply.",
+      "sources": [
+        "permit"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "City of Onkaparinga (08 8384 0666, mail@onkaparinga.sa.gov.au)"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "City of Onkaparinga (08 8384 0666, mail@onkaparinga.sa.gov.au)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027: promotional material, photography, series and commercials $383 a half day or $695 a day. Commercial advertising or major films $690, and $1,214 a day for high impact exclusive use of up to 7 days (longer or other use negotiated). Not for profit filming (up to 15 crew) $220 a half day or $358 a day. Student filming $42. Less than 7 days notice (fast track) $215.",
+      "sources": [
+        "permit"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Less than 7 days notice is treated as a fast track application, with a $215 fee. Other processing times aren't stated.",
+      "sources": [
+        "permit"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Apply through Council's online application portal for filming on Council land. Help: Customer Service, 08 8384 0666, mail@onkaparinga.sa.gov.au.",
+      "sources": [
+        "permit"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Filming on Council land comes under the Local Government Act 1999 and Council's Local Government Land By-Law 2023.",
+      "sources": [
+        "permit"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "City of Onkaparinga (08 8384 0666, mail@onkaparinga.sa.gov.au)"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "permit",
+      "title": "Australian Business Licence and Information Service, Permit for Filming and Photography: City of Onkaparinga",
+      "url": "https://ablis.business.gov.au/service/sa/permit-for-filming-and-photography-city-of-onkaparinga/45795",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "kind": "location",
+  "id": "kiama-blowhole",
+  "name": "Kiama Blowhole",
+  "manager": "kiama-council",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "kiama blowhole drone",
+    "blowhole point drone",
+    "kiama blowhole photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council, which points drone questions to CASA (131 757)"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "yes",
+      "sources": [
+        "filming"
+      ],
+      "text": "Commercial filming or photography on Council land needs Council approval through its filming application. Each application is assessed on its merits and its likely impact on residents and the environment."
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    },
+    "cost": {
+      "status": "stated",
+      "sources": [
+        "application",
+        "filming"
+      ],
+      "text": "2026 to 2027: an application assessment fee of $100, plus an additional processing fee of $185 for low impact (up to 25 cast and crew, no more than 4 vehicles, 1 or 2 locations), $396 for medium impact (26 to 50 cast and crew, up to 10 trucks, up to 4 locations) or $688 for high impact (over 50 cast and crew, over 10 trucks, more than 4 locations). Late applications can cost up to $450, $963 or $1,675 on approval. Council may charge more if details change during assessment, and $50 if you don't go ahead."
+    },
+    "leadTime": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "Low and medium impact filming: at least 7 business days before the shoot. High impact filming: at least 15 business days."
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "filming",
+        "application"
+      ],
+      "text": "Read Council's standard and location conditions, complete the Application to Film/Photograph on Council land, add any other forms that apply (a road occupation permit for roads and footpaths), provide a $20 million public liability certificate and a risk assessment, then pay the fees. Lodge the application and attachments by email to council@kiama.nsw.gov.au (phone 02 4232 0444); Council prefers payment by credit card."
+    },
+    "restrictions": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "Sunrise to sunset only unless Council agrees otherwise, and noisy work only between 7am and 6pm. No damage to trees or vegetation, no firearms, explosives or fires, and no animals or vehicles on the beach. Vehicles stay in parking areas and on access roads, access to private land stays open, and the site must be left clean. Every application is assessed on its merits."
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Kiama Municipal Council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Kiama Municipal Council, filming (apply to film, standard and specific location conditions)",
+      "url": "https://www.kiama.nsw.gov.au/Business/Filming",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "application",
+      "title": "Kiama Municipal Council, application to film on Council controlled land 2026 to 2027 (Part 6, lodgement and fees)",
+      "url": "https://www.kiama.nsw.gov.au/files/sharedassets/public/v/6/new-property-and-commercial-application-to-film-on-council-controlled-land-2026-2027.pdf",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ],
+  "preposition": "at the"
+}
