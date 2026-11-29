@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "jervis-bay",
   "name": "Booderee National Park, Jervis Bay",
+  "preposition": "in",
   "manager": "parks-australia",
   "jurisdiction": "au-jbt",
   "searchTerms": [

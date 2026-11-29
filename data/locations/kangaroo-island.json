@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "kangaroo-island",
   "name": "Kangaroo Island (Flinders Chase National Park)",
+  "preposition": "on",
   "manager": "national-parks-sa",
   "jurisdiction": "au-sa",
   "searchTerms": [

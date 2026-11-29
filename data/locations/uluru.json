@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "uluru",
   "name": "Uluru-Kata Tjuta National Park",
+  "preposition": "in",
   "manager": "parks-australia",
   "jurisdiction": "au-nt",
   "searchTerms": [

@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "great-barrier-reef",
   "name": "Great Barrier Reef Marine Park",
+  "preposition": "in",
   "manager": "gbrmpa",
   "jurisdiction": "au-qld",
   "searchTerms": [

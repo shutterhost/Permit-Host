@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "centennial-park",
   "name": "Centennial Park",
+  "preposition": "in",
   "manager": "greater-sydney-parklands",
   "jurisdiction": "au-nsw",
   "searchTerms": [

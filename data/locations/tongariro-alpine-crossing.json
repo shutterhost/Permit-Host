@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "tongariro-alpine-crossing",
   "name": "Tongariro Alpine Crossing",
+  "preposition": "on",
   "manager": "doc",
   "jurisdiction": "nz-waikato",
   "searchTerms": [

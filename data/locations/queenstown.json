@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "queenstown",
   "name": "Queenstown",
+  "preposition": "in",
   "manager": "qldc",
   "jurisdiction": "nz-otago",
   "searchTerms": [
