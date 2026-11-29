@@ -24,6 +24,7 @@ const data = indexEntries(files.map((f) => f.data as Entry));
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+copyFileSync("src/site/tokens.css", join(out, "tokens.css"));
 copyFileSync("src/site/styles.css", join(out, "styles.css"));
 writeFileSync(join(out, "index.html"), renderIndex(data, { siteUrl }));
 
