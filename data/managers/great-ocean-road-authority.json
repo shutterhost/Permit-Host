@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "great-ocean-road-authority",
+  "name": "Great Ocean Road Coast and Parks Authority",
+  "jurisdiction": "au-vic",
+  "website": "https://www.greatoceanroadauthority.vic.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

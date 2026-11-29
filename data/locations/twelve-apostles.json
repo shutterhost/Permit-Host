@@ -1,0 +1,84 @@
+{
+  "kind": "location",
+  "id": "twelve-apostles",
+  "name": "Twelve Apostles",
+  "preposition": "at the",
+  "manager": "great-ocean-road-authority",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "twelve apostles drone",
+    "12 apostles drone",
+    "port campbell national park drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed in the national park areas the authority manages, which include the Twelve Apostles. Commercial drone flights need an approved permit.",
+      "sources": [
+        "filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the Great Ocean Road Coast and Parks Authority"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed for commercial filming and for promotional or brand aligned photography. Content creators and influencers count as commercial, because their content is used for brand promotion, ads or sponsored posts. Filming for schools and registered community groups also needs a permit, but is free.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the Great Ocean Road Coast and Parks Authority"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "the Great Ocean Road Coast and Parks Authority"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Daily permit fees for commercial filming and photography, kept low to encourage promotion of the region. The amounts are not stated on the page. Free for schools and registered community groups.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "At least 15 days before the first day of filming.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "The online filming and photography application form on the authority's commercial filming page.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "restrictions": {
+      "status": "not-stated",
+      "ask": "the Great Ocean Road Coast and Parks Authority"
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "the Great Ocean Road Coast and Parks Authority"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Great Ocean Road Coast and Parks Authority, commercial filming, photography, promotions and content creators",
+      "url": "https://www.greatoceanroadauthority.vic.gov.au/Land-We-Manage/Leases-licences-and-permits/Permits/Commercial-filming-photography-promotions-and-content-creators",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

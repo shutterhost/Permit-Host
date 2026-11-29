@@ -75,10 +75,10 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
 7. After launch, more of the candidate list (no measurable search volume, but
    well known photo spots): Wineglass Bay, Kosciuszko, Sydney Harbour National
    Park, Kakadu, the Grampians, Wilsons Promontory, Aoraki / Mount Cook, Franz
-   Josef Glacier, Doubtful Sound and Punakaiki: done. Waiting: Noosa and K'gari
-   (Queensland's parks site blocks automated reading, so the pages need pasting)
-   and the Twelve Apostles (Port Campbell National Park moved from Parks
-   Victoria to the Great Ocean Road authority, whose site isn't reachable yet).
+   Josef Glacier, Doubtful Sound, Punakaiki and the Twelve Apostles: done.
+   Waiting: Noosa and K'gari (Queensland's parks site blocks automated reading,
+   so the pages need pasting). The Twelve Apostles come from a page pasted by
+   hand, as the Great Ocean Road authority's site blocks automated reading.
 8. Recheck script and changelog.
 9. Free account features: saved locations and rule change alerts through the
    Hub (one email per change, from a daily check of alerts.json), then links
