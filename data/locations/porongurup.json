@@ -1,0 +1,233 @@
+{
+  "kind": "location",
+  "id": "porongurup",
+  "name": "Porongurup National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "porongurup drone",
+    "porongurup national park drone",
+    "granite skywalk drone",
+    "castle rock granite skywalk drone",
+    "granite skywalk photography",
+    "porongurup photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DBCA publishes no drone rule of its own for Porongurup National Park, so its statewide rule applies, the Granite Skywalk at Castle Rock included: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or bother other visitors, stay in areas open to the public, respect Aboriginal culture and heritage and keep clear of burns and emergencies. DBCA asks you to call the Albany Parks and Wildlife Office (Albany District) on (08) 9842 4500 before each flight. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over recreation sites, picnic areas, car parks, trails or lookouts, which takes in the Castle Rock and Tree in the Rock picnic areas, the Castle Rock trail and both Skywalk lookouts, nor over known Aboriginal cultural sites without the Traditional Owners' permission. The 1999 management plan predates drones.",
+      "sources": [
+        "drones",
+        "filming-handbook",
+        "park",
+        "skywalk",
+        "management-plan"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. Park entry fees apply, or bring a park pass.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. The filming handbook sets no Porongurup or Granite Skywalk specific conditions, so the statewide ones apply: $10 million public liability, an itinerary to the Albany District beforehand, and Department of Planning, Lands and Heritage approval for commercial photography on registered Aboriginal sites.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators must tell the Albany District before any abseiling, rock climbing or caving. No Porongurup specific operator conditions are published. There is no camping in the park; accommodation is in the surrounding community.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook",
+        "visitor-guide"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Porongurup or Castle Rock wedding sites or rules are published.",
+      "sources": [
+        "filming-handbook",
+        "activities"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people ($3.50 concession), $10 per motorcycle; filming authority holders don't pay entry. The Granite Skywalk has no separate charge listed. Commercial filming: application fee (see conflicts) plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour ($71.50 outside standard hours) where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each ($8.50 from 1 September 2027). No separate drone fee is published.",
+      "sources": [
+        "park",
+        "skywalk",
+        "filming",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Albany District your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Parks and Wildlife Service South Coast Region and Albany District, 120 Albany Highway, Albany, (08) 9842 4500, albany@dbca.wa.gov.au. Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "cols",
+        "filming-handbook",
+        "park",
+        "visitor-guide",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other pets, no camping in the park, and no wood fires (free gas barbecues at Tree in the Rock and Castle Rock). No bins, so carry all rubbish out. The Castle Rock trail is a steep climb of about 2 km through forest to the lower lookout, and the upper Skywalk lookout means scrambling over and under boulders and climbing a 6 m ladder, so you need moderate to good fitness and a head for heights. Surfaces are slippery and uneven throughout, karri and other eucalypts can drop branches without warning (especially in wind), and walking isn't recommended on hot, windy days. Stay on paths and clean your boots to stop dieback. The park is a public drinking water source area. Licensed shoots: $10 million public liability.",
+      "sources": [
+        "park",
+        "skywalk",
+        "castle-rock",
+        "visitor-guide",
+        "operator-handbook",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Menang people as the Traditional Owners of Porongurup National Park. The management plan says the Porongurup and Stirling ranges figure highly in local Noongar beliefs and are known for the presence of spirits, that stories about the mountains are still passed down, and that activities in the park must not harm known Aboriginal sites. The Walitj Meil Walk Trail from the Castle Rock picnic area includes Noongar culture in its interpretation. No park specific photography protocol is published, so DBCA's statewide rules apply: Aboriginal cultural content needs the knowledge and consent of the relevant Traditional Owners, commercial drones mustn't fly over or film known cultural sites without their permission, and commercial photography on registered sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "management-plan",
+        "visitor-guide",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The DBCA commercial filming page gives the filming licence application fee as $50 near the top of the page and $117 further down, and the commercial operations licensing page says $117 applies to all licence applications. Confirm with DBCA.",
+      "sources": [
+        "filming",
+        "licensing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Porongurup National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/porongurup-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "skywalk",
+      "title": "Explore Parks WA, Granite Skywalk",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/granite-skywalk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "castle-rock",
+      "title": "Explore Parks WA, Castle Rock",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/castle-rock",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Porongurup National Park visitor guide, information current at January 2018 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/4645/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "management-plan",
+      "title": "DBCA, Stirling Range National Park and Porongurup National Park management plan 42, 1999 to 2009 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/1372/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), sections 1.4, 5.3, 6.3 and 18",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), public drinking water source areas and section 17.1",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cols",
+      "title": "DBCA, Commercial Operator Licensing System",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operator-licensing-system",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

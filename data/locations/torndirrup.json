@@ -1,0 +1,221 @@
+{
+  "kind": "location",
+  "id": "torndirrup",
+  "name": "Torndirrup National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "torndirrup drone",
+    "torndirrup national park drone",
+    "the gap albany drone",
+    "natural bridge albany drone",
+    "the gap albany photography",
+    "albany drone rules"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DBCA publishes no drone rule of its own for Torndirrup National Park, so its statewide rule applies, The Gap and Natural Bridge included: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or bother other visitors, keep 60 m from whales, dolphins and seals (whales pass these cliffs in winter), stay in areas open to the public, respect Aboriginal culture and heritage and keep clear of burns and emergencies. DBCA asks you to call the Albany Parks and Wildlife Office (Albany District) on (08) 9842 4500 before each flight. Commercial drone work needs a filming licence or lawful authority, the pilot must tell the district the days, places and times first, and must not fly over recreation sites, day use areas, car parks, trails, beaches or lookouts, which takes in The Gap and Natural Bridge platforms and car park, the Blowholes, Salmon Holes, Misery Beach, Stony Hill and the Bald Head trail, nor over known Aboriginal cultural sites without the Traditional Owners' permission. The 2017 Albany coast management plan doesn't mention drones.",
+      "sources": [
+        "drones",
+        "filming-handbook",
+        "park",
+        "management-plan"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. At The Gap and Natural Bridge that means staying on the raised pathways and platforms and following all signs.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "gap"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. The filming handbook sets no Torndirrup specific conditions, so the statewide ones apply, and shoots on the Bibbulmun Track (which runs through the park to its end in Albany) must reach it on foot except where it crosses public roads, keep vehicles on formed roads, obey closure signs, keep groups to 17 people and use fuel stoves only. The management plan supports commercial filming that builds awareness of the area's natural and cultural values.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "management-plan"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators in Torndirrup must follow the Bibbulmun Track conditions when using the track, and must tell the Albany District before any abseiling, rock climbing or caving.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Torndirrup, Gap or Natural Bridge wedding sites or rules are published.",
+      "sources": [
+        "filming-handbook",
+        "activities"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people ($3.50 concession), $10 per motorcycle; filming authority holders don't pay entry. Commercial filming: application fee (see conflicts) plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour ($71.50 outside standard hours) where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each ($8.50 from 1 September 2027). No separate drone fee is published.",
+      "sources": [
+        "park",
+        "filming",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Albany District your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contact: Parks and Wildlife Service South Coast Region and Albany District, 120 Albany Highway, Albany, (08) 9842 4500, albany@dbca.wa.gov.au. Non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "cols",
+        "filming-handbook",
+        "park",
+        "project",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other pets. The Torndirrup coast has a long record of people killed after slipping or being washed off the rocks by big waves, gusts and swells: stay on paths, heed the hazard signs and keep well back from the edge. Rock fishing is not recommended, and anglers are advised to wear a life jacket. The Gap's platform sits 40 m above the sea on cantilevered beams; stay on the raised pathway, which also protects the plants and lichens on the granite. The park is a public drinking water source area. The management plan allows hang gliding and paragliding in the park at Isthmus Hill, with lawful authority from the Region or District Manager. Licensed shoots: $10 million public liability, and the Bibbulmun Track conditions (on foot, groups of 17 at most, fuel stoves only).",
+      "sources": [
+        "park",
+        "gap",
+        "operator-handbook",
+        "management-plan",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Menang people as the Traditional Owners of Torndirrup National Park, which is named after one of the local Noongar tribal divisions. The management plan records registered Noongar sites of archaeological, mythological, ceremonial and spiritual significance across the Albany coast parks, says the registered sites are likely only a small share of those that exist, and notes that all Aboriginal sites are protected under the Aboriginal Heritage Act 1972 whether registered or not. New interpretation panels at Bald Head (Doggerdirrup), Misery Beach (Ngayiny-ngayiny) and Stony Hill (Kadadjini) use Noongar names. DBCA's statewide rules apply: Aboriginal cultural content needs the knowledge and consent of the relevant Traditional Owners, commercial drones mustn't fly over or film known cultural sites without their permission, and commercial photography on registered sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "management-plan",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The DBCA commercial filming page gives the filming licence application fee as $50 near the top of the page and $117 further down, and the commercial operations licensing page says $117 applies to all licence applications. Confirm with DBCA.",
+      "sources": [
+        "filming",
+        "licensing"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Torndirrup National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/torndirrup-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "gap",
+      "title": "Explore Parks WA, The Gap and Natural Bridge",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/gap-natural-bridge",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "project",
+      "title": "DBCA, Torndirrup National Park Improvement Project",
+      "url": "https://www.dbca.wa.gov.au/management/park-and-infrastructure-projects/torndirrup-national-park-improvement-project",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "management-plan",
+      "title": "DBCA, Albany coast parks and reserves management plan 90, 2017 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/1214/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), sections 6.3, 17 Bibbulmun Track and 18 contacts",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), public drinking water source areas and sections 17.1 and 17.6",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cols",
+      "title": "DBCA, Commercial Operator Licensing System",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operator-licensing-system",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
