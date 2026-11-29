@@ -1,0 +1,176 @@
+{
+  "kind": "location",
+  "id": "busselton-jetty",
+  "name": "Busselton Jetty",
+  "preposition": "at the",
+  "manager": "city-of-busselton",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "busselton jetty drone",
+    "busselton jetty photoshoot",
+    "busselton jetty wedding photos"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "not-stated",
+      "ask": "the City of Busselton (its drone page doesn't mention the jetty; it says commercial flying from City land can need approval and names Barnard Park and the Vasse and Dunsborough playing fields as its preferred recreational spots)"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the City of Busselton, and Busselton Jetty Inc. for jetty entry"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "The City's Film and Photography Application covers filming and stills photography on council property and open spaces, and the jetty sits on a reserve the City manages. Talk to the City first about the location and any approvals; the application asks about drone or aircraft use, and the City says commercial drone flying from City land can need its approval. Under the Jetties Local Law you also need the City's written consent to sell goods or services on the jetty land. The City's licence lets Busselton Jetty Inc. run the jetty's commercial attractions, while the City looks after maintenance. Filming that enters the water or other DBCA land may need a separate DBCA application.",
+      "sources": [
+        "filming",
+        "film-app",
+        "drones",
+        "jetties-law",
+        "masterplan",
+        "jetty"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Selling services on the jetty land, or charging people to go onto or use the jetty, needs the City's written consent under the Jetties Local Law, so a paid workshop or photo walk on the jetty needs the City's say so. Photography workshops aren't named specifically, so confirm with the City.",
+      "sources": [
+        "jetties-law"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "The City takes wedding ceremony bookings on its public open spaces, including zones on the Busselton Foreshore, for up to 2 hours covering set-up, the ceremony, photos and pack-down. A booking doesn't give exclusive use. Only home compostable confetti, no receptions, and alcohol only as a one-hour toast approved by the City beforehand. The Jetties Local Law bans liquor on the jetty itself without written consent and a liquor licence. Ceremonies on the jetty itself: not stated.",
+      "sources": [
+        "pos",
+        "pos-faq",
+        "jetties-law"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Wedding ceremony booking: $100. Filming and photography: generally no City fees as long as there's no impact on public spaces, though requests for City staff services may cost extra. Jetty entry: the Jetties Local Law says you must pay any fee the City sets, or admission charged by someone it has consented to, before going onto the jetty; the amounts aren't on the City's pages.",
+      "sources": [
+        "pos",
+        "filming",
+        "film-app",
+        "jetties-law"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: 5 business days for simple applications, 10 for complex ones needing traffic or major pedestrian management. Events: apply at least 8 weeks ahead. Weddings: not stated.",
+      "sources": [
+        "filming",
+        "film-app",
+        "events"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and photography: contact Venue Support Services on (08) 9781 0383 or Bookings@busselton.wa.gov.au first, then email the Filming and Photography Application to city@busselton.wa.gov.au, with a $10 million public liability certificate of currency and a risk management plan. Weddings: book through the City's online booking system (Bookable). Events: the City's event application.",
+      "sources": [
+        "filming",
+        "film-app",
+        "pos",
+        "events"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Jetties Local Law: no smoking, no liquor, no fires, no sound amplifying devices, signs or fixtures, and no tents, beach shades, windbreaks or umbrellas (bar a handheld one) without the City's written consent. No animals other than assistance animals without consent, no jumping or diving within 20 m of the Underwater Observatory, no fishing north of the security gate about 50 m south of the observatory, and no going into fenced or closed areas. The City can close all or part of the jetty for events, maintenance or safety. The jetty is on the State Register of Heritage Places. The surrounding waters of Geographe Bay are in the Ngari Capes Marine Park, managed by DBCA, and some activities that enter the water need DBCA's permission.",
+      "sources": [
+        "jetties-law",
+        "masterplan",
+        "pos"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The jetty is on Wadandi Country, and it falls within the Southwest Native Title Determination Area. The City asks filmmakers to contact the Undalup Association (undalup@outlook.com) about working with the local Indigenous community.",
+      "sources": [
+        "masterplan",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "jetty",
+      "title": "City of Busselton, Busselton Jetty",
+      "url": "https://www.busselton.wa.gov.au/discover/tourism/busselton-jetty.aspx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "masterplan",
+      "title": "City of Busselton, Busselton Jetty 20 Year Masterplan 2026-2046 (PDF)",
+      "url": "https://www.busselton.wa.gov.au/documents/14036/busselton-jetty-masterplan",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "jetties-law",
+      "title": "City of Busselton, Jetties Local Law 2014 (PDF, compilation with 2015 amendment)",
+      "url": "https://www.busselton.wa.gov.au/documents/233/jetties-local-law",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "City of Busselton, filming in the City",
+      "url": "https://www.busselton.wa.gov.au/discover/Filming-in-the-City.aspx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "film-app",
+      "title": "City of Busselton, Filming and Photography Application (PDF)",
+      "url": "https://www.busselton.wa.gov.au/documents/899/filming-and-photography-application",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "City of Busselton, flying drones",
+      "url": "https://www.busselton.wa.gov.au/discover/Flying-Drones.aspx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pos",
+      "title": "City of Busselton, public open spaces",
+      "url": "https://www.busselton.wa.gov.au/community/community-spaces/public-open-spaces.aspx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pos-faq",
+      "title": "City of Busselton, public open spaces frequently asked questions (PDF)",
+      "url": "https://www.busselton.wa.gov.au/documents/323/rules-and-regulations-public-open-space",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "City of Busselton, organise an event",
+      "url": "https://www.busselton.wa.gov.au/discover/events/Organise-an-Event.aspx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

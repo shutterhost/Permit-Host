@@ -1,0 +1,161 @@
+{
+  "kind": "manager",
+  "id": "royal-botanic-gardens-victoria",
+  "name": "Royal Botanic Gardens Victoria",
+  "jurisdiction": "au-vic",
+  "website": "https://www.rbg.vic.gov.au/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Drones are strictly prohibited for general visitors at Melbourne and Cranbourne Gardens, and the regulations list remotely piloted aircraft among prohibited items. Kites, model planes, helicopters and drones won't be approved for non commercial filming, and wedding and event photography permits and ceremony bookings never allow drones or aerial photography. Whether a commercial filming permit can ever include a drone isn't stated.",
+      "sources": [
+        "filming",
+        "act-regulations",
+        "photo-terms"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed to photograph or film your own visit, but no drones.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Filming is only allowed once a permit has been issued. Permits are needed for commercial, advertising, not for profit, student and wedding filming or photography, and for all professional photography, including engagements, portraits and family shoots. Most commercial, promotional, film and TV shoots pay a fee. Shoots for another commercial entity pay the commercial rates even when news media are involved.",
+      "sources": [
+        "filming",
+        "guide",
+        "act-regulations"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "The regulations bar commercial activities without a permit, and permits for commercial functions and activities are approved against the Gardens' objectives and values. No specific permit for paid photography workshops or tours is described.",
+      "sources": [
+        "act-regulations"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding ceremonies, and wedding photography or filming, need a permit at both gardens.",
+      "sources": [
+        "act-regulations",
+        "filming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming and photography: at least 3 business days for low impact, 7 for medium and 15 for high impact, or late fees apply. Students: at least two weeks (10 working days). Parking requests: 5 business days before filming. Cranbourne Gardens photography: at least two weeks.",
+      "sources": [
+        "filming",
+        "filming-terms",
+        "guide",
+        "cranbourne-form"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Commercial and not for profit: download the commercial photography form from the filming and photography page and email it with supporting documents to filming@rbg.vic.gov.au. Students use their own form, sent to the same address. Wedding and event photography at Melbourne Gardens: the online Photography Permit Form, then an invoice, and the permit is issued once paid (enquiries venues@rbg.vic.gov.au). Wedding photography at Cranbourne Gardens is handled by the Boon Wurrung Cafe on its own form. Media: communications@rbg.vic.gov.au.",
+      "sources": [
+        "filming",
+        "cranbourne-form"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "At least $10 million public liability, with the certificate of currency sent with the application. A permit isn't exclusive use of any area. No walking in garden beds, handling plants or climbing trees, and no plant material brought in without approval. Declare all equipment on the application. Structures weighted, never pegged, and nothing attached to trees or buildings without written approval. Vehicles only with written approval, within size limits (3 m high, 2.5 m wide, 6 m long, 7 t) at walking pace. No nudity or offensive behaviour, and firearms need Board and police approval. Weekend, public holiday and peak time requests can be refused. Breaching the terms can cancel the permit and bring a penalty under the regulations.",
+      "sources": [
+        "filming-terms",
+        "guide",
+        "commercial-form"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "The filming page and the filming terms give 3, 7 or 15 business days depending on impact, but the commercial application form says all requests must arrive at least two weeks ahead. Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "filming",
+        "commercial-form"
+      ]
+    },
+    {
+      "field": "commercial",
+      "text": "The filming page says student shoots with more than 4 cast and crew, or more than one camera, tripod and microphone, need a commercial permit, but the commercial application form classes student projects as groups under 8 with handheld gear only. Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "filming",
+        "commercial-form"
+      ]
+    },
+    {
+      "field": "commercial",
+      "text": "The filming guide says news media don't need a filming permit, but the filming page says media should give notice so a permit can be provided (at no cost). Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "guide",
+        "filming"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Royal Botanic Gardens Victoria, filming and photography",
+      "url": "https://www.rbg.vic.gov.au/about-us/filming-photography/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "act-regulations",
+      "title": "Royal Botanic Gardens Victoria, Act and Regulations",
+      "url": "https://www.rbg.vic.gov.au/about-us/act-regulations/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-terms",
+      "title": "Royal Botanic Gardens Victoria, additional terms and conditions for filming and photography (PDF, 2018)",
+      "url": "https://www.rbg.vic.gov.au/media/dsyhnkkd/additional_terms_and_conditions_for_the_conduct_of_filmingphotography_in_rbgv_2018.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Royal Botanic Gardens Victoria, guide to filming and photography (PDF, 2018)",
+      "url": "https://www.rbg.vic.gov.au/media/sjsh2fee/rbgv_guide_to_filming_photography_2018.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-form",
+      "title": "Royal Botanic Gardens Victoria, commercial photography application form (Word, 2024)",
+      "url": "https://www.rbg.vic.gov.au/media/otlhgxwe/rbgv-commercial-photography-form-2024.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "photo-terms",
+      "title": "Royal Botanic Gardens Victoria, wedding and event photography permit terms and conditions (PDF)",
+      "url": "https://www.rbg.vic.gov.au/media/amapb14m/rbgv-photography-permit-terms-conditions.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cranbourne-form",
+      "title": "Royal Botanic Gardens Cranbourne, wedding photography permit form (PDF)",
+      "url": "https://www.rbg.vic.gov.au/media/id5msqjl/wedding-photography-permit-form.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

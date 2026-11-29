@@ -1,0 +1,170 @@
+{
+  "kind": "location",
+  "id": "macquarie-island",
+  "name": "Macquarie Island",
+  "preposition": "on",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "macquarie island drone",
+    "macquarie island permit",
+    "macquarie island visit",
+    "macquarie island photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No. Macquarie Island Nature Reserve is Tasmanian reserved land, where visitors can't fly drones (National Parks and Reserved Land Regulations 2019). On top of that, the Macquarie Island visit conditions ban remote controlled vehicles on land, in the air and under water, and PWS says it is unlikely to support passenger projects that involve drones or underwater ROVs during an expedition visit. Ship borne helicopters can't be used in the reserve except in an emergency or for management. Elsewhere in Tasmania PWS can authorise drones for commercial filming or scientific research by a CASA certified operator, but any such request at Macquarie needs its own PWS assessment.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "guidelines",
+        "plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "The whole reserve, including the waters out to 3 nautical miles, is a restricted area: you can only go with PWS permission. For most people that means a voyage with an approved expedition operator, whose Access Authority covers its passengers, so you need nothing extra to take your own photos and video. Photography and filming for personal purposes is the main activity allowed ashore. No licence is needed for photos taken without any intent to earn money. Private vessels must ask PWS first.",
+      "sources": [
+        "island",
+        "guidelines",
+        "faq"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming needs assessment and approval by PWS, and PWS has told expedition operators that requests for extra activities during tourist ship visits may not be supported. Any approved activity must stay within the tourism management zone and the guided group. Operators are asked to tell PWS well ahead if journalists are on board, so PWS can work out whether media approvals are needed. Media visits face the same access, quarantine and minimal impact rules as everyone else.",
+      "sources": [
+        "island",
+        "guidelines",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "All tourism here must be educational tourism, run by a commercial operator that has won part of the yearly quota (up to 12 ships a season, 200 visitors each) through an Expression of Interest. The operator then needs a PWS Business Licence to run educational tours and an Access Authority for itself, its ship and passengers. A photography tour leader works within an approved operator's voyage: guides must be skilled and knowledgeable about the island, and any activity beyond the approved walks and small boat cruising needs separate PWS approval, which PWS says is unlikely for individual passenger projects.",
+      "sources": [
+        "island",
+        "guidelines"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "the PWS Parks and Reserves Manager, Macquarie Island (Macquarie.Island@parks.tas.gov.au)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A Visitor Impact Management Fee is charged for each visitor on board the expedition ship, based on the number approved: AUD $468.36 per visitor (GST inclusive) for the 2025 to 2026 season, adjusted each year for CPI and reviewed every 3 years. PWS may also require one of its authorised representatives on board, at no cost to PWS or the Tasmanian Government. No fee is stated for filming or other extra activities at Macquarie Island.",
+      "sources": [
+        "guidelines"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Operators: the Expression of Interest for quota closes in March of the year the season starts (for example 31 March 2027 for the November 2027 to March 2028 season). Visits run between November and March, usually not on Sundays or Australian public holidays. Tell PWS about journalists on board well in advance. No lead time is stated for filming or other extra activity requests.",
+      "sources": [
+        "island",
+        "guidelines"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Visitors: book a voyage with an approved operator. For November 2026 to March 2027 these are Heritage Expeditions, Compagnie du Ponant and Aurora Expeditions, and questions about the visits go to the operator. Operators: express interest in quota, and send filming or research requests, to the Parks and Reserves Manager, Macquarie Island, Macquarie.Island@parks.tas.gov.au. Private vessels: email the same address, and get Parks Australia's permission to transit the Sanctuary Zone of the Macquarie Island Marine Park.",
+      "sources": [
+        "island",
+        "guidelines"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Landings only at the Isthmus (up to 100 people ashore at once) and Sandy Bay (up to 75), one site at a time, 7 am to 7 pm station time, in groups of no more than 15 with at least 1 guide for 14 visitors and a PWS ranger present. Lusitania Bay is small boat viewing only, at least 50 m offshore. No overnight stays, no toilets ashore, station visits unlikely while the station is rebuilt. Biosecurity is strict: every bag, camera bag and tripod is screened before landing, and boots and gear are disinfected before and after each landing. No food ashore, no souvenirs, no fishing. Keep 5 m from wildlife, 10 m from colonies with eggs or chicks (except from viewing platforms), give penguins right of way, don't handle wildlife for photos. Visits can be cancelled, including for bird flu (H5N1). Special Management Areas, including Bishop and Clerk and Judge and Clerk Islets, are closed except for authorised research or management.",
+      "sources": [
+        "guidelines",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Sealing and penguin oil sites from 1810 to 1919, including try pots, digesters and shipwreck remains, are scattered around the coast, and the Isthmus and Sandy Bay landings both have historic sites from that era. Don't collect relics or objects, and leave anything that might be historic where it lies. The 2006 management plan says there are no known traditional links between the island and Aboriginal people, but notes an Aboriginal sealer was buried here in 1877. The research station has run since 1948 and is managed by the Australian Antarctic Division.",
+      "sources": [
+        "island",
+        "guidelines",
+        "plan",
+        "aad-station"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The 2006 management plan says the guidelines then set a maximum of 750 tourists a season. The March 2026 guidelines allow up to 12 ships a season with up to 200 visitors each. The guidelines are newer, but confirm with PWS.",
+      "sources": [
+        "plan",
+        "guidelines"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "island",
+      "title": "PWS Tasmania, Macquarie Island World Heritage Area",
+      "url": "https://parks.tas.gov.au/explore-our-parks/macquarie-island-world-heritage-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guidelines",
+      "title": "PWS Tasmania, Guidelines for Tourist Operations and Visits to Macquarie Island Nature Reserve and World Heritage Area (PDF, March 2026)",
+      "url": "https://parks.tas.gov.au/Documents/Guidelines%20for%20Tourist%20Operations%20and%20Visits%20to%20Macquarie%20Island%20Nature%20Reserve%20and%20World%20Heritage%20Area.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "PWS Tasmania, Macquarie Island Nature Reserve and World Heritage Area Management Plan 2006 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Macquarie%20Island%20Nature%20Reserve%20and%20World%20Heritage%20Area%20Management%20Plan%202006.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aad-station",
+      "title": "Australian Antarctic Division, Macquarie Island research station",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/macquarie-island/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

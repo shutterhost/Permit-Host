@@ -1,0 +1,192 @@
+{
+  "kind": "location",
+  "id": "royal-botanic-gardens-melbourne",
+  "name": "Royal Botanic Gardens Melbourne",
+  "preposition": "in the",
+  "manager": "royal-botanic-gardens-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "royal botanic gardens melbourne drone",
+    "royal botanic gardens melbourne photography permit",
+    "royal botanic gardens melbourne photoshoot",
+    "botanic gardens melbourne wedding photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Drones are strictly prohibited for visitors to Melbourne Gardens, and the regulations ban remotely piloted aircraft. Drones, kites and model aircraft won't be approved for non commercial filming. Wedding and event photography permits and ceremony bookings don't allow drones or aerial photography under any circumstances. Whether a commercial filming permit can include a drone isn't stated: ask filming@rbg.vic.gov.au.",
+      "sources": [
+        "filming",
+        "act-regulations",
+        "photo-terms",
+        "brochure"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed to photograph or film your own visit.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Every professional shoot needs a permit. Portrait, family, engagement and similar sessions use the photography permit, which only covers images for the subjects' personal use. Advertising, marketing, brand, product or editorial work (including content for a brand or business) needs separate commercial approval, charged by impact. Students get a student permit if the crew is small (see the conflict below), and news media don't pay but must contact the communications team first.",
+      "sources": [
+        "filming",
+        "photo-terms",
+        "act-regulations"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Commercial activities need a permit under the regulations, approved against the Gardens' objectives and values. No specific permit for paid photography workshops or tours is described, so ask filming@rbg.vic.gov.au or venues@rbg.vic.gov.au which one applies.",
+      "sources": [
+        "act-regulations"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Ceremonies need a permit and a booking. A ceremony booking (3 hours, exclusive use of the lawn or pavilion) includes a photography permit for your photographer and videographer anywhere in the Gardens that day, and every booking needs a Venue Concierge. For photos only, a wedding and event photography permit covers one shoot of up to 3 hours in the publicly accessible areas. No confetti, rice, glitter or petals (bubbles are fine), and no drones.",
+      "sources": [
+        "venue-hire",
+        "brochure",
+        "filming",
+        "photo-terms"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026, GST inclusive. Wedding and event photography permit (weddings, engagements, portraits, family): $187 for 3 hours; refunds less 20% if cancelled more than 14 days out, none after. Commercial photography per hour: $165 low, $235 medium, $276 high impact. Commercial filming: low $682 half day or $1,363 full day, medium $1,022 or $2,044, high $1,363 or $2,725. Non refundable $108 application fee, site representative $54 an hour (2 hour minimum), late booking fee 50% of the first day rate, 25% out of hours surcharge, 50% public holiday surcharge, and a $500 to $2,000 refundable bond. Ceremonies (2027 brochure, GST exclusive): $1,075 to $2,885 for 3 hours depending on the lawn and season, plus a $320 Venue Concierge.",
+      "sources": [
+        "filming",
+        "photo-terms",
+        "filming-terms",
+        "brochure"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial shoots: at least 3 business days for low impact, 7 for medium and 15 for high impact, or late fees apply (see the conflict below). Students: at least two weeks. No minimum notice is stated for the wedding and event photography permit.",
+      "sources": [
+        "filming",
+        "filming-terms"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Wedding, engagement, portrait and family shoots: the online Photography Permit Form on the filming and photography page, then pay the invoice and the permit is issued. Sign and return the permit to venues@rbg.vic.gov.au before the day. Commercial and not for profit shoots: email the commercial application form, the $108 fee remittance and supporting documents to filming@rbg.vic.gov.au. Ceremonies: enquire on the venue hire page.",
+      "sources": [
+        "filming",
+        "photo-terms",
+        "commercial-form",
+        "venue-hire"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Photography permits: carry the permit, don't rope off any area or get in other visitors' way, no vehicles (hand carry all gear), and Gardens House, partner venues and areas booked for events aren't covered. Commercial shoots: at least $10 million public liability, no exclusive use, one vehicle per shoot with approval, and weekends, public holidays and peak times can be refused. Everyone: stay out of garden beds, don't handle plants or climb trees, weight structures (no pegs or stakes) and attach nothing to trees. The Tan, Kings Domain and Birdwood Avenue are outside the Gardens and need City of Melbourne permission. Filming hours: see the conflict below.",
+      "sources": [
+        "photo-terms",
+        "filming-terms",
+        "commercial-form",
+        "brochure"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Royal Botanic Gardens Victoria (it acknowledges the Wurundjeri Woi-wurrung and Bunurong peoples of the Kulin Nation as Traditional Owners and runs an Aboriginal Heritage Walk, but states no photography guidelines)"
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "The filming page and the filming terms give 3, 7 or 15 business days depending on impact, but the commercial application form says all requests must arrive at least two weeks ahead. Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "filming",
+        "commercial-form"
+      ]
+    },
+    {
+      "field": "commercial",
+      "text": "The filming page says student shoots with more than 4 cast and crew, or more than one camera, tripod and microphone, need a commercial permit, but the commercial application form classes student projects as groups under 8 with handheld gear only. Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "filming",
+        "commercial-form"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Filming hours at Melbourne Gardens: the filming page says Monday and Tuesday 9am to 5.30pm, Wednesday to Sunday 9am to 3pm, while the filming terms and the commercial form say 7.30am to sunset, Monday to Friday. Confirm with Royal Botanic Gardens Victoria.",
+      "sources": [
+        "filming",
+        "filming-terms",
+        "commercial-form"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Royal Botanic Gardens Victoria, filming and photography",
+      "url": "https://www.rbg.vic.gov.au/about-us/filming-photography/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "act-regulations",
+      "title": "Royal Botanic Gardens Victoria, Act and Regulations",
+      "url": "https://www.rbg.vic.gov.au/about-us/act-regulations/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "photo-terms",
+      "title": "Royal Botanic Gardens Victoria, wedding and event photography permit terms and conditions (PDF)",
+      "url": "https://www.rbg.vic.gov.au/media/amapb14m/rbgv-photography-permit-terms-conditions.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-terms",
+      "title": "Royal Botanic Gardens Victoria, additional terms and conditions for filming and photography (PDF, 2018)",
+      "url": "https://www.rbg.vic.gov.au/media/dsyhnkkd/additional_terms_and_conditions_for_the_conduct_of_filmingphotography_in_rbgv_2018.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-form",
+      "title": "Royal Botanic Gardens Victoria, commercial photography application form (Word, 2024)",
+      "url": "https://www.rbg.vic.gov.au/media/otlhgxwe/rbgv-commercial-photography-form-2024.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "venue-hire",
+      "title": "Royal Botanic Gardens Victoria, venue hire",
+      "url": "https://www.rbg.vic.gov.au/venue-hire/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "brochure",
+      "title": "Royal Botanic Gardens Victoria, ceremonies and events at Melbourne Gardens brochure (PDF, 2027)",
+      "url": "https://www.rbg.vic.gov.au/media/rqfpbwew/ceremonies-events-at-rbg-melbourne-brochure-2027.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
