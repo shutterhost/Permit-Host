@@ -1,0 +1,235 @@
+{
+  "kind": "location",
+  "id": "wharariki-beach",
+  "name": "Wharariki Beach",
+  "manager": "doc",
+  "jurisdiction": "nz-tasman",
+  "searchTerms": [
+    "wharariki beach drone",
+    "wharariki drone",
+    "archway islands drone",
+    "wharariki beach photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "You need a DOC permit (see DOC's rules for all conservation land). The Wharariki Beach Track runs through Pūponga Farm Park, which DOC's drone zone map data puts in the green zone for both recreational and commercial flying: recreational green zone permits are approved online straight away. DOC's operating conditions keep drones at least 150 m horizontally from seals and other marine mammals, with take off at least 100 m from any on shore, which matters here because seal pups use the beach pools. DOC's Wharariki and Farewell Spit pages say nothing about drones.",
+      "sources": [
+        "zones",
+        "nsi-schedule",
+        "drones-rec",
+        "drones-cond",
+        "track"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. If you only want to film with a drone, you apply through DOC's drone process instead. One-off concessions run up to 3 months, must have only minor effects, and can't repeat at the same spot within three years. Scouting for locations doesn't normally need a concession. The low impact exemption is for news media only.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Wharariki Beach (Archway Islands) Track is on DOC's Northern South Island conforming tracks schedule (groups up to 15 including guides, 2 trips a day), so a guided day walk under 8 hours there can use a conforming tracks permit. The Pillar Point Lighthouse Track, Puponga Hilltop Walk and other farm park tracks are on the schedule too. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "nsi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day. Guiding: one-off processing fee from $930; conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Recreational green zone drone permit $180, valid a year. Commercial green zone drone processing from $180, plus a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "fees",
+        "drones-rec",
+        "drones-com",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Recreational green zone drone permits are issued instantly online; commercial green zone drone applications take 5 working days. Conforming tracks about 20 working days. One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months.",
+      "sources": [
+        "drones-rec",
+        "drones-com",
+        "conforming",
+        "process",
+        "processing"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Recreational green zone drone permits: apply online through DOC's recreational drone page. Everything else: email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form, the conforming tracks form with the ticked schedule, or DOC's green category commercial drone form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Local information: DOC Whakatū/Nelson visitor services, nelsonvc@doc.govt.nz, +64 3 546 9339.",
+      "sources": [
+        "drones-rec",
+        "drones-com",
+        "filming",
+        "guiding",
+        "conforming",
+        "process",
+        "track"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Stay at least 20 m from seals and never follow or chase them: harassing seals is an offence under the Marine Mammals Protection Act 1978. No dogs or other pets, no firearms, no camping, no fires or smoking, and take your rubbish home. It's not a swimming beach (strong currents and rips). The track crosses a working farm: keep vehicles on formed roads and car parks, leave gates as you find them, stay out of hay and bull paddocks and the airstrip when it's operating, and don't disturb livestock. DOC may close the farm, usually during lambing or calving or in extreme fire risk, when visitors keep to roads and car parks. At low tide you can walk the beach and return by the Green Hills Track.",
+      "sources": [
+        "track",
+        "farewell"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC says there is much evidence of Māori occupation around Pūponga, including moa hunting sites, and Pūponga Point, a former pā, is one of many archaeological sites. DOC is working with its Treaty partners, the Iwi Chairs of Ngāti Tama, Ngāti Rārua and Te Ātiawa and Manawhenua ki Mohua, on a long-term vision for the farm park, which it describes as rich in cultural values. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "farewell",
+        "farm-park",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "track",
+      "title": "DOC, Wharariki Beach Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/farewell-spit-and-puponga-farm-park/things-to-do/tracks/wharariki-beach-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "farewell",
+      "title": "DOC, Farewell Spit and Pūponga Farm Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/farewell-spit-and-puponga-farm-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "farm-park",
+      "title": "DOC, media release: new management for Pūponga Farm Park (3 March 2025)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2025-media-releases/new-management-for-puponga-farm-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nsi-schedule",
+      "title": "DOC, Northern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
