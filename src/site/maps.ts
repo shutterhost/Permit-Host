@@ -110,6 +110,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "moeraki-boulders": { source: "doc-pcl", feature: "Moeraki Boulders/Kaihinaki Scenic Reserve and carpark reserve", query: "NaPALIS_ID IN (2808536,2808537)" },
   "fox-glacier": { source: "doc-pcl", feature: "Westland Tai Poutini National Park", query: "NaPALIS_ID=2805330" },
   "blue-pools": { source: "doc-pcl", feature: "Mount Aspiring National Park", query: "NaPALIS_ID=2801099" },
+  "tunnel-beach": { source: "doc-pcl", feature: "Tunnel Beach Recreation Reserve and marginal strip", query: "NaPALIS_ID IN (3599087,2805851)" },
+  "kaikoura-peninsula": { source: "doc-pcl", feature: "Kaikōura Peninsula scenic reserves and conservation area", query: "NaPALIS_ID IN (2802444,2803352,2831650,2803410)" },
   "abel-tasman": { source: "doc-pcl", feature: "Abel Tasman National Park", query: "NaPALIS_ID=2803470" },
   "tongariro-alpine-crossing": { source: "doc-pcl", feature: "Tongariro National Park", query: "NaPALIS_ID=2793719" },
   "roys-peak": { source: "doc-pcl", feature: "The Stack Conservation Area", query: "NaPALIS_ID=2804495" },

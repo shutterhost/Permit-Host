@@ -67,7 +67,7 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
 4. First 10 entries: done.
 5. Static site on its own subdomain: started. Location pages and the home page
    build from the data with FAQ and breadcrumb schema, a sitemap and
-   robots.txt. Maps with park boundaries from official data: done for 56
+   robots.txt. Maps with park boundaries from official data: done for 79
    places. State and region pages (each with two or more places, e.g.
    /australia/victoria/): done. Still to come: land manager pages. Search by
    place, other name, state or land manager: done, run on the server. Deployed
