@@ -13,10 +13,12 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts && tsx src/site/site.test.mts",
     "start": "node scripts/serve.mjs",
-    "sync:tokens": "tsx scripts/sync-tokens.ts"
+    "sync:tokens": "tsx scripts/sync-tokens.ts",
+    "import:maps": "tsx scripts/import-maps.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
+    "polygon-clipping": "^0.15.7",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3"
   }

@@ -8,6 +8,7 @@ import { indexEntries } from "../src/shared/resolve.ts";
 import type { Entry } from "../src/shared/types.ts";
 import { validate } from "../src/shared/validate.ts";
 import { renderAlerts } from "../src/site/alerts.ts";
+import { loadMaps } from "../src/site/maps.ts";
 import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
 import { setAssetVersion } from "../src/site/html.ts";
 import { renderIndex } from "../src/site/index.ts";
@@ -24,6 +25,7 @@ if (errors.length) {
   process.exit(1);
 }
 const data = indexEntries(files.map((f) => f.data as Entry));
+const maps = loadMaps();
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
@@ -43,7 +45,7 @@ const urls = [`${siteUrl}/`];
 for (const location of data.locations.values()) {
   const dir = join(out, locationPath(location));
   mkdirSync(dir, { recursive: true });
-  writeFileSync(join(dir, "index.html"), renderLocation(data, location.id, { siteUrl }));
+  writeFileSync(join(dir, "index.html"), renderLocation(data, location.id, { siteUrl, maps }));
   urls.push(`${siteUrl}/${locationPath(location)}`);
 }
 

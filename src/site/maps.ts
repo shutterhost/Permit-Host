@@ -1,0 +1,127 @@
+// Park boundary maps: a simple outline drawn from official boundary data, with
+// the attribution the data's licence asks for. No map tiles, no scripts, no
+// third party at view time: the outline is plain SVG in the page.
+//
+// Places without an official boundary (a beach, a building, a town) get no
+// map rather than a guessed one.
+
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { esc, niceDate } from "./html.ts";
+
+export type MapSourceKey = "capad-terrestrial" | "capad-marine" | "doc-pcl" | "doc-marine-reserves";
+
+/** The official datasets, with their licence and the attribution they ask for. */
+export const DATASETS: Record<MapSourceKey, { endpoint: string; attribution: (fetched: string) => string }> = {
+  "capad-terrestrial": {
+    endpoint: "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/CAPAD/FeatureServer/0/query",
+    attribution: () =>
+      "Boundary: Collaborative Australian Protected Areas Database (CAPAD) 2024, Commonwealth of Australia 2025, from the Australian Government Department of Climate Change, Energy, the Environment and Water, under CC BY. Current as at 30 June 2024.",
+  },
+  "capad-marine": {
+    endpoint: "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/CAPAD/FeatureServer/1/query",
+    attribution: () =>
+      "Boundary: Collaborative Australian Protected Areas Database (CAPAD) 2024, Commonwealth of Australia 2025, from the Australian Government Department of Climate Change, Energy, the Environment and Water, under CC BY. Current as at 30 June 2024.",
+  },
+  "doc-pcl": {
+    endpoint: "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Public_Conservation_Land_FHV/FeatureServer/0/query",
+    attribution: (fetched) =>
+      `Boundary: Crown Copyright: Department of Conservation Te Papa Atawhai ${fetched.slice(0, 4)}, under CC BY 4.0. Acquired ${niceDate(fetched)} and may now be out of date.`,
+  },
+  "doc-marine-reserves": {
+    endpoint: "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Marine_Reserves_FHV/FeatureServer/0/query",
+    attribution: (fetched) =>
+      `Boundary: Crown Copyright: Department of Conservation Te Papa Atawhai ${fetched.slice(0, 4)}, under CC BY 4.0. Acquired ${niceDate(fetched)} and may now be out of date.`,
+  },
+};
+
+/** Which official feature each location's map is drawn from. */
+export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string; query: string }> = {
+  "blue-mountains": { source: "capad-terrestrial", feature: "Blue Mountains National Park", query: "PA_ID='NSW_N0004'" },
+  "royal-national-park": { source: "capad-terrestrial", feature: "Royal National Park", query: "PA_ID='NSW_N0030'" },
+  "jervis-bay": { source: "capad-terrestrial", feature: "Booderee National Park", query: "PA_ID='CWTH_03'" },
+  uluru: { source: "capad-terrestrial", feature: "Uluru-Kata Tjuta National Park", query: "PA_ID='CWTH_12'" },
+  "cradle-mountain": { source: "capad-terrestrial", feature: "Cradle Mountain-Lake St Clair National Park", query: "PA_ID='TAS_50238'" },
+  "bruny-island": { source: "capad-terrestrial", feature: "South Bruny National Park", query: "PA_ID='TAS_50251'" },
+  "kangaroo-island": { source: "capad-terrestrial", feature: "Flinders Chase National Park", query: "PA_ID='SA_0225'" },
+  "whitehaven-beach": { source: "capad-terrestrial", feature: "Whitsunday Islands National Park", query: "PA_ID='QLD_0058WHS001'" },
+  "great-barrier-reef": { source: "capad-marine", feature: "Great Barrier Reef Marine Park", query: "AUTHORITY='GBRMPA'" },
+  "milford-sound": { source: "doc-pcl", feature: "Fiordland National Park", query: "NaPALIS_ID=2801633" },
+  "abel-tasman": { source: "doc-pcl", feature: "Abel Tasman National Park", query: "NaPALIS_ID=2803470" },
+  "tongariro-alpine-crossing": { source: "doc-pcl", feature: "Tongariro National Park", query: "NaPALIS_ID=2793719" },
+  "roys-peak": { source: "doc-pcl", feature: "The Stack Conservation Area", query: "NaPALIS_ID=2804495" },
+  "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
+};
+
+export interface MapFile {
+  id: string;
+  source: MapSourceKey;
+  feature: string;
+  /** The where clause used on the dataset's query endpoint. */
+  query: string;
+  /** Date the boundary was fetched, YYYY-MM-DD. */
+  fetched: string;
+  /** Outline rings as [longitude, latitude], WGS 84. */
+  rings: [number, number][][];
+}
+
+export function loadMaps(dir = "data/maps"): Map<string, MapFile> {
+  const maps = new Map<string, MapFile>();
+  let names: string[] = [];
+  try {
+    names = readdirSync(dir).filter((n) => n.endsWith(".json"));
+  } catch {
+    return maps;
+  }
+  for (const n of names) {
+    const m = JSON.parse(readFileSync(join(dir, n), "utf8")) as MapFile;
+    maps.set(m.id, m);
+  }
+  return maps;
+}
+
+const W = 640;
+const H = 400;
+const PAD = 20;
+
+/** A round number of kilometres at most `max` long. */
+function niceKm(max: number): number {
+  const steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
+  return [...steps].reverse().find((s) => s <= max) ?? 1;
+}
+
+/** The outline as SVG, with a scale bar and the dataset's attribution. */
+export function renderMap(map: MapFile): string {
+  let minLon = Infinity, maxLon = -Infinity, minY = Infinity, maxY = -Infinity;
+  for (const r of map.rings) {
+    for (const [lon, lat] of r) {
+      if (lon < minLon) minLon = lon;
+      if (lon > maxLon) maxLon = lon;
+      if (lat < minY) minY = lat;
+      if (lat > maxY) maxY = lat;
+    }
+  }
+  const kx = Math.cos(((minY + maxY) / 2) * (Math.PI / 180));
+  const minX = minLon * kx;
+  const maxX = maxLon * kx;
+  const scale = Math.min((W - 2 * PAD) / (maxX - minX || 1e-9), (H - 2 * PAD - 24) / (maxY - minY || 1e-9));
+  const ox = (W - (maxX - minX) * scale) / 2;
+  const oy = (H - 24 - (maxY - minY) * scale) / 2;
+  const X = (lon: number) => (ox + (lon * kx - minX) * scale).toFixed(1);
+  const Y = (lat: number) => (oy + (maxY - lat) * scale).toFixed(1);
+  const d = map.rings.map((r) => `M${r.map(([lon, lat]) => `${X(lon)} ${Y(lat)}`).join("L")}Z`).join("");
+
+  // Scale bar: one degree of latitude is about 111.32 km.
+  const kmPerPx = 111.32 / scale;
+  const km = niceKm((W / 4) * kmPerPx);
+  const barPx = km / kmPerPx;
+  const by = H - 14;
+
+  return `<figure class="map">
+<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Outline of ${esc(map.feature)}">
+<path d="${d}" fill="var(--amber)" fill-opacity=".18" stroke="var(--amber-ink)" stroke-width="1.5" stroke-linejoin="round" fill-rule="evenodd"/>
+<g fill="var(--muted)" font-size="12"><rect x="${PAD}" y="${by - 4}" width="${barPx.toFixed(1)}" height="3" rx="1.5"/><text x="${(PAD + barPx + 8).toFixed(1)}" y="${by}">${km} km</text></g>
+</svg>
+<figcaption><strong>${esc(map.feature)}</strong>. ${esc(DATASETS[map.source].attribution(map.fetched))}</figcaption>
+</figure>`;
+}

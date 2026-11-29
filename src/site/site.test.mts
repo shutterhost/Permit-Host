@@ -95,4 +95,20 @@ for (const f of ["tekapo-church", "antarctica-ship", "tasman-lake", "hooker-vall
 assert.ok(renderLocation(data, "antarctica", opts).includes("<h1>Can you fly a drone in Antarctica?</h1>"));
 assert.ok(renderLocation(data, "bruny-island", opts).includes("<h1>Can you fly a drone on Bruny Island?</h1>"));
 
+// Maps: every location with a boundary file draws it with its attribution,
+// and the others draw no map.
+const { loadMaps, MAP_SOURCES } = await import("./maps.ts");
+const maps = loadMaps();
+assert.ok(maps.size >= 14, `only ${maps.size} maps`);
+for (const [id, m] of maps) {
+  assert.ok(data.locations.has(id), `map for unknown location ${id}`);
+  assert.equal(m.source, MAP_SOURCES[id].source);
+  assert.ok(m.rings.length > 0 && m.rings.every((r) => r.length >= 4), `${id}: empty outline`);
+  for (const r of m.rings) for (const [lon, lat] of r) assert.ok(Math.abs(lon) <= 180 && Math.abs(lat) <= 90);
+  const html = renderLocation(data, id, { ...opts, maps });
+  assert.ok(html.includes('<figure class="map">'), `${id}: no map`);
+  assert.ok(/Boundary: (Collaborative Australian Protected Areas Database|Crown Copyright: Department of Conservation)/.test(html), `${id}: no attribution`);
+}
+assert.ok(!renderLocation(data, "bondi-beach", { ...opts, maps }).includes('class="map"'));
+
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);

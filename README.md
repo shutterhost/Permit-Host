@@ -17,6 +17,7 @@ npm test           # validator and resolver tests
 npm run typecheck
 npm run build      # validate, then write the public site to dist/ (SITE_URL sets its address)
 npm start          # serve dist/ on $PORT, as Railway does
+npm run import:maps -- <folder>   # rebuild data/maps from official boundary GeoJSON (docs/DATA.md)
 ```
 
 ## Layout
@@ -26,6 +27,7 @@ data/
   jurisdictions/   countries, states and regions (CASA and NZ CAA drone rules live here)
   managers/        who runs the land: parks agencies, councils, trusts
   locations/       one file per place
+  maps/            park boundary outlines from official data
 src/shared/        types, the validator, and the resolver that reads a location down its chain
 src/site/          the public pages: location pages, the home page, styles
 scripts/           npm run validate
