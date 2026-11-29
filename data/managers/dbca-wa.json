@@ -1,0 +1,188 @@
+{
+  "kind": "manager",
+  "id": "dbca-wa",
+  "name": "WA Department of Biodiversity, Conservation and Attractions (Parks and Wildlife Service)",
+  "jurisdiction": "au-wa",
+  "website": "https://exploreparks.dbca.wa.gov.au/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drone flying in WA national parks and other conservation reserves doesn't need DBCA approval, as long as you follow CASA's rules (never closer than 30 m to people, never over them), don't disturb wildlife or bother other visitors, keep 60 m from whales, dolphins, dugongs, seals and whale sharks, stay out of areas closed to the public, respect Aboriginal culture and heritage values, and keep clear of prescribed burns, bushfires and other emergency operations. DBCA asks you to contact the local district office before each flight so you don't get in the way of aerial park management. Some parks set their own limits. Drone use for profit or reward needs a commercial filming licence or lawful authority, and the application must describe the drone use. Commercial pilots must follow CASA rules, tell the district or regional manager the days, places and times before flying, must not fly over recreation sites, day use areas, campgrounds, car parks, trails, beaches, lookouts or gorges, and must not fly over or film known Aboriginal cultural sites without the Traditional Owners' permission. Licensed tour operators flying for their own promotion must also keep drones out of gorges and 100 m back from gorge mouths and rims.",
+      "sources": [
+        "drones",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Park visitors don't need DBCA approval for non commercial photography or filming, as long as they follow park rules, stay in areas open to the public and respect Aboriginal culture and heritage. DBCA generally doesn't treat these as commercial: a single photographer with no crew or significant gear in visitor areas taking personal images, speculative photography that might later be sold as prints, postcards, calendars, books or gallery and website images, news of the day, small student projects, and wedding and portrait photography. If unsure, email filming@dbca.wa.gov.au.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Taking images or footage for commercial purposes on CALM Act land needs lawful authority from DBCA (regulation 108 of the CALM Regulations 2002), usually a commercial filming licence. Commercial filming covers advertising, ongoing work such as a photographer following tours to sell images to the guests, productions, documentaries and tourism promotions, workshops and courses, and any shoot using crews, props, sets, models, staff or areas beyond those open to visitors. Where a shoot will have a major benefit to WA or is sponsored by Tourism WA, DBCA may grant a lawful authority instead and waive the charges. Filming without a licence or lawful authority is an offence.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running a tourism or recreation business or offering instruction or guiding for profit on DBCA land needs a commercial operations licence. Most are T class licences (unlimited in number), granted for two months up to 20 years depending on accreditation: new operators can get one year without accreditation but must reach it (plus the accessible tourism and emissions reduction standards) within six months, and two month licences need none. The filming handbook separately lists workshops and courses as commercial filming needing a filming licence or lawful authority, and says filming on a commercial tour must be with a CALM Act licensed operator. Which approval a paid photography workshop needs, or whether it needs both, isn't spelled out, so confirm with DBCA. Licensed operators can take promotional images of their own tours without separate filming approval if there's no large crew and drone conditions are met. Paid events (charging entry or making more than cost recovery) also need a commercial operations licence.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook",
+        "events"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding and portrait photography as commercial filming. Weddings are given as an example of a non commercial event, which needs lawful authority if it involves more than 100 people, or other listed activities such as camping outside campgrounds, driving off road or landing an aircraft. An event that charges attendees or makes more than cost recovery is commercial and needs a commercial operations licence.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "events"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Commercial filming: non refundable application fee $117, plus access charges. Stills: $137.50 half day (five hours), $275 full day, $1,100 for three or more days. Motion (or stills and motion): $550 half day, $770 full day, $1,100 three or more days. Higher charges can be negotiated for big productions at well known features such as the Pinnacles. Supervision $55 an hour ($71.50 outside standard hours) where needed, and a bond may be required. Park entry fees are waived for filming authority holders, but camping fees still apply. Commercial operations (T class) licence: $117 application fee, plus a licence charge of $138 for two months, $406 for one year, up to $8,120 for 20 years; the annual licence charge is waived from 1 July 2024 to 30 June 2028. Commercial tour passengers pay $8 a day each in parks with entry fees ($8.50 from 1 September 2027), children under six free. Commercial events: $117 application fee and $7 per participant (not for children 16 and under).",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks before filming, longer for complex shoots or in jointly managed parks where the joint management body is consulted, and tell the relevant region or district your itinerary at least 48 hours before you start. T class licence: usually seven to 10 working days with complete paperwork. Commercial events: at least three months, and no advertising before approval. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "events",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Commercial filming, commercial operations licences and commercial events are all applied for online through the Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/), which logs in with an emailed code. Include your certificate of currency and a signed deed poll. Licence applicants also complete the Commercial Operator Training Program. Filming questions: filming@dbca.wa.gov.au or (08) 9219 8411. Licensing: licensing@dbca.wa.gov.au or (08) 9219 9000. Non commercial events use the lawful authority form (Word) from Explore Parks WA, sent to the local Parks and Wildlife Service office.",
+      "sources": [
+        "filming",
+        "filming-guide",
+        "cols",
+        "licensing",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "$10 million public liability per event for filming authorities, commercial operations licences and commercial events, with a signed deed poll. Filming crews must carry the handbook and authority, have someone with a current first aid certificate, use only designated recreation areas, campgrounds and trails, keep vehicles on formed roads, clean vehicles of soil and seed, put up no structures without authority, not block public access, not climb on natural formations signed as a risk area, and not take images promoting unsafe behaviour (climbing or descending waterfalls, jumping or diving into water holes). Abseiling and climbing only with a licensed operator at approved sites. No feeding or disturbing wildlife, no entry to Phytophthora dieback risk areas without written authority. DBCA may ask for a credit, a copy or a preview of the final product. Marine fauna separation distances apply; getting closer needs a separate fauna licence. Rottnest Island, Kings Park, Bold Park and Perth Zoo are run under separate rules.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "events"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Aboriginal cultural content may only be filmed with the knowledge and written consent of the relevant Native Title group or Traditional Owners, and filming Aboriginal customary activities needs prior permission. Commercial photography on registered Aboriginal sites and protected areas also needs approval from the Department of Planning, Lands and Heritage under the Aboriginal Heritage Regulations 1974. Areas identified as culturally significant need written approval from the Native Title group before access, and some sites, such as rock art, may be closed or have their own protocols. Jointly managed parks take longer to approve. DBCA encourages working with Traditional Owners and points to Tourism WA's Aboriginal cultural inclusion guides, and notes that depicting deceased Aboriginal people is taboo in Aboriginal cultures.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "heritage"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "DBCA, how to submit a commercial filming and photography application (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/4397/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF)",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "DBCA, commercial events",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-events",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cols",
+      "title": "DBCA, Commercial Operator Licensing System",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operator-licensing-system",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "heritage",
+      "title": "Explore Parks WA, Aboriginal cultural heritage in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/aboriginal-cultural-heritage-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

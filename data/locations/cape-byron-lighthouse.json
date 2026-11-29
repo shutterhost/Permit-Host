@@ -1,0 +1,238 @@
+{
+  "kind": "location",
+  "id": "cape-byron-lighthouse",
+  "name": "Cape Byron Lighthouse",
+  "preposition": "at",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "cape byron lighthouse drone",
+    "byron bay lighthouse drone",
+    "cape byron drone",
+    "cape byron photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones are banned in Walgun Cape Byron State Conservation Area, the lighthouse included, as both the reserve's and the lighthouse's visitor info say. CASA's rules for flying near airports and helicopter landing sites can apply on top. Commercial drone use can still be approved through a filming application.",
+      "sources": [
+        "visitor-info",
+        "lighthouse-info",
+        "drones-policy"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval needed for anything commercial, including monetised influencer content, student films and stock uploads. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50. Any commercial drone use is low impact or above.",
+      "sources": [
+        "filming",
+        "more-info"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Photography workshops aren't named specifically, so confirm with NPWS. Operators need $10 million public liability and complete an Aboriginal cultural awareness module.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office at least 15 days ahead, up to 12 months ahead. Private events under 40 people generally need no permission. The lighthouse lawn is one of several bookable event and function sites in the reserve.",
+      "sources": [
+        "filming",
+        "events-policy",
+        "host-event",
+        "lighthouse"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Every wedding venue in Walgun Cape Byron is a top tier venue: $550 for a 3 hour ceremony, $200 extra on less than 15 business days notice, supervision $110 an hour (3 hour minimum) if needed. Parks Eco Pass 2026 to 2027 (Walgun Cape Byron is a high value park): $584.05 a year on a 1 year licence, plus $3.75 per client. Parking at the lighthouse lawn is $10 per vehicle per hour ($4 for motorcycles), maximum 1 hour a day, annual pass holders included.",
+      "sources": [
+        "fees",
+        "wedding-fees",
+        "eco-handbook",
+        "visitor-info"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days. Parks Eco Pass about 2 weeks once all documents are in. Small scale filming: not stated.",
+      "sources": [
+        "filming",
+        "more-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval. Weddings and venue hire: email the local park office. Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082). Local office: NPWS Byron Bay, 02 6639 8300 or npws.tweedbyron@environment.nsw.gov.au.",
+      "sources": [
+        "filming",
+        "host-event",
+        "eco-pass",
+        "visitor-info"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No filming in a park that is closed to the public. Written consent to film NPWS staff or use NPWS logos or uniforms. Equipment and construction need approval, and the plan of management may prohibit filming at some spots. The lighthouse lawn is open 8am to sunset; earlier access for events can be arranged with the Byron Bay office in business hours. The Maritime Museum at the base of the lighthouse opens 10am to 4pm, and lighthouse tours run on limited days. No pets.",
+      "sources": [
+        "policy",
+        "more-info",
+        "visitor-info",
+        "lighthouse"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Walgun is the name the traditional custodians use for Cape Byron, and it holds spiritual, cultural and historical importance for the Bundjalung of Byron Bay (Arakwal) People. The pipi midden at The Pass is one of the largest and oldest in far north NSW. Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application.",
+      "sources": [
+        "learn-more",
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events-policy",
+      "title": "NSW NPWS, events, functions and venues policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/events-functions-and-venues",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Walgun Cape Byron State Conservation Area visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/walgun-cape-byron-state-conservation-area/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "learn-more",
+      "title": "NSW National Parks, Walgun Cape Byron State Conservation Area, learn more",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/walgun-cape-byron-state-conservation-area/learn-more",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lighthouse",
+      "title": "NSW National Parks, Cape Byron Lighthouse",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/historic-buildings-places/cape-byron-lighthouse",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lighthouse-info",
+      "title": "NSW National Parks, Cape Byron Lighthouse visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/historic-buildings-places/cape-byron-lighthouse/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
