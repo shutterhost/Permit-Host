@@ -46,7 +46,10 @@ A field is one of two things:
 { "status": "not-stated", "ask": "the council" }
 ```
 
-A stated field cites at least one id from the file's own `sources`. A field no
+A stated field cites at least one id from the file's own `sources`. On a
+location, `personal`, `commercial`, `workshops` and `weddings` also carry a one
+word `permit` answer for the page's quick table: `no`, `yes`, `licence` or
+`depends`. A field no
 official source states is `not-stated`, with who to ask. Gaps are shown on the
 page, never filled in.
 
@@ -88,6 +91,16 @@ both with "confirm with the land manager":
 - Every location has all ten fields.
 - Every stated field cites at least one source, and every cited id exists.
 - The drones field has a `droneState`; no other field does.
+- A location's personal, commercial, workshops and weddings fields, when stated,
+  have a `permit` answer; no other field does.
 - Sources are https, checked on a real date that isn't in the future.
 - Managers, jurisdictions and parents all exist, and no jurisdiction chain loops.
 - No en or em dashes and no emoji anywhere in the data.
+
+## Free and paid on the public pages
+
+`npm run build` writes the public site to `dist/`. The `cost` and `leadTime`
+fields are paid detail (`LOCKED_FIELDS` in `src/site/page.ts`): they are never
+written into a public page, and `npm test` fails if any of their text appears in
+one. Keep fees and lead times in those two fields, not in the free ones, so the
+split holds. Members will get them from the Hub, enforced on the server.

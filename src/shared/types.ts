@@ -27,6 +27,14 @@ export const DRONE_STATES = [
 
 export type DroneState = (typeof DRONE_STATES)[number];
 
+/** The fields that carry a one word permit answer for the quick table. */
+export const PERMIT_FIELDS = ["personal", "commercial", "workshops", "weddings"] as const;
+
+/** The one word answer to "do I need a permit for this kind of shoot?". */
+export const PERMIT_ANSWERS = ["no", "yes", "licence", "depends"] as const;
+
+export type PermitAnswer = (typeof PERMIT_ANSWERS)[number];
+
 /**
  * A field an official source states. `sources` are ids from the same file's
  * `sources` list, and every stated field needs at least one.
@@ -37,6 +45,8 @@ export interface StatedField {
   sources: string[];
   /** Only on the drones field: the one word answer. */
   droneState?: DroneState;
+  /** Only on PERMIT_FIELDS: the one word answer, required on a location. */
+  permit?: PermitAnswer;
 }
 
 /**

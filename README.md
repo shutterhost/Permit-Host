@@ -15,6 +15,7 @@ npm ci
 npm run validate   # check every file in data/
 npm test           # validator and resolver tests
 npm run typecheck
+npm run build      # validate, then write the public site to dist/ (SITE_URL sets its address)
 ```
 
 ## Layout
@@ -25,6 +26,7 @@ data/
   managers/        who runs the land: parks agencies, councils, trusts
   locations/       one file per place
 src/shared/        types, the validator, and the resolver that reads a location down its chain
+src/site/          the public pages: location pages, the home page, styles
 scripts/           npm run validate
 docs/              PLAN.md (product) and DATA.md (the data format)
 ```

@@ -8,9 +8,10 @@
     "node": ">=22"
   },
   "scripts": {
+    "build": "tsx scripts/build-site.ts",
     "validate": "tsx scripts/validate-data.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts"
+    "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts && tsx src/site/site.test.mts"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",

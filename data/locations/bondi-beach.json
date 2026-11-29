@@ -23,7 +23,8 @@
       "text": "Council approval is needed for all filming and commercial still photography in public spaces, on footpaths and roads (news crews exempt). Private property needs no permit. Drone filming or photography also needs a CASA pilot licence and a map of take-off and landing sites with a 30 m radius. Shoots follow the Local Government Filming Protocol 2025.",
       "sources": [
         "filming"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "not-stated",
@@ -34,7 +35,8 @@
       "text": "No wedding specific permit is stated. Using a park or reserve may need a permit, with no exclusive use of any area. Glass, confetti and rice are prohibited on beaches and parks.",
       "sources": [
         "conditions"
-      ]
+      ],
+      "permit": "depends"
     },
     "cost": {
       "status": "stated",

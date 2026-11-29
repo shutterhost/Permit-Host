@@ -29,7 +29,8 @@
       "sources": [
         "filming",
         "policy"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "not-stated",
@@ -41,7 +42,8 @@
       "sources": [
         "weddings",
         "wedding-terms"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",

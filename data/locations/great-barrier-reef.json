@@ -25,7 +25,8 @@
       "sources": [
         "guidelines",
         "assessment"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -33,21 +34,24 @@
       "sources": [
         "guidelines",
         "cairns"
-      ]
+      ],
+      "permit": "depends"
     },
     "workshops": {
       "status": "stated",
       "text": "Running a tourist program or other commercial activity, such as a tour or workshop from a vessel, needs a Marine Parks permit. Guided tours on island national parks also need a QPWS Commercial Activity Permit.",
       "sources": [
         "cairns"
-      ]
+      ],
+      "permit": "yes"
     },
     "weddings": {
       "status": "stated",
       "text": "Small beach weddings without large groups or structures may count as low impact. Organised events and functions need a QPWS permit, and event vessels or aircraft need a Marine Parks permit. Advice: permitsGBR@des.qld.gov.au.",
       "sources": [
         "cairns"
-      ]
+      ],
+      "permit": "depends"
     },
     "cost": {
       "status": "stated",

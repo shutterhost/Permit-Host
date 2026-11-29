@@ -19,14 +19,16 @@
       "text": "Allowed without permission, including posting to personal social media, as long as the profile earns no revenue and isn't tied to a commercial brand.",
       "sources": [
         "brand-use"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
       "text": "All commercial filming and photography on site, inside and outside, needs prior written approval. Given only in limited circumstances, and a brand licence is needed if approved. Media outlets go through the Communications Team.",
       "sources": [
         "brand-use"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "not-stated",
@@ -37,7 +39,8 @@
       "text": "Allowed outside the building when the images are for the couple's personal use. Photographers can use the shots to promote their services if the House is a small part of the backdrop.",
       "sources": [
         "brand-use"
-      ]
+      ],
+      "permit": "no"
     },
     "cost": {
       "status": "not-stated",
