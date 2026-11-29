@@ -1,0 +1,277 @@
+{
+  "kind": "location",
+  "id": "kepler-track",
+  "name": "Kepler Track",
+  "preposition": "on the",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "kepler track drone",
+    "kepler track photography",
+    "luxmore hut drone",
+    "mount luxmore photography",
+    "te anau control gates drone",
+    "kepler track guided photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's Fiordland National Park page says flying without one is strictly prohibited, and the Kepler Track brochure says no unpermitted drones (see DOC's rules for all conservation land). Most of the track, including the lake shore to Brod Bay, Luxmore Hut, Mount Luxmore and Moturau Hut, is in Fiordland National Park, which DOC's drone zone map data shows as red for recreational flying (rarely approved) and orange for commercial flying (case by case). The small Waiau River Control Gates conservation area beside the Rainbow Reach section is green for both, but the track's start by the car park and control gates falls just outside conservation land in DOC's data, and DOC's conditions keep drones away from car parks, huts and people. The park plan allows aircraft landings near Luxmore Hut and otherwise none within 500 m of the track; it doesn't name drones. The track pages don't mention drones.",
+      "sources": [
+        "fiordland",
+        "brochure",
+        "zones",
+        "pcl",
+        "drones-cond",
+        "plan",
+        "track"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. In the Great Walks season (27 October 2026 to 30 April 2027) you must book huts and campsites; outside it only Luxmore Hut needs a booking. Day walks to Dock Bay, Brod Bay and Luxmore Hut start from the Kepler Track car park, about 5 km from Te Anau.",
+      "sources": [
+        "filming",
+        "track",
+        "luxmore"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed; the Fiordland park plan says commercial filming requires one. The plan allows filming only where effects on the park and other users can be minimised, keeps it to existing or permitted access, and bans bringing animals in for a shoot. A small shoot that doesn't fit the plan's visitor setting, concession and aircraft rules can be approved only if it brings in no animals, runs off-peak and is short. The Southland CMS says the park is managed under the 2007 plan. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "plan",
+        "slcms",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. Two sections are on DOC's Southern South Island conforming tracks schedule, so a guided day walk under 8 hours there can use a conforming tracks permit: Control Gates to Brod Bay, and Control Gates to Moturau Hut and/or Shallow Bay (groups up to 13 including guides, 1 trip a day each). The park plan allows guided day walks year round on those sections and from Brod Bay to Mount Luxmore, where it limits guided day walkers to 20 a day including guides; that section isn't on the schedule, so it needs a full land-based guiding application, as do overnight trips. In the Great Walks season the plan caps overnight walkers starting the track at 89 a day, 77 of them independent, and guides may use DOC huts only outside the season, taking at most half the bunks. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day. Guiding: one-off processing fee from $930; conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180, and a recreational green zone permit is $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum. Great Walks season huts cost $88 a night for New Zealand adults and $132 for international adults, campsites $28 and $42.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other",
+        "track"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Orange zone drone applications vary; red zone recreational applications take 5 working days to process, and green zone recreational permits are issued online straight away.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form, or the conforming tracks form with the ticked schedule) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address; green zone recreational permits are applied for online. Local information: Te Rua-o-te-moko/Fiordland National Park Visitor Centre, 1 Lakefront Drive, Te Anau, fiordlandvc@doc.govt.nz, +64 3 249 7924.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "process",
+        "drones-rec",
+        "track"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs on the Kepler Track itself. The 60 km loop takes 3 to 4 days. From May to late October it isn't run as a Great Walk: expect snow, ice and frequent avalanches across the alpine section, with reduced hut facilities, and carry alpine and avalanche gear. Even in the season DOC may close the section between Luxmore Hut and Iris Burn Hut for avalanche risk, which can last into December. Bylaws ban camping within 500 m of the track except at designated sites, and you can't camp or stay overnight in the Forest Burn and Hanging Valley shelters. Guard your gear from kea on the tops. Didymo is in Lake Te Anau, Lake Manapouri and the Waiau River, so check, clean and dry your gear. The Kepler Challenge runs on the first Saturday in December, when the track is busy with runners. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "track",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC's park page says Fiordland was well known to Māori, with legends of its forming and naming (the demigod Tuterakiwhanoa is said to have carved the land from formless rock) and seasonal food gathering camps linked by trails. The park plan requires filming applicants to know the filming guidelines from Te Rūnanga o Ngāi Tahu and the Screen Production and Directors Association. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply. No Kepler Track specific guideline is stated.",
+      "sources": [
+        "fiordland",
+        "plan",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "track",
+      "title": "DOC, Kepler Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/kepler-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "luxmore",
+      "title": "DOC, Kepler Track: Carpark to Luxmore Hut",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/kepler-track-carpark-to-luxmore-hut/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "brochure",
+      "title": "DOC, Kepler Track brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/great-walks-kepler-track-brochure.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fiordland",
+      "title": "DOC, Fiordland National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Fiordland National Park Management Plan 2007 (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/fiordland/fnpmp-june-2007.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "slcms",
+      "title": "DOC, Southland Murihiku Conservation Management Strategy 2016, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/southland/southland-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pcl",
+      "title": "DOC, Public Conservation Land (map data)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Public_Conservation_Land_FHV/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

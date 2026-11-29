@@ -1,0 +1,302 @@
+{
+  "kind": "location",
+  "id": "nelson-lakes",
+  "name": "Nelson Lakes National Park",
+  "preposition": "in",
+  "manager": "doc",
+  "jurisdiction": "nz-tasman",
+  "searchTerms": [
+    "nelson lakes drone",
+    "nelson lakes national park drone",
+    "lake rotoiti drone",
+    "st arnaud jetty drone",
+    "lake rotoiti jetty photography",
+    "kerr bay jetty photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's park, Kerr Bay walks and Kerr Bay campsite pages all say flying without one is strictly prohibited, and the visitor information brochure says no unauthorised drones (see DOC's rules for all conservation land). On DOC's drone zone map data the park, including the Kerr Bay shore and Lake Rotoiti, is red for recreational flying (rarely approved) and orange for commercial flying (case by case). The 2003 park plan says the park is closed to motorised aircraft landings except for special purposes set by the bylaws, and that hang gliders and paragliders count as aircraft and need a special permit; it doesn't name drones. DOC's conditions keep drones away from car parks, campsites and people, and the Kerr Bay jetty sits beside the car park and the campsite.",
+      "sources": [
+        "park",
+        "kerr",
+        "kerr-camp",
+        "visitor-info",
+        "zones",
+        "plan",
+        "drones-cond"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. The Kerr Bay jetty is at the end of Kerr Bay Road in St Arnaud, next to the car park where the Bellbird Walk starts.",
+      "sources": [
+        "filming",
+        "kerr"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. DOC's plan page still lists the 2003 park plan (written for 2002 to 2009) and says park bylaws put it into effect. The plan discourages commercial filming that promotes the park, as it could bring more visitors and erode the park's low key character. It allows commercial filming only where no special exemptions are needed (such as for air or vehicle access, animals or group sizes), where conditions can avoid or soften its effects, and where it doesn't specifically promote the park. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "plan-page",
+        "plan",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. Several Kerr Bay and St Arnaud walks are on DOC's Northern South Island conforming tracks schedule, so a guided day walk under 8 hours on them can use a conforming tracks permit: Kerr Bay Bellbird Walk, Honeydew Walk and Brunner Peninsula Nature Walk (groups up to 10 including guides, 1 trip a day), St Arnaud Loop Track (up to 10, 2 trips a day) and Black Valley Walk (up to 15, 1 trip a day). Other tracks need a full land-based guiding application. The park plan says concessions around St Arnaud should fit the limits on other users, limits guided day trips in the Travers valley to 10 plus the guide, and asks groups of more than 20 to tell the visitor centre they're coming. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "nsi-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DOC's park page asks anyone thinking of a wedding ceremony at Nelson Lakes to contact the visitor centre at nelsonlakesvc@doc.govt.nz. It doesn't say whether a permit or fee applies; DOC's Other activities category (form 7a) may apply, so confirm with DOC.",
+      "sources": [
+        "park",
+        "other"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day. Guiding: one-off processing fee from $930; conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum. Kerr Bay campsite from $25 a night for an adult on a non-powered site.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other",
+        "kerr-camp"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form, or the conforming tracks form with the ticked schedule) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: Nelson Lakes National Park Visitor Centre, View Road, St Arnaud, nelsonlakesvc@doc.govt.nz, +64 3 521 1806.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "process",
+        "drones-rec",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other domestic animals: the walks brochure says owners convicted of bringing a dog in face a fine of up to $800. Mountain bikes only on formed roads. Longfin eels are fully protected in the lakes and often gather at the jetties: don't feed them, and fishing for them isn't allowed. Lakes Rotoiti and Rotoroa carry the invasive alga lindavia (lake snow), so dry any gear that touched their water for 48 hours before it goes near another lake or tarn, and don't touch the water of Blue Lake or Lake Constance at all. Kerr Bay campsite follows the park bylaws: no fires, no jet skis, bookings required and no rubbish bins. Thefts from isolated car parks happen, so don't leave valuables in your vehicle. Wasps are common in summer and autumn, and sandflies bite at the lakes.",
+      "sources": [
+        "park",
+        "walks",
+        "visitor-info",
+        "kerr",
+        "kerr-camp"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park plan names Ngāi Tahu, Ngāti Apa, Ngāti Kuia, Ngāti Toa and Ngāti Rārua as the iwi who claim mana over the park and keep kaitiakitanga over it, and says DOC seeks iwi advice in managing it. DOC's park page tells how the explorer Rakaihautu dug the lakes Rotoiti (little lake) and Rotoroa (long lake) and stocked them with eels, mussels and waterfowl, food for travellers on the pounamu trails. Blue Lake and Lake Constance are tapu, of high significance to Ngāti Apa ki te Rā Tō, so don't touch their water or put gear in it. No Lake Rotoiti specific photography guideline is stated; DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "plan",
+        "park",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's 2026 walks brochure says drones are not permitted in Nelson Lakes National Park; DOC's park pages say flying without a permit is prohibited, and its drone zone map data puts the park in the red zone for recreational flying (rarely approved) and the orange zone for commercial flying (case by case).",
+      "sources": [
+        "walks",
+        "park",
+        "zones"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "DOC's park page says wasp numbers are high particularly between January and April; the Kerr Bay walks page says from December until April.",
+      "sources": [
+        "park",
+        "kerr"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Nelson Lakes National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kerr",
+      "title": "DOC, Lake Rotoiti (Kerr Bay) walks",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-kerr-bay-walks/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kerr-camp",
+      "title": "DOC, Kerr Bay Campsite",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/campsites/kerr-bay-campsite/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-info",
+      "title": "DOC, Nelson Lakes National Park visitor information (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/national-parks/nelson-lakes-np-visitor-information.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walks",
+      "title": "DOC, Walks in Nelson Lakes National Park brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/nelson-marlborough/nelson-lakes-walks-brochure.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan-page",
+      "title": "DOC, Nelson Lakes National Park Management Plan page",
+      "url": "https://www.doc.govt.nz/about-us/our-policies-and-plans/statutory-plans/statutory-plan-publications/national-park-management/nelson-lakes-national-park-management-plan/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Nelson Lakes National Park Management Plan 2003 (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/national-park-management-plans/nelson-lakes/nelson-lakes-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nsi-schedule",
+      "title": "DOC, Northern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/northern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
