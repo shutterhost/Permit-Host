@@ -1,0 +1,135 @@
+{
+  "kind": "manager",
+  "id": "botanic-gardens-of-sydney",
+  "name": "Botanic Gardens of Sydney",
+  "jurisdiction": "au-nsw",
+  "website": "https://www.botanicgardens.org.au/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational flying is banned on Trust land, and so is using a drone to film a private or corporate event, weddings included. General visitors can't fly at all. Commercial drone shoots can be approved, but only with written consent before the day: flying without it is an offence under the Trust regulations. The application needs the pilot's RePL, the operator's ReOC, $20 million public liability, a risk assessment, the drone's specifications, a flight map (take off and landing points, flight path, spotters holding a 30 m exclusion zone, cones and signs) and an operational plan with launch and landing times. Any CASA approval needed (night, over or near people, beyond line of sight, several drones at once, or the Sydney Harbour restricted area R407) must be in hand first, plus Maritime or Transport for NSW approval over the harbour. Incomplete applications are refused, and a ranger is required for every drone booking.",
+      "sources": [
+        "filming",
+        "venue-terms"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed to take photos or video of your own visit, but no drones.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Filming or photography beyond documenting your own visit needs a permit, whether it's commercial or a private request. That includes a paid portrait or family photographer, whether you're the photographer or the client. The application form lists social media among the production types. Low impact news media filming is usually free, but needs approval from the communications team first.",
+      "sources": [
+        "filming",
+        "form"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Every commercial activity at the Gardens' venues needs written approval, professional photography included. No separate permit for paid workshops or tours is described.",
+      "sources": [
+        "venue-terms"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding and engagement photography needs a permit, booked online for any 2 hour slot between 8am and 5pm at all three gardens. Permits aren't exclusive and don't cover spaces already booked. Every wedding ceremony needs a venue booking. No confetti (biodegradable included) or rice, and no drones at private bookings such as weddings.",
+      "sources": [
+        "wedding-photo",
+        "venue-terms"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: allow at least 5 business days. Drones: at least 5 business days recommended. Complicated or large set ups: at least a month. Applications within 2 business days of the shoot are at the Gardens' discretion and may attract a late fee.",
+      "sources": [
+        "filming",
+        "filming-terms"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and photography (portraits, commercial, students, drones): the online application form at https://www.botanicgardens.org.au/filming-and-photography-application-form, with your public liability certificate attached. Staff reply with a quote, and full payment is due before the shoot. Wedding and engagement photography: book through the online portal for each garden on the wedding and engagement photography page. News media: 02 9231 8122.",
+      "sources": [
+        "filming",
+        "form",
+        "wedding-photo"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Public liability insurance naming the Royal Botanic Gardens and Domain Trust is required (see the conflict below on the amount). Locations can't be closed to the public unless the permit says so. No fireworks, outside plants, animals or amplified sound without approval. A risk management and safety plan is required for filming, and a ranger is required for film shoots, at the production's cost. Structures need approval, must be weighted (no pegs) and kept out of tree protection zones (3 m from any tree or within the canopy drip line). Nothing in or over ponds. Vehicles stay on public roads unless escorted. Filming children under 15 needs an authority to employ them. Any other aircraft above the gardens is prohibited unless authorised.",
+      "sources": [
+        "filming",
+        "filming-terms",
+        "form"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The filming page says drones are only available at the Royal Botanic Garden Sydney and The Domain, but lists RAAF approval for drone work at the Blue Mountains Botanic Garden. The venue hire terms say drones are available at the Royal Botanic Garden Sydney and Mount Annan, and not permitted at all at Mount Tomah. Confirm with Botanic Gardens of Sydney.",
+      "sources": [
+        "filming",
+        "venue-terms"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the filming terms ask for at least $10 million in one section and $20 million for all filming and photography in another, the application form asks for $20 million for filming and $10 million for photography, and the venue hire terms want $20 million for any commercial activity. Confirm with Botanic Gardens of Sydney.",
+      "sources": [
+        "filming-terms",
+        "form",
+        "venue-terms"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Botanic Gardens of Sydney, commercial filming and photography",
+      "url": "https://www.botanicgardens.org.au/venue-hire/permits/commercial-filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-terms",
+      "title": "Botanic Gardens of Sydney, filming and photography terms and conditions",
+      "url": "https://www.botanicgardens.org.au/filmingphotography-terms-and-conditions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "form",
+      "title": "Botanic Gardens of Sydney, filming and photography application form",
+      "url": "https://www.botanicgardens.org.au/filming-and-photography-application-form",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-photo",
+      "title": "Botanic Gardens of Sydney, wedding and engagement photography",
+      "url": "https://www.botanicgardens.org.au/venue-hire/permits/wedding-and-engagement-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "venue-terms",
+      "title": "Botanic Gardens of Sydney, venue hire terms and conditions",
+      "url": "https://www.botanicgardens.org.au/venues-and-lawns/all-venues-and-lawns/venue-hire-terms-and-conditions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
