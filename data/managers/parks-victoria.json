@@ -1,0 +1,200 @@
+{
+  "kind": "manager",
+  "id": "parks-victoria",
+  "name": "Parks Victoria",
+  "jurisdiction": "au-vic",
+  "website": "https://www.parks.vic.gov.au/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed anywhere on Parks Victoria managed land. Flying a drone (RPA or UAV) is a prohibited filming activity unless a filming and photography permit explicitly allows it. Drone filming needs a fully licensed pilot and CASA certified operator, even for drones under 2 kg, and the application must include each pilot's RePL and ReOC, the drone operator's own $20 million public liability certificate covering aviation (naming the drone model), an aircraft operations map (take off and landing points, flight path, exclusion zone, spotters and signage) and a job safety analysis.",
+      "sources": [
+        "filming",
+        "media"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Amateur and hobby photographers with basic gear generally don't need a permit, as long as the images aren't made commercially available, and neither does personal video. If the images might be used commercially later, apply for a permit.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A filming and photography permit is usually needed for any shoot done as a trade or business, including advertising, promotions, film and TV, commercial and portrait photographers and some student productions. A permit can cover several dates and parks for up to six months, but the dates and parks must be named; open permits aren't issued.",
+      "sources": [
+        "filming"
+      ]
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "A tour operator licence is needed for any for profit organised tour or recreational activity on public land, training included, when it is regular or repeated. Photography Tours are on the list of licensable activities. A one off activity, or a group of more than 30 people, will likely need an event permit instead. Licences run 1 year, up to 3 years with a clean compliance record, or 5 or 10 years with recognised tourism accreditation, and operators report participant numbers each quarter or year. Licences aren't issued for areas set aside for environmental or cultural purposes.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "events"
+      ]
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A wedding permit is needed to hold a wedding ceremony, or to do wedding photography or filming, on Parks Victoria managed land. Dandenong Ranges Gardens, Point Nepean National Park and Werribee Park have their own forms. Ceremonies with more than 100 people (bridal party included) need $20 million public liability insurance.",
+      "sources": [
+        "weddings"
+      ]
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 schedule (from 1 July 2026, GST inclusive). Filming: administration $78.30 per staff member per hour (2 hour minimum, drone applications always attract extra), supervision $97.80 per staff member per hour (4 hour minimum), late processing $190.60, extra vehicles $187.10 each per day beyond 3, bond at the host park's discretion. Weddings: location fee by site (unlisted parks $152.70 to $524.20 by visitor site rating), plus any infrastructure fee, late application fee $200.30, amendment fee $59.40. Tour operator licence: $435.40 a year for a one year licence or $329.20 a year on a multi year licence, plus use fees of $2.80 per adult and $1.70 per child or school student per day, capped at $17,593.60 a year. Filming and wedding refunds: full refund 30 or more days out, 85% at 8 to 30 days, 50% at 4 to 7 days, none at 0 to 3 days.",
+      "sources": [
+        "fee-schedule",
+        "fees",
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 10 business days once all documents are in, 20 business days with a drone, longer for complex shoots. Weddings: at least 8 weeks, and the online form won't take a date sooner. Events on land: 8 weeks (12 weeks on bays and waterways). Tour operator licence: apply at least 8 weeks before the first activity.",
+      "sources": [
+        "filming",
+        "weddings",
+        "events",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding, event and tour operator applications all go through ParkConnect (https://www.parkconnect.vic.gov.au/). The filming and wedding forms can't be saved, so have everything ready. Filming, weddings and events: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au.",
+      "sources": [
+        "filming",
+        "weddings",
+        "events",
+        "lto"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "$20 million public liability noting Parks Victoria's interest for filming permits and tour operator licences. No filming that shows activities banned in parks, that substantially limits other visitors' enjoyment, or in administrative areas and areas closed for protection or safety. Permits aren't valid until fully signed and paid, and Parks Victoria can cancel in extreme weather. The sustainable filming guide asks crews not to attach anything to trees, break branches or cross barriers, to declare any off track locations, to leave wildlife alone and to limit filming at dawn, dusk and night. At weddings: no confetti, rice, petals or balloon releases, and nothing fixed to buildings or trees. An event permit doesn't give exclusive use of a site unless the event is ticketed.",
+      "sources": [
+        "filming",
+        "lto",
+        "filming-guide",
+        "weddings",
+        "fee-schedule"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Every filming application is assessed for compliance with the Aboriginal Heritage Act 2006, so describe the shoot in detail, especially any ground disturbance. Many places on Parks Victoria land matter to Aboriginal people without being protected by heritage law, so Parks Victoria suggests consulting Traditional Owners early to make sure the project fits their cultural norms and doesn't infringe their intellectual property. An organised activity that involves Aboriginal heritage sites needs an event permit application.",
+      "sources": [
+        "filming-guide",
+        "heritage",
+        "events"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "leadTime",
+      "text": "The filming page says applications that don't allow the 10 or 20 business day lead time won't be accepted, but the fee schedule has a late processing fee for filming applications with less than 7 days' notice. Likewise the wedding page says the form won't take dates less than 8 weeks away, while the schedule has a late fee for wedding applications within 21 days of the event. Confirm with Parks Victoria.",
+      "sources": [
+        "filming",
+        "weddings",
+        "fee-schedule"
+      ]
+    },
+    {
+      "field": "cost",
+      "text": "The wedding page refunds 85% of the fee for cancellations 8 to 30 days out and 50% at 4 to 7 days, but the fee schedule's general conditions for events (which cover the weddings schedule) say there's no refund within 30 days of the event. Confirm with Parks Victoria.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "Parks Victoria, apply for an event permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-an-event-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "Parks Victoria, fees and charges",
+      "url": "https://www.parks.vic.gov.au/about-us/fees-and-charges",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "heritage",
+      "title": "Parks Victoria, Aboriginal cultural heritage",
+      "url": "https://www.parks.vic.gov.au/managing-country-together/aboriginal-cultural-heritage",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

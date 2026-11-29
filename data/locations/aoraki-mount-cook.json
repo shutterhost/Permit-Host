@@ -1,0 +1,228 @@
+{
+  "kind": "location",
+  "id": "aoraki-mount-cook",
+  "name": "Aoraki / Mount Cook National Park",
+  "preposition": "in",
+  "manager": "doc",
+  "jurisdiction": "nz-canterbury",
+  "searchTerms": [
+    "mount cook drone",
+    "aoraki mount cook drone",
+    "hooker valley track drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's park page says recreational drone use is not allowed anywhere in the national park, so DOC's green zone recreational permit doesn't help here. Commercial drone use needs a DOC commercial drone permit. The Hooker Valley Track page says flying a drone without a permit is strictly prohibited. The park's zone colour on DOC's commercial drone map is not stated on any page we could read.",
+      "sources": [
+        "park",
+        "hooker",
+        "drones-com"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. The park plan says filming and photography should fit the visitor management setting and existing access, and anything that doesn't should only be considered with public notification or clear public consultation. Aircraft use for a shoot needs its own concession. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "plan",
+        "fees"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Hooker Valley Track is on DOC's Eastern South Island conforming tracks schedule (groups up to 15 including guides, 1 trip a day, and the operator must recognise and provide for Ngāi Tahu values), so a guided day walk under 8 hours there can use a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "esi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green or red) or $2,450 (orange), plus a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum. Parking at White Horse Hill, where the Hooker Valley Track starts, is $2.50 per half hour or $25 a day (free under 20 minutes).",
+      "sources": [
+        "filming",
+        "fees",
+        "conforming",
+        "drones-com",
+        "other",
+        "hooker"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Green zone commercial drone permits 5 working days.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Commercial drone forms go to the same address. Local information: Aoraki/Mount Cook National Park Visitor Centre, 1 Larch Grove, mtcookvc@doc.govt.nz, +64 3 435 1186.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs or other animals in the park, and a permanent fire ban. Stay off the lakes and the ice, and keep to the tracks (avalanche risk). White Horse Hill car park can be short of spaces from November to March between 10 am and 4 pm. Aircraft operators in the Hooker and Tasman valleys need noise abatement certification, and the park plan limits aircraft landings to approved sites under a concession. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "park",
+        "hooker",
+        "aircraft",
+        "plan",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Hooker Valley is sacred to Ngāi Tahu and has Tōpuni status. To Ngāi Tahu, Aoraki is the most sacred of ancestors, and the park plan notes that standing on the very summit denigrates its tapu. The plan draws filming applicants' attention to A guideline for filming within the rohe of Ngāi Tahu. DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "hooker",
+        "park",
+        "plan",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's park page says recreational drones aren't allowed anywhere in the park; the Hooker Valley Track page says only that flying without a permit is prohibited.",
+      "sources": [
+        "park",
+        "hooker"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Aoraki/Mount Cook National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "hooker",
+      "title": "DOC, Hooker Valley Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/hooker-valley-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Aoraki/Mount Cook National Park Management Plan 2004",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/aoraki-mount-cook-national-park/aoraki-mount-cook-national-park-management-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "esi-schedule",
+      "title": "DOC, Eastern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/eastern-south-island-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "aircraft",
+      "title": "DOC, aircraft activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/aircraft-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

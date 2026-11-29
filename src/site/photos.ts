@@ -69,6 +69,7 @@ export const LOCATION_PHOTOS: Record<string, Photo> = {
   "lake-tekapo": tekapoChurch,
   antarctica: antarcticaShip,
   "sydney-opera-house": sydneyOperaHouse,
+  "aoraki-mount-cook": hookerValley,
 };
 
 /** Country hubs: a header photo and an optional second photo further down. */

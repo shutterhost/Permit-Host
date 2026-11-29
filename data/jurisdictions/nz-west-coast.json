@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-west-coast",
+  "name": "West Coast",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

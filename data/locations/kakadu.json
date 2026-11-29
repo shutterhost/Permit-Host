@@ -1,0 +1,125 @@
+{
+  "kind": "location",
+  "id": "kakadu",
+  "name": "Kakadu National Park",
+  "preposition": "in",
+  "manager": "parks-australia",
+  "jurisdiction": "au-nt",
+  "searchTerms": [
+    "kakadu drone",
+    "kakadu photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Drones are banned in Kakadu unless a management plan or a park permit allows them, and permits are never issued for recreational flying. Commercial drone proposals are mostly refused, and only high profile projects backed by the Board of Management and Traditional Owners are considered. NT Parks drone permits are not valid in Kakadu.",
+      "sources": [
+        "permits"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for holiday snaps. Ask before photographing Bininj/Mungguy people.",
+      "sources": [
+        "permits",
+        "culture"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A photography permit is needed to film or photograph for a commercial purpose, such as selling images or promoting a business. This covers film crews, photographers, artists and sound recorders.",
+      "sources": [
+        "permits",
+        "media"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Tour operators and guides need a permit or licence to run tours. New commercial activities needing restricted access, exclusive use or activity limits come under a Commercial Activity Licence, usually for five years. Photography workshops aren't named specifically, so confirm with the Permits Officer.",
+      "sources": [
+        "permits"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Holding an event in the park may need a licence. Weddings aren't named specifically, and a paid wedding photographer is commercial photography, so ask the Permits Officer.",
+      "sources": [
+        "permits"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Everyone needs a park pass (free for NT residents). Adult $40, child $20, family $100, concession $30, with lower prices in the tropical summer from November to May. Permit and licence fees are not stated.",
+      "sources": [
+        "passes"
+      ]
+    },
+    "leadTime": {
+      "status": "not-stated",
+      "ask": "the Kakadu Permits Officer"
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Contact the Permits Officer, Kakadu National Park, PO Box 71, Jabiru NT 0886, phone 08 8938 1140, email Kakadu.Permits@dcceew.gov.au. Media enquiries: parksmedia@dcceew.gov.au.",
+      "sources": [
+        "permits",
+        "media"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Bushwalking off track, staying overnight, camping outside set campgrounds, and visiting Jarrangbarnmi (Koolpin Gorge) or Bilkbilkmi (Graveside Gorge) all need a permit.",
+      "sources": [
+        "permits"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Kakadu is the Country of the Bininj/Mungguy people, in about 19 clan groups. Don't photograph people without permission, and stay out of restricted areas, which may be sacred sites, ceremonial sites, burial grounds or homes.",
+      "sources": [
+        "culture"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "permits",
+      "title": "Kakadu National Park, permits",
+      "url": "https://kakadu.gov.au/plan/passes/permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "passes",
+      "title": "Kakadu National Park, park passes",
+      "url": "https://kakadu.gov.au/plan/passes/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Kakadu National Park, media centre",
+      "url": "https://kakadu.gov.au/news/media-centre/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "culture",
+      "title": "Kakadu National Park, culture",
+      "url": "https://kakadu.gov.au/discover/culture/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

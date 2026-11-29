@@ -1,0 +1,181 @@
+{
+  "kind": "location",
+  "id": "grampians",
+  "name": "Grampians (Gariwerd) National Park",
+  "preposition": "in the",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "grampians drone",
+    "gariwerd drone",
+    "grampians photography permit",
+    "parks victoria filming permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, and the 2021 Greater Gariwerd plan commits to prohibiting recreational drone use here. Launching or landing a drone in the park needs a permit; one may be approved to support commercial filming or research if it meets Parks Victoria's drone requirements (licensed pilot, CASA certified operator, $20 million aviation cover, flight map).",
+      "sources": [
+        "plan",
+        "filming",
+        "media"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. The park plan says permits here carry conditions against images that promote unsafe or illegal behaviour, such as feeding wildlife, people near cliff edges, or swimming at the base of Migunang wirab (MacKenzie Falls).",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead.",
+      "sources": [
+        "lto",
+        "lto-toolkit"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead.",
+      "sources": [
+        "weddings"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. The Grampians has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each Grampians site isn't stated. Tour operator licence from $435.40 a year plus use fees.",
+      "sources": [
+        "fee-schedule",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Local permit and access advice from Brambuk the National Park and Cultural Centre, Halls Gap: 03 8427 2058 or info@parks.vic.gov.au.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The MacKenzie Falls precinct (carpark and all its tracks, including Broken Falls and the Bluff Lookout) is closed for construction from 9 February 2026, expected to reopen at the end of 2026, and also closes on Extreme and Catastrophic fire danger days. Red Gum Walk, The Fortress Walk and hike-in camp, and The Chimney Pots Walk remain closed after the 2024 to 2025 fires, and some roads are closed; check change of conditions before a shoot. The plan sets 50 Cultural Special Protection Areas, including rock art precincts, with only low impact access on designated tracks. Rock climbing only in designated areas.",
+      "sources": [
+        "park",
+        "plan",
+        "climbing"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Gariwerd's Traditional Owners are represented by the Barengi Gadjin, Eastern Maar and Gunditj Mirring Aboriginal corporations, and the area holds the richest concentration of Aboriginal rock art in Victoria. The plan treats the image and story of Bunjil (as painted at Bunjil's Shelter) as Traditional Owner values, so reproducing them in publications needs Traditional Owner approval. Visitors are asked to stay out of the Mountain Lion and Tortoise Wall areas, and parts of Taipan Wall and Lower Centurion are closed, to protect rediscovered cultural heritage.",
+      "sources": [
+        "climbing",
+        "plan",
+        "park"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Grampians (Gariwerd) National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "climbing",
+      "title": "Parks Victoria, rock climbing in Gariwerd",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/grampians-national-park/rock-climbing-in-gariwerd",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Greater Gariwerd Landscape Management Plan 2021 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/greater-gariwerd---landscape-management-plan---2021.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
