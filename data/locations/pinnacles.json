@@ -1,0 +1,190 @@
+{
+  "kind": "location",
+  "id": "pinnacles",
+  "name": "Pinnacles (Nambung National Park)",
+  "preposition": "at the",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "pinnacles drone",
+    "nambung drone",
+    "pinnacles desert drone",
+    "pinnacles photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No park specific drone rule is published for Nambung, so DBCA's statewide rule applies: recreational flying needs no approval if you follow CASA's rules (30 m from people, never over them), don't disturb wildlife or other visitors, and stay in areas open to the public. DBCA asks you to call the district office before each flight. Commercial drone work needs a filming licence or lawful authority, and must not fly over recreation sites, car parks, trails, beaches or lookouts.",
+      "sources": [
+        "drones",
+        "filming-handbook",
+        "park"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later as prints or on a website, as long as you follow park rules and don't climb on the pinnacles.",
+      "sources": [
+        "filming-handbook",
+        "pinnacles-drive"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. DBCA names the Pinnacles as a well known feature where a large advertising production may be charged substantially more than the standard rate, negotiated with the applicant.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators at Nambung must keep groups on designated walk trails and pathways and stop anyone climbing or standing on the pinnacles or stromatolites.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Nambung specific wedding rules are published.",
+      "sources": [
+        "filming-handbook",
+        "activities"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people, $10 per motorcycle; filming authority holders don't pay entry. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), with substantially higher negotiated charges possible for big productions at the Pinnacles. Supervision $55 an hour. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each, and Nambung's fee is charged separately even if you visit another fee park that day.",
+      "sources": [
+        "park",
+        "filming",
+        "filming-handbook",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: at least four weeks, and send the Turquoise Coast district (which runs Nambung) your itinerary at least 48 hours before filming. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "operator-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contacts: Jurien Bay Parks and Wildlife Office (08) 9688 6000, or Pinnacles Desert Discovery (08) 9652 7913.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "pinnacles-drive"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Never climb on the pinnacles: they're fragile. Filming crews must follow park rules, must not film anyone climbing, standing or sitting on a formation or pinnacle, may only take vehicles up to 7 m long and 2.5 m wide on the Pinnacles Loop and must stay within its marked alignment, and must arrive with clean vehicles that meet dieback hygiene measures. Tour operators must keep to designated trails and light no solid fuel fires. No dogs or other pets. The discovery centre is open 9:30 am to 4:30 pm daily except Christmas Day. $10 million public liability for commercial work.",
+      "sources": [
+        "pinnacles-drive",
+        "filming-handbook",
+        "operator-handbook",
+        "park",
+        "discovery"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Yued people as the Traditional Owners of Nambung National Park. No park specific photography protocol is published, so DBCA's statewide rules apply: Aboriginal cultural content needs the written consent of the relevant Native Title group or Traditional Owners, and commercial photography on registered Aboriginal sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Nambung National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/nambung-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pinnacles-drive",
+      "title": "Explore Parks WA, Pinnacles Desert Lookout and Drive",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/pinnacles-desert-lookout-and-drive",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "discovery",
+      "title": "Explore Parks WA, Pinnacles Desert Discovery",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/pinnacles-desert-discovery",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "Explore Parks WA, drones in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/drones-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 9.2 Nambung National Park",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 12.14 Nambung National Park",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
