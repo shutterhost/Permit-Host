@@ -1,0 +1,289 @@
+{
+  "kind": "location",
+  "id": "auckland-islands",
+  "name": "Auckland Islands / Motu Maha",
+  "preposition": "on the",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "auckland islands drone",
+    "auckland islands permit",
+    "auckland islands photography",
+    "enderby island drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit, and approval is unlikely. On DOC's drone zone map the Auckland Islands Nature Reserve is red for recreational flying (rarely approved) and orange for commercial flying (case by case). Restricted airspace over the islands means every overflight up to 3,500 feet AMSL needs DOC's permission. The Southland Murihiku CMS counts drones as aircraft and hovering as a landing, and only allows aircraft landings and take offs here when they are necessary for low impact priority research, weather station maintenance, fuel transfers, or filming that can't be done without aircraft and benefits the islands' conservation values. DOC's visitor page says aircraft permits are issued only for emergencies or management benefits, because of the risk of bird strike and disturbance.",
+      "sources": [
+        "drone-zones",
+        "drones-rec",
+        "drones-com",
+        "visiting",
+        "cms"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Everyone landing needs an entry permit under the Reserves Act, but on an expedition ship the tour company holds the permits for all passengers, so your own holiday photos need nothing extra. You must follow the minimum impact code as a condition of the permit. Private vessels such as yachts need their own entry permit from DOC; the CMS sets aside 25 landings a year for non-commercial boats up to 25 metres. Filming for gain or reward needs a concession.",
+      "sources": [
+        "visiting",
+        "mic",
+        "cms",
+        "filming"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Filming or photography for gain or reward needs a DOC filming concession as well as the entry permit to land. The Southland Murihiku CMS only grants filming concessions outside national parks where conflicts with visitors are avoided or mitigated, effects on conservation values and sites significant to Ngāi Tahu are avoided, remedied or mitigated, and the shoot fits the outcome for the subantarctic islands (wild, largely unmodified, nature dominant). Concessions must require the filming code of practice. One-off concessions run up to 3 months. The news media waiver only covers land the public can freely access, and these islands are permit only.",
+      "sources": [
+        "filming",
+        "cms",
+        "news-media",
+        "visiting"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Companies taking tourists to the islands need a DOC concession for a commercial activity and the entry permit, which together cover everyone on board, and commercial tourism operators may also need a marine mammal viewing permit. Landing groups are limited to 1 guide with up to 15 visitors. Photography tours aren't named specifically: if you lead a photo group on another company's voyage, confirm with DOC Invercargill whether the ship's permits cover you or you need your own guiding concession.",
+      "sources": [
+        "visiting",
+        "cms",
+        "guiding"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC Murihiku / Invercargill office (invercargill@doc.govt.nz, 0800 275 362)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Entry permits carry fees, which go to conservation work on the islands (eradications, wildlife monitoring, quarantine); DOC doesn't publish the amount. All other figures plus GST. Drone permits: red zone (recreational) from $180, orange zone (commercial) from $2,450 plus a $360 management fee, then $250 a half day or $500 a full day for filming or photography. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day (documentaries $300), halved for 5 hours or less. Guiding: one-off processing from $740 to $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours).",
+      "sources": [
+        "visiting",
+        "drones-rec",
+        "drones-com",
+        "fees",
+        "filming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "No lead time is published for subantarctic entry permits, which go through a consultation process with DOC, so start early. Concessions: one-off applications are generally faster, iwi and hapū engagement usually takes 20 to 40 working days, complex applications take months, and DOC's target for 2025/26 is 95% of permits within 4 months. Red zone drone applications take 5 working days, orange zone varies. Vessels send hull inspection forms to DOC before departure, so allow time to book an approved inspector.",
+      "sources": [
+        "subantarctic",
+        "processing",
+        "filming",
+        "drones-rec",
+        "drones-com",
+        "rcp-page"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Entry permits: apply through the DOC Murihiku / Invercargill office, invercargill@doc.govt.nz or 0800 275 362, which holds the application forms. Filming and guiding concessions: email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz; DOC offers an hour of free pre-application advice. Drones: the orange and red category form to permissions@doc.govt.nz. Vessels: hull inspection forms under the Regional Coastal Plan, queries to coastalplan@doc.govt.nz.",
+      "sources": [
+        "subantarctic",
+        "visiting",
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "rcp-page"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Visitors may land only at set sites on the main Auckland Island (Hardwicke, Camp Cove, Erlangen Clearing, Epigwaitt, Lake Hinemoa, Ranui, South West Cape, Tagua, Hill 360) and Enderby Island (Sandy Bay and the Northern Cliffs boardwalk, the Enderby circuit), with daily and yearly caps (200 a day at Hardwicke and the Northern Cliffs, 50 at most other sites). Adams and Disappointment Islands are off limits: zodiacs may cruise the shore without touching land. No overnight stays. Keep to formed tracks and boardwalks, stay at least 5 m from all wildlife (more for penguins and fur seals), don't encircle or follow animals. Biosecurity: clean all gear before the trip, check your daypack, pockets and velcro before each landing, scrub boots with biocide before and after every landing, no poultry products, plants, animals or firearms. No smoking, no fires, no toilets, and take out all rubbish. Take nothing. Chumming is illegal in the marine reserve. Keep cabin curtains closed at night. Only one cruise ship per bay, and vessels need a certified clean hull within 1000 m of shore. No commercial tourism from April to October (southern right whale breeding), and the Port Ross zone is shelter only then. A DOC representative may be on board.",
+      "sources": [
+        "cms",
+        "visiting",
+        "mic",
+        "rcp-plan",
+        "rcp-page",
+        "mms",
+        "marine-reserve"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The islands are of great cultural and spiritual significance to Ngāi Tahu. Their traditions tell of food gathering expeditions by Waitaha, Kāti Māmoe and Ngāi Tahu in turn, and of Tama Rereti's voyage into the southern ocean in search of the aurora; iwi know the islands as Maungahuka and Mōtū Maha. Ngāi Tahu claims manawhenua here, and the Ngāi Tahu Claims Settlement Act 1998 acknowledges its association with taonga species such as hoiho, tītī, toroa, rimurapa and marine mammals. Ngāti Mutunga and Moriori also have a historic link from settling the islands from 1842. DOC liaises with Ngāi Tahu on sites of interest, including wāhi tapu. Thirteenth century deposits on Enderby Island are the southernmost evidence of Polynesian voyaging found to date. Castaway depots, graves, the Enderby Settlement and coastwatcher huts are protected historic sites: disturb or remove nothing. DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "island",
+        "marine-reserve",
+        "cms",
+        "mic",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's visiting page calls the restricted airspace over the islands temporary; the Southland Murihiku CMS calls it permanent. Both say overflights up to 3,500 feet AMSL need DOC's permission.",
+      "sources": [
+        "visiting",
+        "cms"
+      ]
+    },
+    {
+      "field": "drones",
+      "text": "DOC's visiting page says aircraft landing permits are issued only in an emergency or when there are management benefits. The CMS also allows landing concessions for priority research, weather station maintenance, fuel transfers and filming that can't be done without aircraft and benefits the islands.",
+      "sources": [
+        "visiting",
+        "cms"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "subantarctic",
+      "title": "DOC, Subantarctic Islands",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visiting",
+      "title": "DOC, visiting the subantarctic islands",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/visiting-the-subantarctic-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mic",
+      "title": "DOC, subantarctic islands minimum impact code",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/minimum-impact-code/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "island",
+      "title": "DOC, Auckland Islands",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/auckland-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "marine-reserve",
+      "title": "DOC, Auckland Islands, Mōtū Maha Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/subantarctic-islands/auckland-islands/auckland-islands-motu-maha-marine-reserve/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mms",
+      "title": "DOC, Auckland Islands Marine Mammal Sanctuary",
+      "url": "https://www.doc.govt.nz/nature/habitats/marine/other-marine-protection/auckland-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Southland Murihiku Conservation Management Strategy 2016, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/southland/southland-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rcp-page",
+      "title": "DOC, Regional Coastal Plan: Kermadec and Subantarctic Islands",
+      "url": "https://www.doc.govt.nz/about-us/our-role/managing-conservation/coastal-management/regional-coastal-plan-kermadec-and-subantarctic-islands/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rcp-plan",
+      "title": "DOC, Regional Coastal Plan: Kermadec and Subantarctic Islands, operative 15 September 2017 (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/conservation-management/coastal-management/regional-coastal-plan-kermadecs-subantarctics.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drone-zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "news-media",
+      "title": "DOC, news media access",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/news-media-access/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

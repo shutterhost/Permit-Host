@@ -71,6 +71,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "hokitika-gorge": { source: "doc-pcl", feature: "Hokitika Gorge Scenic Reserve", query: "NaPALIS_ID=2805735" },
   "nugget-point": { source: "doc-pcl", feature: "Nugget Point reserves (lighthouse reserve, scenic reserve and islands conservation area)", query: "NaPALIS_ID IN (2805396,2805395,2983312)" },
   "rangitoto-island": { source: "doc-pcl", feature: "Rangitoto Island Scenic Reserve", query: "NaPALIS_ID=2798140" },
+  "auckland-islands": { source: "doc-pcl", feature: "Auckland Islands Nature Reserve", query: "NaPALIS_ID=2795078" },
+  "campbell-island": { source: "doc-pcl", feature: "Campbell Islands Nature Reserve", query: "NaPALIS_ID=2795080" },
   "abel-tasman": { source: "doc-pcl", feature: "Abel Tasman National Park", query: "NaPALIS_ID=2803470" },
   "tongariro-alpine-crossing": { source: "doc-pcl", feature: "Tongariro National Park", query: "NaPALIS_ID=2793719" },
   "roys-peak": { source: "doc-pcl", feature: "The Stack Conservation Area", query: "NaPALIS_ID=2804495" },
