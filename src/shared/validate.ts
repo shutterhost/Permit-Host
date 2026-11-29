@@ -27,7 +27,7 @@ export interface LoadedFile {
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 // Style rules from CLAUDE.md: no en or em dashes, no emoji.
-const DASH = /[–—]/;
+const DASH = /[\u2013\u2014]/;
 const EMOJI = /\p{Extended_Pictographic}/u;
 
 function isObject(v: unknown): v is Record<string, unknown> {

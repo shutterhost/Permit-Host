@@ -100,8 +100,8 @@ test("the id must match the file name", () =>
   expectError(withLocation((d) => (d.id = "other")), "does not match the file name"));
 
 test("an en or em dash anywhere fails", () => {
-  expectError(withLocation((d) => (d.rules.drones.text = "Banned – always.")), "en or em dash");
-  expectError(withLocation((d) => (d.name = "Spot — north")), "en or em dash");
+  expectError(withLocation((d) => (d.rules.drones.text = "Banned \u2013 always.")), "en or em dash");
+  expectError(withLocation((d) => (d.name = "Spot \u2014 north")), "en or em dash");
 });
 
 test("an emoji fails", () =>
