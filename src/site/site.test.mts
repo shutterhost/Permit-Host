@@ -88,7 +88,7 @@ for (const id of ["lake-tekapo", "antarctica"]) {
   assert.match(html, /class="banner-img"[^>]*alt="[^"]{20,}"/, `${id}: no photo`);
   assert.ok(html.includes('Photo: <a href="https://ctphotography.com.au/">Craig Turnbull</a>'), `${id}: no photo credit`);
 }
-for (const f of ["tekapo-church", "antarctica-zodiac", "tasman-lake", "hooker-valley"]) {
+for (const f of ["tekapo-church", "antarctica-ship", "tasman-lake", "hooker-valley"]) {
   for (const w of [800, 1600]) assert.ok(existsSync(`src/site/photos/${f}-${w}.jpg`), `missing ${f}-${w}.jpg`);
 }
 

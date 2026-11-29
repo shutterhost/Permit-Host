@@ -22,12 +22,12 @@ const tekapoChurch: Photo = {
   focus: "50% 45%",
 };
 
-const antarcticaZodiac: Photo = {
-  file: "antarctica-zodiac",
-  alt: "Expedition passengers in a zodiac on the shore in Antarctica, with sea ice, an iceberg and their ship behind",
+const antarcticaShip: Photo = {
+  file: "antarctica-ship",
+  alt: "A zodiac lowered by crane from an expedition ship's snowy deck, with a large iceberg behind, Antarctica",
   width: 1600,
-  height: 2400,
-  focus: "50% 30%",
+  height: 1066,
+  focus: "45% 68%",
 };
 
 const tasmanLake: Photo = {
@@ -59,7 +59,7 @@ export const HOME_PHOTO = tekapoChurch;
 /** Header photos for location pages, by location id. */
 export const LOCATION_PHOTOS: Record<string, Photo> = {
   "lake-tekapo": tekapoChurch,
-  antarctica: antarcticaZodiac,
+  antarctica: antarcticaShip,
 };
 
 /** Country hubs: a header photo and an optional second photo further down. */
