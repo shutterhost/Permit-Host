@@ -1,0 +1,96 @@
+{
+  "kind": "location",
+  "id": "litchfield",
+  "name": "Litchfield National Park",
+  "preposition": "in",
+  "manager": "nt-parks",
+  "jurisdiction": "au-nt",
+  "searchTerms": [
+    "litchfield drone",
+    "wangi falls drone",
+    "litchfield national park drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "permit-needed",
+      "sources": [
+        "aircraft",
+        "schedules"
+      ],
+      "text": "Recreational drones need a free operation of aircraft permit, with standard and special conditions. No flying within the Wangi Falls area or at Sandy Creek Falls: both are within 5.5 km of helicopter landing sites, and the park is very busy all day. Commercial drones need a trade and commerce permit."
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "depends",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "A commercial drone or a piloted aircraft (such as a helicopter) needs a trade and commerce permit. Rules for commercial photography and filming without an aircraft aren't on this page, so ask Parks and Wildlife."
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "cost": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "The operation of aircraft permit for recreational drones is free. A trade and commerce permit (piloted aircraft and commercial drones) has a $55 application fee. Other filming and photography fees are not stated."
+    },
+    "leadTime": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "Drone and aircraft applications can take 5 or more business days."
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "Online through Territory Services, or by emailing the operation of aircraft (recreational drone) or trade and commerce (commercial drone) application form to pwpermits@nt.gov.au. Include the drone's weight class and description and any CASA reference or licence number. Commercial applicants also need an ABN, a site map, when and where you'll fly, $20 million public liability insurance, workers compensation if required, and for a company an ASIC extract from the last 6 months."
+    },
+    "restrictions": {
+      "status": "stated",
+      "sources": [
+        "schedules"
+      ],
+      "text": "No flying within the Wangi Falls area or at Sandy Creek Falls: both are within 5.5 km of helicopter landing sites, and the park is very busy all day."
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "aircraft",
+      "title": "NT Government, permits to use aircraft and drones in parks",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "schedules",
+      "title": "NT Parks and Wildlife Commission, drones in parks policy and guidelines: schedules (PDF linked from the aircraft and drones page)",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ]
+}
