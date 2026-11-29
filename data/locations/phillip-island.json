@@ -1,0 +1,189 @@
+{
+  "kind": "location",
+  "id": "phillip-island",
+  "name": "Phillip Island Nature Parks",
+  "manager": "phillip-island-nature-parks",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "phillip island drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drone flying is prohibited on all Nature Parks land, including The Nobbies, Cape Woolamai, Rhyll Inlet, Summerland Peninsula, Swan Lake, Forrest Caves and Pyramid Rock, and can earn a penalty notice (Regulation 32, 2021 regulations). Commercial drone use needs a drone permit as well as a filming permit. No launches near the Penguin Parade; other spots are seasonal only, under very strict conditions.",
+      "sources": [
+        "permits",
+        "regulations",
+        "conditions",
+        "terms"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Photos and video are fine for private, non-commercial use, but not at night at the Penguin Parade. Tripods, freestanding lights and other large or professional gear need prior written approval.",
+      "sources": [
+        "terms",
+        "filming"
+      ],
+      "permit": "depends"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography on the Nature Parks' Crown land needs a permit, with proof of public liability insurance. At the Penguin Parade, permits are only for approved commercial purposes (never recreational), with low light professional gear, and only when no other option exists. Shoots are usually Monday to Thursday, avoiding weekends and holidays.",
+      "sources": [
+        "filming",
+        "conditions"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running an organised tour, lessons or recreational activity for profit on the Nature Parks' land needs a Tour Operating Licence, and so does any third party delivering part of it. Photography workshops aren't named specifically, so confirm with the Nature Parks.",
+      "sources": [
+        "permits"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings and similar ceremonies on public land managed by the Nature Parks always need a permit, even when the fee is waived. Churchill Island weddings are booked as venue packages. A paid photographer falls under commercial photography.",
+      "sources": [
+        "non-commercial",
+        "weddings",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Filming permit and parking reservation fees may apply depending on the shoot, paid before the permit period with no refunds, and site entry is included. A bond may apply. Non-commercial permits: the application fee is not refundable, fees run per financial year to 30 June, students and non-profit clubs pay $2.40 per adult and $1.60 per child, and late processing fees may apply. Other amounts are not stated on the pages read.",
+      "sources": [
+        "filming",
+        "conditions",
+        "non-commercial"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming: at least 10 business days, longer if complex arrangements are needed. Non-commercial event permits: generally two weeks to process.",
+      "sources": [
+        "filming",
+        "non-commercial"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and photography: the online permit application on the Nature Parks media and filming page. Drones and non-commercial events, including weddings: the Non-Commercial Permit Application, posted to PO Box 97, Cowes VIC 3922. Tours: the Tour Operator Licence application form; enquiries to permits@penguins.org.au.",
+      "sources": [
+        "filming",
+        "non-commercial",
+        "permits"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Penguin Parade: no photos or video by the public at night. Permitted crews film from the viewing stands only, for up to 50 minutes, one camera, professional gear (no phones or tablets), no extra lighting, at least 3 metres from wildlife, wearing a media vest and escorted by staff. No filming on Friday to Sunday nights, school holidays or public holidays. Everywhere: no feeding or handling wildlife, or filming it being fed, stay on tracks, no fires, and $10 million public liability. Fly Neighbourly Advice recommends aircraft stay above 1500 feet within one nautical mile of three sensitive wildlife sites.",
+      "sources": [
+        "conditions",
+        "terms",
+        "filming",
+        "insurance",
+        "regulations"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "No filming of matters, areas or sites significant to local Aboriginal and Torres Strait Islander communities without that community's prior approval. Images of Aboriginal or Torres Strait Islander people only with explicit permission. Restricted areas such as Aboriginal sites need permission in advance.",
+      "sources": [
+        "conditions"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The FAQ says cameras can't be used at the Penguin Parade at all. The ticket terms and the media page say no photos or video at night, after sunset.",
+      "sources": [
+        "faqs",
+        "terms",
+        "filming"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "Phillip Island Nature Parks, media and filming",
+      "url": "https://www.penguins.org.au/about/media/media-and-filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conditions",
+      "title": "Phillip Island Nature Parks, filming and photography permit conditions (PDF)",
+      "url": "https://www.penguins.org.au/assets/About/Media/Filming-and-photography-permit-conditions.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "insurance",
+      "title": "Phillip Island Nature Parks, insurance and indemnity conditions for filming permits (PDF)",
+      "url": "https://www.penguins.org.au/assets/About/Media/Insurance-and-Indemnity-Conditions-Filming-Permits.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "permits",
+      "title": "Phillip Island Nature Parks, permits and licences",
+      "url": "https://www.penguins.org.au/conservation/permits-and-licences/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "regulations",
+      "title": "Phillip Island Nature Parks, reports and regulations",
+      "url": "https://www.penguins.org.au/conservation/reports-and-regulations/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "non-commercial",
+      "title": "Phillip Island Nature Parks, non-commercial permit application (PDF)",
+      "url": "https://www.penguins.org.au/assets/conservation/regulations/Non-Commercial-Permit-Application_.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "terms",
+      "title": "Phillip Island Nature Parks, terms and conditions",
+      "url": "https://www.penguins.org.au/terms-and-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faqs",
+      "title": "Phillip Island Nature Parks, FAQs",
+      "url": "https://www.penguins.org.au/faqs/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Phillip Island Nature Parks, Churchill Island weddings",
+      "url": "https://www.penguins.org.au/about/functions/weddings/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

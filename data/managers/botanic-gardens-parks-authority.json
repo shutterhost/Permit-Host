@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "botanic-gardens-parks-authority",
+  "name": "Botanic Gardens and Parks Authority",
+  "jurisdiction": "au-wa",
+  "website": "https://www.bgpa.wa.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

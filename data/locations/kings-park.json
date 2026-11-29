@@ -1,0 +1,129 @@
+{
+  "kind": "location",
+  "id": "kings-park",
+  "name": "Kings Park and Botanic Garden",
+  "manager": "botanic-gardens-parks-authority",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "kings park drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drone flying isn't permitted. Drones can only be used by a licensed operator in approved locations, approved case by case when the shoot is booked.",
+      "sources": [
+        "filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the BGPA Bookings Officer (only commercial, wedding, student and media shoots are covered)"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a permit, whether promoting a business, a tourism campaign or a bigger production. Students (school, TAFE or university) must still book, but pay no fee. News media are covered for live crosses, government announcements and news of the day.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the BGPA Bookings Officer"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A wedding ceremony booked at a Kings Park venue includes the photography permit. Photos only (and proposals) need a wedding photography permit. Weddings always need a booking, whatever the guest numbers.",
+      "sources": [
+        "filming",
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026 (GST inclusive, reviewed annually): proposal and wedding photography $100 an hour, commercial $200 an hour, community groups $80 an hour, students and news media free. Every booking has a non-refundable $80 fee. Higher impact shoots may cost more. Pay within 14 days of the invoice or by the Wednesday before, whichever is sooner. Refunds only if cancelled more than 10 days ahead.",
+      "sources": [
+        "filming",
+        "terms",
+        "faq"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "No minimum notice stated. Bookings are taken up to two years ahead, and a booking isn't approved until written confirmation arrives.",
+      "sources": [
+        "faq",
+        "terms"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Check the venue is free with the Bookings Officer, then send the Filming and Photography Application Form (PDF) to bookings@bgpa.wa.gov.au, or call (08) 9480 3624. An invoice follows, and written confirmation once paid. Media use the separate media booking form.",
+      "sources": [
+        "filming",
+        "form"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Stay on paths and grassed areas. Credit BGPA, and carry proof of the approved booking. No wedding filming or photos on the Lotterywest Federation Walkway. The State War Memorial precinct needs written permission from RSLWA. No gazebos, tents or umbrellas, no generators without written permission, and gear beyond tables and chairs needs approval. No confetti, bubbles, coloured smoke or open flames. Venues can be unavailable during major events. The organiser must brief any hired photographer on the terms and the Botanic Gardens and Parks Regulations 1999.",
+      "sources": [
+        "filming",
+        "weddings",
+        "terms",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "BGPA (it acknowledges the Whadjuk Noongar people as traditional custodians, but states no photography guidelines)"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "filming",
+      "title": "BGPA, filming, photography and media at Kings Park",
+      "url": "https://www.bgpa.wa.gov.au/filming-photography-and-media",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "form",
+      "title": "BGPA, Kings Park filming and photography application form (PDF)",
+      "url": "https://www.bgpa.wa.gov.au/sites/default/files/2024-06/af_kp_filming%26amp%3Bphotography_0424.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "BGPA, weddings at Kings Park",
+      "url": "https://www.bgpa.wa.gov.au/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "terms",
+      "title": "BGPA, venue terms of use",
+      "url": "https://www.bgpa.wa.gov.au/venue-terms-use",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "BGPA, Kings Park venues and bookings FAQs",
+      "url": "https://www.bgpa.wa.gov.au/venues-bookings-frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

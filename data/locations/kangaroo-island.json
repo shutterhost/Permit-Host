@@ -1,0 +1,171 @@
+{
+  "kind": "location",
+  "id": "kangaroo-island",
+  "name": "Kangaroo Island (Flinders Chase National Park)",
+  "manager": "national-parks-sa",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "kangaroo island drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Flying a drone over any SA national park, conservation park or other reserve without a permit is an offence, and permits are only considered for scientific research and commercial filming. So there is no recreational flying in Flinders Chase. A commercial drone shoot is applied for as part of the filming permit.",
+      "sources": [
+        "drones",
+        "park",
+        "dew-filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for amateur filming or photography in SA's national parks.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed when the shoot is meant to promote a product or service or make money. It is issued as a Commercial Filming Agreement or Photography Permit under the National Parks and Wildlife Act 1972, and the commercial filming guidelines must be followed. News media go through the DEW media team instead.",
+      "sources": [
+        "filming",
+        "dew-filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running tours, instructional or educational courses or other activities for a fee in SA's parks needs a Commercial Tour Operator licence, from two months to five years. Three and five year licences need tourism accreditation. Applicants need $10 million public liability and send their current promotional material. Photography workshops aren't named specifically, so confirm with DEW.",
+      "sources": [
+        "cto",
+        "cto-licensed",
+        "cto-costs"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings are among the events that may need an event agreement, for example if there is a paid service, structures, amplified sound or floral arrangements brought in. Exclusive use of a site needs a separate booking. Commercial photography at an event needs a filming and photography permit.",
+      "sources": [
+        "events"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial Tour Operator licence, 1 April 2026 to 31 March 2027 (GST exempt): 2 months $304, 1 year $434, 3 years $1045, 5 years $1654. From 1 April 2027: $310, $443, $1065 and $1687. Visitor use fees are also paid per tour guest, per park, per day. Flinders Chase entry is $22.40 per person. Filming applications sent less than 14 days ahead attract late fees. Events may pay entry or hire fees and a bond. The filming permit fee itself is not stated on the pages read.",
+      "sources": [
+        "cto-costs",
+        "park",
+        "dew-filming",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 21 days is recommended, and under 14 days attracts late fees. Events: at least 8 weeks, or 12 weeks in a co-managed park. Commercial Tour Operator licence: not stated.",
+      "sources": [
+        "dew-filming",
+        "events"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including drones: the one-off projects filming and photography application form on the DEW filming page, emailed to DEW.CTOandFilming@sa.gov.au (enquiries (08) 8204 9060). Tours: the operator application form, insurance and promotional material to the same address, or call (08) 8429 7577. Events and weddings: the event agreement application form, DEW.ParksLicensingandEvents@sa.gov.au.",
+      "sources": [
+        "dew-filming",
+        "filming",
+        "cto-licensed",
+        "events"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Kangaroo Island, including Flinders Chase and Ravine des Casoars, is covered by CASA approved Special Procedures and Fly Neighbourly Advice setting minimum heights and offsets, and there are extra rules for drones near whales and seals. Admirals Arch and Remarkable Rocks can close in damaging winds. No generators. Use Phytophthora hygiene stations and stay on tracks. A filming application has to show it won't affect the park or other visitors, and permits can carry special conditions.",
+      "sources": [
+        "drones",
+        "park",
+        "dew-filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "At some places Traditional Owners' cultural protocols, such as restricted access, are promoted, and visitors are asked to respect them. Elsewhere, touch or remove nothing. Co-managed parks take longer to process filming and events; Flinders Chase isn't on the co-managed list. No photography specific cultural guideline is stated.",
+      "sources": [
+        "park",
+        "dew-filming",
+        "events"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "drones",
+      "title": "NPWS SA, drones and aircraft",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/drones-and-aircraft",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NPWS SA, photography and filming permits",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/photography-and-filming-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dew-filming",
+      "title": "SA Department for Environment and Water, filming and photography in national parks and reserves",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto",
+      "title": "NPWS SA, commercial tour operators",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-licensed",
+      "title": "NPWS SA, becoming a licensed operator",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/becoming-a-licensed-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-costs",
+      "title": "NPWS SA, commercial tour operator licence costs",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/licence-costs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "SA Department for Environment and Water, event agreements",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/event-agreements",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "park",
+      "title": "NPWS SA, Flinders Chase National Park and Ravine des Casoars Wilderness Protection Area",
+      "url": "https://www.parks.sa.gov.au/parks/flinders-chase-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

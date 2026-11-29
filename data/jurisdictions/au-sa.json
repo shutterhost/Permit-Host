@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-sa",
+  "name": "South Australia",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

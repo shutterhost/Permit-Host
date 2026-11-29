@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-vic",
+  "name": "Victoria",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
