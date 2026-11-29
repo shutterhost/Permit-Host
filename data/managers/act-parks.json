@@ -1,0 +1,37 @@
+{
+  "kind": "manager",
+  "id": "act-parks",
+  "name": "ACT Parks and Conservation Service",
+  "jurisdiction": "au-act",
+  "website": "https://www.parks.act.gov.au/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "banned",
+      "sources": [
+        "drones",
+        "cnp-plan"
+      ],
+      "text": "Flying or operating a drone, including taking off and landing, is prohibited in every ACT reserve under the Nature Conservation Act 2014. A nature conservation licence can allow drone flights for some purposes, such as conservation research, with conditions. Conservation officers may fly drones for park management. Outside reserves, CASA's rules apply."
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "drones",
+      "title": "Parks ACT, drones",
+      "url": "https://www.parks.act.gov.au/before-you-go/drones",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "cnp-plan",
+      "title": "ACT Government, Canberra Nature Park Reserve Management Plan 2021 (section 7.4.12, drones)",
+      "url": "https://www.act.gov.au/__data/assets/pdf_file/0006/2547501/canberra-nature-park-reserve-management-plan-2021.pdf",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

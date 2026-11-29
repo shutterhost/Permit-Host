@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-act",
+  "name": "Australian Capital Territory",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
