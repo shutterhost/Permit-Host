@@ -62,6 +62,14 @@ const twelveApostles: Photo = {
   focus: "50% 55%",
 };
 
+const wanakaTree: Photo = {
+  file: "wanaka-tree",
+  alt: "That Wanaka Tree standing in still water at dawn, with snow covered mountains lit pink behind, Lake Wanaka",
+  width: 1600,
+  height: 900,
+  focus: "40% 55%",
+};
+
 /** Every photo on the site is the owner's own. */
 export const CREDIT = { name: "Craig Turnbull", url: "https://ctphotography.com.au/" };
 
@@ -79,11 +87,13 @@ export const LOCATION_PHOTOS: Record<string, Photo> = {
   "sydney-opera-house": sydneyOperaHouse,
   "aoraki-mount-cook": hookerValley,
   "twelve-apostles": twelveApostles,
+  "wanaka-tree": wanakaTree,
 };
 
 /** State and region pages: a header photo, by jurisdiction id. */
 export const REGION_PHOTOS: Record<string, Photo> = {
   "au-vic": twelveApostles,
+  "nz-otago": wanakaTree,
 };
 
 /** Country hubs: a header photo and an optional second photo further down. */
