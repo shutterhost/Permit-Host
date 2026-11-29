@@ -38,20 +38,17 @@ candidate locations found drone searches carried almost all the demand, and
 Council's site, which refuses all requests (HTTP 406), even from a browser in
 Auckland.
 
-## Free and paid
+## Free, as an SEO helper for Shutter Host
 
-- Free on every page: the drone rules and the basic photo answer. That is what
-  ranks.
-- Paid, through the Hub's billing and included in the Shutter Host bundle:
-  commercial, workshop and wedding permit detail, saved locations, alerts when a
-  saved location's rules change, a permit checklist per EventHost event, and
-  renewal and lead time reminders. Standalone price to be set once the free
-  site has traffic.
+Decided 29 Nov 2026: all permit content is free, fees and lead times included.
+Search volumes are small, so a paid tier would earn little, and the full answer
+is what ranks and earns links. PermitHost brings photographers and workshop
+leaders to Shutter Host. Saved locations and rule change alerts will need a
+free Shutter Host account, so the tool also brings in sign-ups.
 
 ## Hosting
 
-permits.shutterhost.com.au, served by Railway. Paid features use the Hub's sign-in and billing, enforced on
-the server.
+permits.shutterhost.com.au, served by Railway. Account features use the Hub's sign-in, enforced on the server.
 
 ## Keeping it accurate
 
@@ -76,4 +73,5 @@ the server.
    Australia (/australia/) and New Zealand (/new-zealand/), built from the
    data; Antarctica's location page serves as its hub. Then launch the free site.
 7. Recheck script and changelog.
-8. Paid tier: saved locations, alerts, EventHost link.
+8. Free account features: saved locations and rule change alerts through the
+   Hub, and links into EventHost.

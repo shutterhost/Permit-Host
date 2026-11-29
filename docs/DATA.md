@@ -97,13 +97,11 @@ both with "confirm with the land manager":
 - Managers, jurisdictions and parents all exist, and no jurisdiction chain loops.
 - No en or em dashes and no emoji anywhere in the data.
 
-## Free and paid on the public pages
+## Everything is free
 
-`npm run build` writes the public site to `dist/`. The `cost` and `leadTime`
-fields are paid detail (`LOCKED_FIELDS` in `src/site/page.ts`): they are never
-written into a public page, and `npm test` fails if any of their text appears in
-one. Keep fees and lead times in those two fields, not in the free ones, so the
-split holds. Members will get them from the Hub, enforced on the server.
+`npm run build` writes the public site to `dist/`. Every field is shown on its
+location's page, fees and lead times included, and `npm test` fails if a
+stated field is missing from its page.
 
 ## Country hubs
 
