@@ -73,7 +73,7 @@ ${ld}
 <header class="band top-band"><div class="wrap top">
   <a class="app-brand" href="${meta.root}" aria-label="PermitHost home">
     <span class="app-brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8.75 18 5.29M14.81 10.38l6 3.46M14.81 13.62v6.93M12 15.25 6 18.71M9.19 13.62 3.19 10.16M9.19 10.38V3.45"/></svg></span>
-    Shutter<span class="text-gradient">Host</span><span class="app-brand-sub">PermitHost</span>
+    <span class="app-brand-name">Shutter<span class="text-gradient">Host</span></span><span class="app-brand-sub">PermitHost</span>
   </a>
   <nav class="toplinks"><a class="toplink" href="${meta.root}search/">Search</a><a class="toplink" href="https://hub.shutterhost.com.au/">Shutter Host</a></nav>
 </div></header>
