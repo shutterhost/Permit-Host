@@ -66,6 +66,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "karlu-karlu": { source: "capad-terrestrial", feature: "Karlu Karlu / Devils Marbles Conservation Reserve", query: "PA_ID='NT_PA36'" },
   "palm-valley": { source: "capad-terrestrial", feature: "Finke Gorge National Park", query: "PA_ID='NT_PA59'" },
   namadgi: { source: "capad-terrestrial", feature: "Namadgi National Park", query: "PA_ID='ACT_39'" },
+  bouddi: { source: "capad-terrestrial", feature: "Bouddi National Park", query: "PA_ID='NSW_N0005'" },
+  murramarang: { source: "capad-terrestrial", feature: "Murramarang National Park", query: "PA_ID='NSW_N0025'" },
   grampians: { source: "capad-terrestrial", feature: "Grampians National Park", query: "PA_ID='VIC_3316'" },
   "wilsons-promontory": { source: "capad-terrestrial", feature: "Wilsons Promontory National Park", query: "PA_ID='VIC_3308'" },
   kakadu: { source: "capad-terrestrial", feature: "Kakadu National Park", query: "PA_ID='CWTH_06'" },
