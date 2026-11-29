@@ -153,6 +153,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "murray-sunset": { source: "capad-terrestrial", feature: "Murray-Sunset National Park", query: "PA_ID='VIC_3320'" },
   "hattah-kulkyne": { source: "capad-terrestrial", feature: "Hattah-Kulkyne National Park", query: "PA_ID='VIC_3296'" },
   "little-desert": { source: "capad-terrestrial", feature: "Little Desert National Park", query: "PA_ID='VIC_3298'" },
+  "curio-bay": { source: "doc-pcl", feature: "Curio Bay Scientific Reserve", query: "NaPALIS_ID=2800551" },
+  "kahurangi": { source: "doc-pcl", feature: "Kahurangi National Park", query: "NaPALIS_ID=2799319" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
