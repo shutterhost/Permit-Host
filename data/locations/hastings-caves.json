@@ -1,0 +1,257 @@
+{
+  "kind": "location",
+  "id": "hastings-caves",
+  "name": "Hastings Caves State Reserve",
+  "preposition": "at",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "hastings caves drone",
+    "hastings caves photography",
+    "newdegate cave photography",
+    "hastings thermal springs photography",
+    "hastings caves wedding"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Hastings Caves State Reserve, the thermal pool area included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The reserve is also part of the Tasmanian Wilderness World Heritage Area, whose 2016 management plan rules out recreational and private drone use in every zone. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "park",
+        "twwha-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. Newdegate Cave can only be visited on a PWS guided tour (about 45 minutes, around 500 stairs, low lighting), and tripods, selfie sticks and backpacks aren't allowed in the cave. PWS doesn't state any other rules on photos inside the cave, such as flash, so ask the guide. No parks pass is needed to visit the reserve.",
+      "sources": [
+        "filming",
+        "faq",
+        "tours",
+        "park"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. The World Heritage Area plan allows commercial filming in every zone under a licence.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "twwha-plan"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. The World Heritage Area plan allows commercial tourism (without built infrastructure) in every zone. Commercial groups must book cave tours ahead, and each tour takes no more than 20 people. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "twwha-plan",
+        "tours",
+        "park"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Hastings Caves and Thermal Springs is one of PWS's listed wedding locations. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "No parks pass is needed. Newdegate Cave tour: adult $32, child (5 to 17) $16, concession $25.60, family $80, thermal pool included. Thermal pool only: adult $8, child $5, concession $6.40, family $25, with annual passes from $48. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "tours",
+        "park",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead. Cave tour tickets for individuals are sold on the day at the visitor centre, first in first served; arrive 45 minutes before the tour.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings",
+        "tours"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the PWS southern regional office (PWS.AdminSouth@parks.tas.gov.au). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Cave tour group bookings and local questions: Hastings Caves and Thermal Springs Visitor Centre, 754 Hastings Caves Road, Hastings, 03 6298 3209, HastingsCaves@parks.tas.gov.au.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "To protect the cave, tripods, selfie sticks, backpacks, food and drinks aren't allowed inside it. Check in at the visitor centre 45 minutes before your tour, then drive about 5 km and walk about 200 m to the cave entrance. Tours run every day except Christmas Day, hourly from 11 am to 3 pm most of the year and from 10 am to 4 pm between 26 December and 9 February. The cave's stairs and low lighting don't suit most people with limited mobility. No dogs in the reserve or the cave. No portable cookers at the pool area, and the electric barbecues switch off 30 minutes before closing. Avoid driving at night because of wildlife. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "tours",
+        "park",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The reserve is in the Tasmanian Wilderness World Heritage Area, a place of deep significance to today's Tasmanian Aboriginal community for its cultural heritage. Tree fellers found the entrance to Newdegate Cave in 1916 and 1917, and it is named after Sir Francis Newdegate, Governor of Tasmania from 1917 to 1920. Local guides began cave trips in 1919, and the road, thermal pool and cave stairs, walkway and lighting were built in the 1930s. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval before they're filmed.",
+      "sources": [
+        "park",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "weddings",
+      "text": "The weddings page says every guest, the couple included, needs a valid parks pass, but the Hastings Caves pages say no parks pass is needed to visit the reserve. Confirm with PWS when booking.",
+      "sources": [
+        "weddings",
+        "park"
+      ]
+    },
+    {
+      "field": "workshops",
+      "text": "The reserve page says cave tour bookings are needed for commercial groups, educational groups and parties of 12 or more, but the tours page says only commercial and educational groups need to book. Confirm with the visitor centre.",
+      "sources": [
+        "park",
+        "tours"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Hastings Caves State Reserve",
+      "url": "https://parks.tas.gov.au/explore-our-parks/hastings-caves-state-reserve",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tours",
+      "title": "PWS Tasmania, Hastings Caves and Thermal Springs (tours, times and fees)",
+      "url": "https://parks.tas.gov.au/explore-our-parks/hastings-caves-state-reserve/hastings-caves-and-thermal-springs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "twwha-plan",
+      "title": "PWS Tasmania, Tasmanian Wilderness World Heritage Area Management Plan 2016 (PDF), table 1.1 land tenure and table of use",
+      "url": "https://parks.tas.gov.au/Documents/TWWHA_Management_Plan_2016.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

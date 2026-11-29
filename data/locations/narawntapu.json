@@ -1,0 +1,238 @@
+{
+  "kind": "location",
+  "id": "narawntapu",
+  "name": "Narawntapu National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "narawntapu drone",
+    "narawntapu national park drone",
+    "narawntapu photography",
+    "bakers beach drone",
+    "narawntapu wombats photography",
+    "narawntapu wedding"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Narawntapu National Park, Springlawn and Bakers Beach included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. At dusk the open grassland around Springlawn is the place to watch Forester kangaroos, Bennetts wallabies and pademelons, and PWS calls the Springlawn Nature Walk ideal for birdwatching and photography; the bird hide on the lagoon is a short walk from the entrance. The 2016 management plan notes that wombat numbers around Springlawn have been cut by mange, and that the Forester kangaroo population is likely to keep falling.",
+      "sources": [
+        "filming",
+        "faq",
+        "park",
+        "plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. The management plan considers tourism proposals that fit the plan, minimise impact and don't spoil other visitors' enjoyment. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Narawntapu National Park is one of PWS's listed wedding locations. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Every guest needs a parks pass. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A parks pass is needed to enter the park, payable at the visitor centre. Camping: $18 a night for an unpowered site (Bakers Point, Koybaa, The Horse Yards) and $35 for a powered site at Springlawn, up to 6 people, 14 nights at most. The Springlawn barbecues are free. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "camping",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Local questions: Mersey Field Centre, 1349 Bakers Beach Road, Bakers Beach, 03 6428 6277, Narawntapu.Parks@parks.tas.gov.au. A temporary visitor centre is open while the main one is rebuilt; follow the signs.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Avoid driving in the park at night because of wildlife. Beaches are unpatrolled; Badger Beach has rips, take care at Griffiths Point and in the Port Sorell estuary on a falling tide, and there's no swimming in the section of Bakers Beach set aside for boats. High tides and big swells cut off parts of the beaches. Campfires only in the fireplaces at Bakers Point and The Horse Yards, never during fire bans (the park's alerts list seasonal campfire bans from 26 October 2026). No dogs or generators. Water is untreated, and there's none at Badger Beach or West Head. Private vehicles only on the formed roads, and on sections of Bakers Beach only during set hours. Hooded plovers breed on the beaches. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "camping",
+        "plan",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Narawntapu is the Aboriginal name for the Badger Head and West Head area, and it was the first Tasmanian park to go back to an Aboriginal name (it was Asbestos Range National Park until 1999). Middens, quarries and artefact scatters show long Aboriginal use, and today's Aboriginal community keeps visiting its significant sites. These sites are protected under the Aboriginal Heritage Act 1975 and must be left undisturbed, and the management plan says their locations aren't publicised unless they've been assessed with the Aboriginal community as suitable. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval first.",
+      "sources": [
+        "park",
+        "plan",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Narawntapu National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/narawntapu-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Narawntapu camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/narawntapu-national-park/narawntapu-camping",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "PWS Tasmania, Narawntapu National Park and Hawley Nature Reserve Management Plan 2016 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Narawntapu_NP_Management_Plan_2016.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

@@ -133,6 +133,15 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "lake-eyre": { source: "capad-terrestrial", feature: "Kati Thanda-Lake Eyre National Park", query: "PA_ID='SA_0227'" },
   "tower-hill": { source: "capad-terrestrial", feature: "Tower Hill Wildlife Reserve", query: "PA_ID='VIC_446'" },
   "walpole-nornalup": { source: "capad-terrestrial", feature: "Walpole-Nornalup National Park", query: "PA_ID='WA_13045'" },
+  "alpine-national-park": { source: "capad-terrestrial", feature: "Alpine National Park", query: "PA_ID='VIC_3319'" },
+  "werribee-gorge": { source: "capad-terrestrial", feature: "Werribee Gorge State Park", query: "PA_ID='VIC_3352'" },
+  "organ-pipes": { source: "capad-terrestrial", feature: "Organ Pipes National Park", query: "PA_ID='VIC_3306'" },
+  "nelson-lakes": { source: "doc-pcl", feature: "Nelson Lakes National Park", query: "NaPALIS_ID=2803471" },
+  "kepler-track": { source: "doc-pcl", feature: "Fiordland National Park", query: "NaPALIS_ID=2801633" },
+  "cape-foulwind": { source: "doc-pcl", feature: "Cape Foulwind Scenic and Recreation Reserves", query: "NaPALIS_ID IN (2808259,2808301)" },
+  "southwest-national-park": { source: "capad-terrestrial", feature: "Southwest National Park", query: "PA_ID='TAS_50252'" },
+  "hastings-caves": { source: "capad-terrestrial", feature: "Hastings Caves State Reserve", query: "PA_ID='TAS_50435'" },
+  "narawntapu": { source: "capad-terrestrial", feature: "Narawntapu National Park", query: "PA_ID='TAS_50248'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 

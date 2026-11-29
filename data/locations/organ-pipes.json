@@ -1,0 +1,232 @@
+{
+  "kind": "location",
+  "id": "organ-pipes",
+  "name": "Organ Pipes National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "organ pipes drone",
+    "organ pipes national park drone",
+    "rosette rock drone",
+    "organ pipes photography permit",
+    "organ pipes wedding"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, and the Organ Pipes picnic area and Rosette Rock pages both list no drones without a permit, so you can't fly one over the basalt columns or Jacksons Creek for fun. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map.",
+      "sources": [
+        "filming",
+        "media",
+        "picnic-area",
+        "rosette"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. A permit can cover several named dates and parks for up to six months.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. The park's 1998 management plan notes it is a regular stop for commercial bus tours and that recreation here is kept to passive activities because the park is small and its soils erode easily.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead. Organ Pipes has no named wedding rate in the fee schedule. No confetti, rice, petals or balloon releases, and nothing fixed to buildings, structures or trees.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per staff member per hour (4 hour minimum) if needed. Organ Pipes has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each site in the park isn't stated. Tour operator licence from $435.40 a year plus use fees. No entry fee is mentioned on the park's page or visitor guide.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "park",
+        "guide"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Park enquiries: Parks Victoria, 13 19 63 (Organ Pipes Road, Keilor North VIC 3036).",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park is open to vehicles daily from 8.30am to 4.30pm, extended to 6pm during daylight saving, so plan early or late shoots around those gate times. The only way in is a sealed but very steep path from the car park down to the Organ Pipes, Rosette Rock and the Tessellated Pavement; allow about an hour and a half and plan for carrying gear back up. No wood fires (gas barbecues are fine), no dogs, no camping, no horses and no firearms; Rosette Rock also lists no bikes, no fishing and no generators, and the tracks are management vehicle only. The park closes on Catastrophic fire danger days. Watch for snakes, European wasps and falling limbs. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "guide",
+        "park",
+        "walk-picnic",
+        "walk",
+        "picnic-area",
+        "rosette",
+        "plan",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Organ Pipes National Park as part of an Aboriginal cultural landscape in the traditional Country of the Wurundjeri People. The management plan records that Jacksons Creek was a boundary between two clan estates, the Marin-Bulluk and the Wurundjeri-Willam, that surveys have found Aboriginal campsites and artefacts along the creek, and that all Aboriginal sites and material are protected by law. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Organ Pipes National Park",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/organ-pipes-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk-picnic",
+      "title": "Parks Victoria, walk and picnic at Organ Pipes National Park",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/organ-pipes-national-park/things-to-do/walk-and-picnic",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "picnic-area",
+      "title": "Parks Victoria, The Organ Pipes and Picnic Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/the-organ-pipes-and-picnic-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk",
+      "title": "Parks Victoria, Organ Pipes Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/organ-pipes-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rosette",
+      "title": "Parks Victoria, Rosette Rock Visitor Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/rosette-rock-visitor-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Organ Pipes National Park visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/organ-pipes/organ-pipes-national-park-visitor-guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Organ Pipes National Park Management Plan 1998 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/organ-pipes-national-park---management-plan---1998.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
