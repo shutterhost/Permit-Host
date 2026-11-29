@@ -6,6 +6,7 @@ import {
   FIELDS,
   PERMIT_ANSWERS,
   PERMIT_FIELDS,
+  PREPOSITIONS,
   READ_METHODS,
   RECHECK_METHODS,
   type Entry,
@@ -181,6 +182,9 @@ export function validate(files: LoadedFile[], today: string): string[] {
       if (!(isString(d.manager) && ids.manager.has(d.manager))) err(`manager "${String(d.manager)}" does not exist`);
       if (!Array.isArray(d.searchTerms) || !d.searchTerms.every(isString)) err("searchTerms must be a list of words");
       if (typeof d.launch !== "boolean") err("launch must be true or false");
+      if (d.preposition !== undefined && !PREPOSITIONS.includes(d.preposition as never)) {
+        err(`preposition must be one of: ${PREPOSITIONS.join(", ")}`);
+      }
     }
 
     // Writing style, everywhere in the file.

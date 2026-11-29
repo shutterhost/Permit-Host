@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "rottnest-island",
   "name": "Rottnest Island (Wadjemup)",
+  "preposition": "on",
   "manager": "rottnest-island-authority",
   "jurisdiction": "au-wa",
   "searchTerms": [

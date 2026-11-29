@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "abel-tasman",
   "name": "Abel Tasman National Park",
+  "preposition": "in",
   "manager": "doc",
   "jurisdiction": "nz-tasman",
   "searchTerms": [

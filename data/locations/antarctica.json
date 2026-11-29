@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "antarctica",
   "name": "Antarctica",
+  "preposition": "in",
   "manager": "australian-antarctic-division",
   "jurisdiction": "aq",
   "searchTerms": [

@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "royal-national-park",
   "name": "Royal National Park",
+  "preposition": "in",
   "manager": "npws-nsw",
   "jurisdiction": "au-nsw",
   "searchTerms": [

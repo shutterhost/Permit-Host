@@ -18,7 +18,7 @@ const data = indexEntries(entries);
 
 for (const location of data.locations.values()) {
   const html = renderLocation(data, location.id, opts);
-  assert.ok(html.includes(`<h1>Can you fly a drone at ${esc(location.name)}?</h1>`), `${location.id}: no title`);
+  assert.ok(html.includes(`<h1>Can you fly a drone ${location.preposition ?? "at"} ${esc(location.name)}?</h1>`), `${location.id}: no title`);
   assert.ok(html.includes(`<link rel="canonical" href="https://example.test/${location.id}/">`), `${location.id}: no canonical`);
   assert.ok(!/[\u2013\u2014]/.test(html), `${location.id}: en or em dash on the page`);
 
@@ -91,5 +91,8 @@ for (const id of ["lake-tekapo", "antarctica"]) {
 for (const f of ["tekapo-church", "antarctica-ship", "tasman-lake", "hooker-valley"]) {
   for (const w of [800, 1600]) assert.ok(existsSync(`src/site/photos/${f}-${w}.jpg`), `missing ${f}-${w}.jpg`);
 }
+
+assert.ok(renderLocation(data, "antarctica", opts).includes("<h1>Can you fly a drone in Antarctica?</h1>"));
+assert.ok(renderLocation(data, "bruny-island", opts).includes("<h1>Can you fly a drone on Bruny Island?</h1>"));
 
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);

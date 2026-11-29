@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "kings-park",
   "name": "Kings Park and Botanic Garden",
+  "preposition": "in",
   "manager": "botanic-gardens-parks-authority",
   "jurisdiction": "au-wa",
   "searchTerms": [

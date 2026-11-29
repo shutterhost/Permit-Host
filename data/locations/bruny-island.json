@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "bruny-island",
   "name": "Bruny Island",
+  "preposition": "on",
   "manager": "parks-wildlife-tasmania",
   "jurisdiction": "au-tas",
   "searchTerms": [

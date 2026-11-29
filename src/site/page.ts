@@ -84,6 +84,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   const jurisdictions = layers.filter((e) => e.kind === "jurisdiction").reverse();
   const own = (name: FieldName) => resolved[name][0];
   const name = location.name;
+  const prep = location.preposition ?? "at";
 
   // Every source cited by what this page shows.
   const shown = new Map<string, Source>();
@@ -153,11 +154,11 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
     .map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a>. Checked ${esc(niceDate(s.checked))}.</li>`)
     .join("");
 
-  const title = `Can you fly a drone at ${name}? Drone and photo rules`;
+  const title = `Can you fly a drone ${prep} ${name}? Drone and photo rules`;
   const description = `Drones at ${name}: ${state ? DRONE_LABEL[state].toLowerCase() : "ask first"}. Photo permit rules for personal, commercial, workshop and wedding shoots, with official sources.`;
   const canonical = `${opts.siteUrl}/${locationPath(location)}`;
   const faq = [
-    { q: `Can you fly a drone at ${name}?`, f: drones },
+    { q: `Can you fly a drone ${prep} ${name}?`, f: drones },
     { q: `Do I need a permit for personal photos at ${name}?`, f: own("personal") },
     { q: `Do I need a permit for commercial photography at ${name}?`, f: own("commercial") },
   ].filter((x) => x.f.field.status === "stated");
@@ -165,7 +166,7 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   const body = `
 <section class="band"><div class="wrap">
   <p class="crumbs">${crumbs}</p>
-  <h1>Can you fly a drone at ${esc(name)}?</h1>
+  <h1>Can you fly a drone ${prep} ${esc(name)}?</h1>
   ${checked ? `<p class="checked">Checked ${esc(niceDate(checked))} against the official sources below. The land manager's word is final.</p>` : ""}
   ${LOCATION_PHOTOS[id] ? `<figure class="banner">${img(LOCATION_PHOTOS[id], "../", { eager: true, className: "banner-img" })}<figcaption>${credit()}</figcaption></figure>` : ""}
   <div class="hero">
