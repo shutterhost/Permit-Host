@@ -1,0 +1,273 @@
+{
+  "kind": "location",
+  "id": "alpine-national-park",
+  "name": "Alpine National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "alpine national park drone",
+    "mount feathertop drone",
+    "mount bogong drone",
+    "razorback drone",
+    "bogong high plains drone",
+    "wallace hut photography",
+    "alpine national park photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, and Alpine National Park is no exception, so you can't fly one over Mount Feathertop, the Razorback, Mount Bogong, the Bogong High Plains or Wallace Hut for fun. The Mount Bogong walking track pages and the Wallaces Hut walk page all list no drones without a permit. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map. The Falls Creek and Mount Hotham alpine resorts aren't Parks Victoria land, so these rules don't cover them (see restrictions).",
+      "sources": [
+        "filming",
+        "media",
+        "staircase",
+        "eskdale",
+        "wallace-walk",
+        "mount-beauty",
+        "lto"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. The Greater Alpine management plan lists commercial filming among the authorised uses it manages to limit effects on the park and its visitors. A shoot that also takes in an alpine resort needs separate approval from the resort's manager.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. Parks Victoria says it doesn't licence the alpine resorts, which are managed by Alpine Resorts Victoria, so a tour that runs through Falls Creek or Mount Hotham needs that manager's approval for the resort part.",
+      "sources": [
+        "lto",
+        "lto-toolkit"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead. Alpine National Park has no named wedding rate in the fee schedule. No confetti, rice, petals or balloon releases, and nothing fixed to buildings, structures or trees.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per staff member per hour (4 hour minimum) if needed. Alpine National Park has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each site in the park isn't stated. Tour operator licence from $435.40 a year plus use fees. The Falls to Hotham Alpine Crossing camps at Cope Hut and Dibbins Hut are $19.60 a night per tent site of up to 3 people ($17.60 concession), and must be booked. No entry fee is mentioned on the park's page.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "f2h",
+        "park"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Park enquiries: 13 19 63. For anything inside the Falls Creek or Mount Hotham resorts, ask Alpine Resorts Victoria.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Not all the high country is national park. Parks Victoria says the Falls Creek ski resort lies outside Alpine National Park, the Razorback links the park to the Mount Hotham Alpine Resort, and alpine resorts are managed by Alpine Resorts Victoria, so check their rules for anything shot inside a resort. Dinner Plain is an alpine village next to the park; who manages it isn't stated in these sources, so ask before shooting there. In the park, parts of the Bogong High Plains, Feathertop, Mount Hotham and Dinner Plain areas close for aerial deer shooting on 1 to 5 and 8 to 12 February 2027; Wallace Hut, the Razorback, Mount Feathertop, Bungalow Spur and Federation Hut stay open, and ground shooting also runs with the park left open. The Pinnacles Lookout day visitor area is closed for fire recovery works until about 22 December 2026, and parts of Humffray River, Cobberas, Macfarlane Flat and Ingeegoodbee tracks are closed. The Razorback is an exposed ridge: be fit and ready for sudden bad weather, and only experienced parties should ski it in winter; no fires, dogs, horses, bikes, generators, firearms or vehicles. The Mount Bogong tracks are steep and exposed, with snow, high winds and fog possible in any month. Wallace Hut (built 1889, the oldest surviving hut in the Victorian Alps) is a short walk from the Great Alpine Road car park: no camping or fires there, the plan bars using it for shelter or accommodation, and no dispersed camping within 200 m of it. The Falls to Hotham Alpine Crossing is walked November to April and isn't recommended June to October. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "mount-beauty",
+        "feathertop",
+        "lto",
+        "plan",
+        "park",
+        "closures-map",
+        "razorback",
+        "staircase",
+        "eskdale",
+        "wallace-hut",
+        "f2h",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Alpine National Park as part of an Aboriginal cultural landscape that includes the traditional Country of the Taungurung and Gunaikurnai Peoples. The Greater Alpine plan names the Bidawal, Dhudhuroa, Gunaikurnai, Jaithmathang, Mitambuta, Monero-Ngarigo, Ngarigu-Currawong, Taungurung, Waywurru and Wurundjeri as the First People of the Victorian Alps, and records that the Gunaikurnai hold native title over Crown land in part of the planning area, from west Gippsland east to the Snowy River and north to the Great Dividing Range. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Alpine National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mount-beauty",
+      "title": "Parks Victoria, Mount Beauty and Bogong High Plains (Alpine National Park)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/attractions/mount-beauty-bogong-high-plains",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "feathertop",
+      "title": "Parks Victoria, Bright, Feathertop and Dinner Plain (Alpine National Park)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/attractions/bright-feathertop-dinner-plain",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "closures-map",
+      "title": "Parks Victoria, Alpine National Park aerial deer control access information (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/coc-uploads/alpine-national-park-information_21102026222523151.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "razorback",
+      "title": "Parks Victoria, The Razorback Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/the-razorback-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "staircase",
+      "title": "Parks Victoria, Mt Bogong via The Staircase Spur Walking Track site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/mt-bogong-via-the-staircase-spur-walking-track",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eskdale",
+      "title": "Parks Victoria, Mt Bogong via Eskdale Spur Walking Track site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/mt-bogong-via-eskdale-spur-walking-track",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wallace-hut",
+      "title": "Parks Victoria, Wallace Hut site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/wallace-hut",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wallace-walk",
+      "title": "Parks Victoria, Wallaces Hut walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/wallaces-hut-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "f2h",
+      "title": "Parks Victoria, Falls to Hotham Alpine Crossing",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/alpine-national-park/things-to-do/falls-to-hotham-alpine-crossing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Greater Alpine National Parks Management Plan 2016 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/greater-alpine-national-parks---management-plan-with-maps---2016.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

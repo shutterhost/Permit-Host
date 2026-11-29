@@ -133,6 +133,9 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "lake-eyre": { source: "capad-terrestrial", feature: "Kati Thanda-Lake Eyre National Park", query: "PA_ID='SA_0227'" },
   "tower-hill": { source: "capad-terrestrial", feature: "Tower Hill Wildlife Reserve", query: "PA_ID='VIC_446'" },
   "walpole-nornalup": { source: "capad-terrestrial", feature: "Walpole-Nornalup National Park", query: "PA_ID='WA_13045'" },
+  "alpine-national-park": { source: "capad-terrestrial", feature: "Alpine National Park", query: "PA_ID='VIC_3319'" },
+  "werribee-gorge": { source: "capad-terrestrial", feature: "Werribee Gorge State Park", query: "PA_ID='VIC_3352'" },
+  "organ-pipes": { source: "capad-terrestrial", feature: "Organ Pipes National Park", query: "PA_ID='VIC_3306'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
