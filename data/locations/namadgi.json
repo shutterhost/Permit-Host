@@ -1,0 +1,83 @@
+{
+  "kind": "location",
+  "id": "namadgi",
+  "name": "Namadgi National Park",
+  "preposition": "in",
+  "manager": "act-parks",
+  "jurisdiction": "au-act",
+  "searchTerms": [
+    "namadgi drone",
+    "namadgi national park drone",
+    "canberra national park drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "banned",
+      "sources": [
+        "park",
+        "drones"
+      ],
+      "text": "Drones are not permitted in Namadgi National Park. Flying a drone, including taking off and landing, is prohibited in every ACT nature reserve; a nature conservation licence can allow it for purposes such as conservation research."
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "commercial": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "cost": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "leadTime": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "drones"
+      ],
+      "text": "Drone flights for purposes such as conservation research need a nature conservation licence under the Nature Conservation Act 2014. How to apply for filming, photography or events isn't stated on the pages we have, so ask ACT Parks."
+    },
+    "restrictions": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "ACT Parks and Conservation Service"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks ACT, Namadgi National Park",
+      "url": "https://www.parks.act.gov.au/find-a-nature-park/namadgi-national-park",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "drones",
+      "title": "Parks ACT, drones",
+      "url": "https://www.parks.act.gov.au/before-you-go/drones",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}
