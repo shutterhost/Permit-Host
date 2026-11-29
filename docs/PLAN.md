@@ -34,7 +34,9 @@ candidate locations found drone searches carried almost all the demand, and
 - Hubs (3): drone rules in Australian national parks, in New Zealand, and in
   Antarctica
 
-10 of the 24 are researched and in `data/locations/`.
+23 of the 24 are researched and in `data/locations/`. Piha waits on Auckland
+Council's site, which refuses all requests (HTTP 406), even from a browser in
+Auckland.
 
 ## Free and paid
 
@@ -70,6 +72,7 @@ the server.
    build from the data with FAQ and breadcrumb schema, a sitemap and robots.txt.
    Still to come: maps with park boundaries from official data, land manager
    and state pages, and search. Deployed on Railway.
-6. The remaining 14 locations and the 3 hubs, then launch the free site.
+6. The remaining 14 locations: 13 done, Piha waiting. Then the 3 drone hubs,
+   and launch the free site.
 7. Recheck script and changelog.
 8. Paid tier: saved locations, alerts, EventHost link.
