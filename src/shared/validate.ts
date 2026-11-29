@@ -4,6 +4,8 @@
 import {
   DRONE_STATES,
   FIELDS,
+  PERMIT_ANSWERS,
+  PERMIT_FIELDS,
   READ_METHODS,
   RECHECK_METHODS,
   type Entry,
@@ -50,6 +52,7 @@ function checkField(
   name: FieldName,
   field: unknown,
   sourceIds: Set<string>,
+  isLocation: boolean,
   err: (msg: string) => void,
 ): void {
   if (!isObject(field)) return err(`rules.${name} must be an object`);
@@ -69,6 +72,15 @@ function checkField(
       }
     } else if (f.droneState !== undefined) {
       err(`rules.${name} has droneState, which only the drones field takes`);
+    }
+    if (PERMIT_FIELDS.includes(name as never)) {
+      if (f.permit === undefined) {
+        if (isLocation) err(`rules.${name} needs permit, one of: ${PERMIT_ANSWERS.join(", ")}`);
+      } else if (!PERMIT_ANSWERS.includes(f.permit as never)) {
+        err(`rules.${name}.permit must be one of: ${PERMIT_ANSWERS.join(", ")}`);
+      }
+    } else if (f.permit !== undefined) {
+      err(`rules.${name} has permit, which only ${PERMIT_FIELDS.join(", ")} take`);
     }
   } else if (f.status === "not-stated") {
     if (!isString(f.ask)) err(`rules.${name} is not stated, so it needs "ask" (who to ask)`);
@@ -135,7 +147,7 @@ export function validate(files: LoadedFile[], today: string): string[] {
         if (!FIELDS.includes(key as FieldName)) err(`rules.${key} is not a known field`);
       }
       for (const name of FIELDS) {
-        if (d.rules[name] !== undefined) checkField(name, d.rules[name], sourceIds, err);
+        if (d.rules[name] !== undefined) checkField(name, d.rules[name], sourceIds, file.kind === "location", err);
         else if (file.kind === "location") err(`rules.${name} is missing: state it, or mark it not stated`);
       }
     }

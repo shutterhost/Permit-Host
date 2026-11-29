@@ -18,7 +18,8 @@
       "text": "General ground-based photography and videography for personal use is welcomed.",
       "sources": [
         "filming"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -26,7 +27,8 @@
       "sources": [
         "filming",
         "guidelines"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "not-stated",
@@ -37,7 +39,8 @@
       "text": "Wedding photographers and videographers need a commercial filming permit.",
       "sources": [
         "filming"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",

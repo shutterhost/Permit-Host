@@ -24,7 +24,8 @@
       "sources": [
         "filming",
         "faq"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -34,14 +35,16 @@
         "commercial-licence",
         "enthusiast",
         "faq"
-      ]
+      ],
+      "permit": "licence"
     },
     "workshops": {
       "status": "stated",
       "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need an activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. Photography workshops aren't named specifically, so confirm with PWS.",
       "sources": [
         "leases"
-      ]
+      ],
+      "permit": "licence"
     },
     "weddings": {
       "status": "stated",
@@ -49,7 +52,8 @@
       "sources": [
         "weddings",
         "faq"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",

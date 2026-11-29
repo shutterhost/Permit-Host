@@ -28,7 +28,8 @@
       "sources": [
         "film",
         "fee-schedule"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "not-stated",
@@ -40,7 +41,8 @@
       "sources": [
         "weddings",
         "wedding-guide"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",

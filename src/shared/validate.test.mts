@@ -84,6 +84,18 @@ test("only the drones field takes a drone state", () =>
     "only the drones field",
   ));
 
+test("a location's permit fields need a permit answer", () =>
+  expectError(
+    withLocation((d) => (d.rules.commercial = { status: "stated", text: "Needs approval.", sources: ["s1"] })),
+    "rules.commercial needs permit",
+  ));
+
+test("only permit fields take a permit answer", () =>
+  expectError(
+    withLocation((d) => (d.rules.cost = { status: "stated", text: "Free.", sources: ["s1"], permit: "no" })),
+    "has permit",
+  ));
+
 test("an unknown field fails", () =>
   expectError(withLocation((d) => (d.rules.parking = { status: "not-stated", ask: "x" })), "not a known field"));
 

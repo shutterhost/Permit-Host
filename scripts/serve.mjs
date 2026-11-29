@@ -1,0 +1,59 @@
+// npm start: serves the built site in dist/ on $PORT (Railway sets it).
+// Plain Node with no dependencies. Static files only, with security headers.
+
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+import { extname, join, normalize, resolve, sep } from "node:path";
+
+const root = resolve("dist");
+const port = Number(process.env.PORT) || 3000;
+
+const TYPES = {
+  ".html": "text/html; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
+};
+
+const HEADERS = {
+  "Content-Security-Policy": "default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Strict-Transport-Security": "max-age=31536000",
+};
+
+async function send(res, status, file) {
+  const body = await readFile(file);
+  res.writeHead(status, {
+    ...HEADERS,
+    "Content-Type": TYPES[extname(file)] ?? "application/octet-stream",
+    "Cache-Control": extname(file) === ".css" ? "public, max-age=3600" : "public, max-age=300",
+  });
+  res.end(body);
+}
+
+createServer(async (req, res) => {
+  try {
+    if (req.method !== "GET" && req.method !== "HEAD") {
+      res.writeHead(405, { ...HEADERS, Allow: "GET, HEAD" }).end();
+      return;
+    }
+    const path = decodeURIComponent(new URL(req.url ?? "/", "http://x").pathname);
+    if (path === "/health") {
+      res.writeHead(200, { ...HEADERS, "Content-Type": "text/plain" }).end("ok");
+      return;
+    }
+    // No empty segments: stops "/%2Fexample.com" redirecting off site.
+    if (path.includes("//") || path.includes("\\")) throw new Error("bad path");
+    // Folder pages live at /name/; send /name to /name/.
+    if (!extname(path) && !path.endsWith("/")) {
+      res.writeHead(301, { ...HEADERS, Location: `${path}/` }).end();
+      return;
+    }
+    const file = normalize(join(root, path.endsWith("/") ? `${path}index.html` : path));
+    if (file !== root && !file.startsWith(root + sep)) throw new Error("outside dist");
+    await send(res, 200, file);
+  } catch {
+    res.writeHead(404, { ...HEADERS, "Content-Type": "text/plain; charset=utf-8" }).end("Not found");
+  }
+}).listen(port, () => console.log(`PermitHost serving dist/ on port ${port}`));

@@ -22,7 +22,8 @@
       "text": "No permit stated. DOC concessions cover filming for commercial purposes.",
       "sources": [
         "filming"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -31,7 +32,8 @@
         "filming",
         "news-media",
         "business"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "stated",
@@ -39,20 +41,22 @@
       "sources": [
         "guiding",
         "conforming"
-      ]
+      ],
+      "permit": "yes"
     },
     "weddings": {
       "status": "not-stated",
-      "ask": "DOC (its Other activities category, from $740 + GST, may apply)"
+      "ask": "DOC (its Other activities category may apply)"
     },
     "cost": {
       "status": "stated",
-      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green) or $2,450 (orange) plus a $360 management fee, then $250 half day or $500 full day.",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing from $180 (green) or $2,450 (orange) plus a $360 management fee, then $250 half day or $500 full day. Other activities (form 7a, possibly covering weddings) from $740 + GST one-off minimum.",
       "sources": [
         "filming",
         "guiding",
         "fees",
-        "drones-com"
+        "drones-com",
+        "other"
       ]
     },
     "leadTime": {
@@ -176,6 +180,14 @@
       "id": "drones-com",
       "title": "DOC, commercial drone use",
       "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
       "checked": "2026-11-29",
       "readBy": "fetched",
       "recheck": "auto"

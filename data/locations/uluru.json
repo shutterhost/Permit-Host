@@ -26,7 +26,8 @@
         "photography",
         "media-guide",
         "culture"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -34,7 +35,8 @@
       "sources": [
         "media-guide",
         "media-centre"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "stated",
@@ -42,7 +44,8 @@
       "sources": [
         "permits",
         "media-guide"
-      ]
+      ],
+      "permit": "yes"
     },
     "weddings": {
       "status": "stated",
@@ -50,7 +53,8 @@
       "sources": [
         "media-guide",
         "permits"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",

@@ -48,7 +48,7 @@ candidate locations found drone searches carried almost all the demand, and
 
 ## Hosting
 
-Its own subdomain. Paid features use the Hub's sign-in and billing, enforced on
+permits.shutterhost.com.au, served by Railway. Paid features use the Hub's sign-in and billing, enforced on
 the server.
 
 ## Keeping it accurate
@@ -66,8 +66,10 @@ the server.
 2. Keyword research: done.
 3. Data schema and validator: done (this repo).
 4. First 10 entries: done.
-5. Static site on its own subdomain: location, land manager and state pages,
-   search, schema markup, sitemap.
+5. Static site on its own subdomain: started. Location pages and the home page
+   build from the data with FAQ and breadcrumb schema, a sitemap and robots.txt.
+   Still to come: maps with park boundaries from official data, land manager
+   and state pages, and search. Deployed on Railway.
 6. The remaining 14 locations and the 3 hubs, then launch the free site.
 7. Recheck script and changelog.
 8. Paid tier: saved locations, alerts, EventHost link.

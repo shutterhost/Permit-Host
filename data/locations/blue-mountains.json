@@ -25,7 +25,8 @@
       "sources": [
         "filming",
         "policy"
-      ]
+      ],
+      "permit": "no"
     },
     "commercial": {
       "status": "stated",
@@ -33,7 +34,8 @@
       "sources": [
         "filming",
         "more-info"
-      ]
+      ],
+      "permit": "yes"
     },
     "workshops": {
       "status": "stated",
@@ -42,7 +44,8 @@
         "tour-policy",
         "eco-pass",
         "eco-handbook"
-      ]
+      ],
+      "permit": "licence"
     },
     "weddings": {
       "status": "stated",
@@ -51,7 +54,8 @@
         "filming",
         "events-policy",
         "host-event"
-      ]
+      ],
+      "permit": "yes"
     },
     "cost": {
       "status": "stated",
