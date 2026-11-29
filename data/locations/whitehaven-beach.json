@@ -1,0 +1,140 @@
+{
+  "kind": "location",
+  "id": "whitehaven-beach",
+  "name": "Whitehaven Beach (Whitsunday Islands National Park)",
+  "manager": "qpws",
+  "jurisdiction": "au-qld",
+  "searchTerms": [
+    "whitehaven beach drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Allowed with conditions. On the island national park, a drone up to 2 kg (with attachments) can be used for commercial filming without a permit; over 2 kg needs a QPWS permit. Over the water, the Marine Park low impact rules apply: under 5 kg, out of aircraft exclusion areas, at least 20 m from turtles, 30 m from dugongs and 75 m from seabirds. CASA rules are harder here: helicopters and seaplanes land on a marked landing area in the middle of the beach, and Hamilton Island airport is close. Birds of prey have attacked drones at the Tongue Point lookout.",
+      "sources": [
+        "whitsundays",
+        "guidelines"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "Recreational visitors don't need a QPWS permit to visit the island national parks. Photos in the Marine Park need no permission if they are low impact: hand-held or free-standing gear, no disturbing wildlife, nothing left behind.",
+      "sources": [
+        "whitsundays",
+        "guidelines"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "On the island national park: 10 people or fewer, hand-held gear only and no structures needs no permit, but you must lodge an online filming and photography notification before entering. More than 10 people, structures (tables, props, lighting, shade) or a drone over 2 kg needs a QPWS permit. In the Marine Park, filming that isn't low impact needs a Marine Parks permit, and beach (intertidal) work may need one because of crowding and amenity.",
+      "sources": [
+        "whitsundays",
+        "guidelines"
+      ],
+      "permit": "depends"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided tours on the island national parks need a QPWS Commercial Activity Permit, and each operator needs their own (you can't work under another operator's). The vessel or aircraft that gets you there needs a Marine Parks permit. Commercial users at Whitehaven may only use the day use facilities, not the campground.",
+      "sources": [
+        "whitsundays"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Small beach weddings without large groups or structures may count as low impact and may not need a permit; ask QPWS first. Larger weddings and other commercial events need a QPWS permit, with the southern end of the beach the preferred spot. The managers suggest booking an operator already permitted for events at Whitehaven. No glass, amplified music, fire or plants.",
+      "sources": [
+        "whitsundays"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Marine Parks permit assessment fee 2026: $980 (fewer than 25 passengers), $1,410 (25 to 50), $2,560 (51 to 100), non-refundable, due within 21 days of the fee notice. Guided tour operators also pay QPWS daily site fees each quarter. QPWS filming permit fees not stated.",
+      "sources": [
+        "fee",
+        "whitsundays"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "The QPWS filming and photography notification is due at least 14 days before entering a QPWS area. Lead time for a full permit not stated, so ask for a pre-lodgement meeting as early as possible.",
+      "sources": [
+        "whitsundays"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Island national park permits and notifications through QPWS Online Services (the Parks and Forests Permits Hub). Free pre-lodgement meeting: permitsGBR@des.qld.gov.au. Marine Parks: assessments@gbrmpa.gov.au, then the Reef Authority's permit application with the filming checklist.",
+      "sources": [
+        "whitsundays",
+        "checklist"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The northern end of the beach is a protected area for endorsed commercial operators only. Don't set up in front of the campground. Drone exclusions over nearby significant bird sites (Gulnare Inlet on Whitsunday Island all year, others seasonal). Strict island biosecurity: clean gear and check for seeds and pests. No strobe lighting or pyrotechnics.",
+      "sources": [
+        "whitsundays",
+        "guidelines"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Traditional Owners of the Whitsundays keep strong connections to the area. Don't touch or disturb cultural sites. Consider Traditional Owner cultural heritage and how it is shown in images, and tell the Reef Authority about any engagement with Traditional Owners in a filming application (the Ask First guide is recommended).",
+      "sources": [
+        "whitsundays",
+        "recreational",
+        "guidelines",
+        "checklist"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "whitsundays",
+      "title": "GBRMPA and QPWS, guide to tourism operations and other commercial activities in the Whitsundays (2022)",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/88c627bb-acb7-4cc6-bcf3-813653aecb80/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "recreational",
+      "title": "GBRMPA, visiting the Whitsundays: a guide for recreational visitors (2021)",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/d0c25bb5-df7d-4bc2-a04a-d6bbe2560fd2/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guidelines",
+      "title": "GBRMPA, photography, filming and sound recording guidelines, Revision 1 (2019)",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/ddfb4e3d-afc8-40dd-afab-b7c847f851e5/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee",
+      "title": "GBRMPA, permit application assessment fee 2026",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/9fdb7ba0-ad51-4e46-8fdd-ad217e43d8f0/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "checklist",
+      "title": "GBRMPA, filming application checklist",
+      "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/069fd138-8f99-4755-b85a-2ac4a83f2f29/content",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

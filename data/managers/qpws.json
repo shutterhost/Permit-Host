@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "qpws",
+  "name": "Queensland Parks and Wildlife Service",
+  "jurisdiction": "au-qld",
+  "website": "https://parks.qld.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
