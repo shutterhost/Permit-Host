@@ -1,0 +1,185 @@
+{
+  "kind": "location",
+  "id": "karijini",
+  "name": "Karijini National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "karijini drone",
+    "karijini national park drone",
+    "karijini gorges drone",
+    "karijini photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational flying needs no DBCA approval in most of the park, but drones aren't allowed in the Karijini gorges or the areas immediately around them without written lawful authority, which is generally only considered for commercial work. Everywhere else follow CASA's rules (30 m from people, never over them), don't disturb wildlife or other visitors, respect Aboriginal culture and heritage, keep clear of burns and emergencies, and email the Karratha office (karratha.admin@dbca.wa.gov.au) before each flight. Commercial pilots need a filming licence or lawful authority, must show pilot identification signage (supplied by the Senior Ranger) when flying at designated recreation sites, and can ask the Senior Ranger on (08) 9189 8147 about flight restrictions. Licensed tour operators must keep drones out of gorges and 100 m back from gorge mouths and rims.",
+      "sources": [
+        "drone-faq",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and only go where the public can.",
+      "sources": [
+        "filming-handbook"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. Crews must also contact the Karijini Senior Ranger before filming, and Indigenous knowledge, artefacts, cultural material and stories in the Karijini Visitor Centre can't be reproduced without the Karijini Park Council's written consent.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators in Karijini can only camp at Dales Gorge Campground or the Karijini Eco Retreat, can't use solid fuel fires, and must register with the visitor centre and hold abseil and climbing accreditation before taking groups on Class 6 trails.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. No Karijini specific wedding rules are published.",
+      "sources": [
+        "filming-handbook",
+        "activities"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people, $10 per motorcycle; filming authority holders don't pay entry. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each. No separate drone fee is published.",
+      "sources": [
+        "park",
+        "filming",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: apply at least four weeks ahead, and give the Karijini Senior Ranger details of the visit at least 7 working days before filming starts. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Karijini Senior Ranger: (08) 9189 8147 or karijini@dbca.wa.gov.au. Karratha Parks and Wildlife Office: (08) 9182 2000.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Don't enter the gorges in wet weather, and leave at once if it rains: flash floods happen. Stay back from cliff edges (about 100 m high, with loose rock). Blue asbestos is present in Yampire and Wittenoom gorges. Don't dive or jump into water, and no glass or alcohol in any gorge. Access above Fern Pool isn't permitted, and you shouldn't climb or jump from the falls or the ledges around Circular Pool. Abseiling, canyoning and camping outside designated areas need Parks and Wildlife Service permission. Commercial images must not promote unsafe behaviour such as climbing or descending waterfalls or jumping into water holes. No dogs or other pets, and never feed dingoes. $10 million public liability for commercial work.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA's pages name the Traditional Owners as the Banyjima, Kurrama and Innawonga people, the Banjima, Innawongka and Eastern Guruma people, or the Banyjima, Yinhawangka and Kurrama people. Fern Pool and Circular Pool are among many places special to Aboriginal people, so enter the water quietly. Indigenous knowledge, artefacts and stories in the visitor centre are the Traditional Owners' intellectual property and can't be reproduced without the Karijini Park Council's written consent. Filming Aboriginal cultural content needs written consent from the relevant Native Title group or Traditional Owners.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The Karijini drone FAQ says recreational flying needs no approval except in and around the gorges, but the March 2026 visitor guide says only that unauthorised drone use is prohibited, without saying where. Confirm with DBCA's Karratha office before flying.",
+      "sources": [
+        "drone-faq",
+        "visitor-guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Karijini National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/karijini-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drone-faq",
+      "title": "DBCA, drones in Karijini National Park (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/sites/default/files/2024-04/karijini-national-park-drone-faq.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Karijini National Park visitor guide, March 2026 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/5205/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 8.3 Karijini National Park",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 11.8 Karijini National Park",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

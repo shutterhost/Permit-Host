@@ -52,8 +52,9 @@ A field is one of two things:
 
 A stated field cites at least one id from the file's own `sources`. On a
 location, `personal`, `commercial`, `workshops` and `weddings` also carry a one
-word `permit` answer for the page's quick table: `no`, `yes`, `licence` or
-`depends`. A field no
+word `permit` answer for the page's quick table: `no`, `yes`, `licence`,
+`depends`, or `not-allowed` when the land manager won't issue a permit for it
+at all. A field no
 official source states is `not-stated`, with who to ask. Gaps are shown on the
 page, never filled in.
 

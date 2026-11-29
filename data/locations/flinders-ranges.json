@@ -1,0 +1,185 @@
+{
+  "kind": "location",
+  "id": "flinders-ranges",
+  "name": "Ikara-Flinders Ranges National Park",
+  "preposition": "in",
+  "manager": "national-parks-sa",
+  "jurisdiction": "au-sa",
+  "searchTerms": [
+    "flinders ranges drone",
+    "wilpena pound drone",
+    "ikara flinders ranges drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Flying a drone over any SA national park, conservation park or other reserve without a permit is an offence, and permits are only considered for scientific research and commercial filming. So there is no recreational flying in Ikara-Flinders Ranges National Park, Wilpena Pound included. A commercial drone shoot is applied for as part of the filming permit, and the park has its own filming application form.",
+      "sources": [
+        "drones",
+        "dew-filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for amateur filming or photography in SA's national parks.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A permit is needed when the shoot is meant to promote a product or service or make money. It is issued as a Commercial Filming Agreement or Photography Permit under the National Parks and Wildlife Act 1972, and the commercial filming guidelines must be followed. Ikara-Flinders Ranges has its own application form and filming information pack. News media go through the DEW media team instead.",
+      "sources": [
+        "filming",
+        "dew-filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Anyone running tours, instructional or educational courses or other activities for a fee in SA's parks needs a Commercial Tour Operator licence, from two months to five years. Three and five year licences need tourism accreditation. Applicants need $10 million public liability and send their current promotional material. Photography workshops aren't named specifically, so confirm with DEW.",
+      "sources": [
+        "cto",
+        "cto-licensed",
+        "cto-costs"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Weddings are among the events that may need an event agreement, for example if there is a paid service, structures, amplified sound or floral arrangements brought in. Ikara-Flinders Ranges is co-managed, so extra approvals may be needed. Exclusive use of a site needs a separate booking, and the Old Wilpena Woolshed can be hired. Commercial photography at an event needs a filming and photography permit.",
+      "sources": [
+        "events",
+        "park"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Commercial Tour Operator licence, 1 April 2026 to March 2027 (GST exempt): 2 months $304, 1 year $434, 3 years $1045, 5 years $1654. From 1 April 2027: $310, $443, $1065 and $1687. Tour operators pay visitor use fees per guest, per park, per day instead of vehicle entry. Vehicle entry is $14.40 per vehicle, camping from $12.30 a night. Old Wilpena Woolshed hire $149 for the first day, $90 each extra day, portable toilet $57 a day. Filming applications sent less than 14 days ahead attract late fees. Events may pay entry or hire fees and a bond. The filming permit fee itself is not stated on the pages read.",
+      "sources": [
+        "cto-costs",
+        "park",
+        "dew-filming",
+        "events"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming and photography: at least 21 days is recommended, under 14 days attracts late fees, and co-managed parks like this one can take longer, so make contact early. Events: at least 12 weeks, as a co-managed park. Commercial Tour Operator licence: not stated.",
+      "sources": [
+        "dew-filming",
+        "events"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including drones: the Ikara-Flinders Ranges National Park permit application form and filming information pack on the DEW filming page, sent to DEW.CTOandFilming@sa.gov.au (enquiries (08) 8204 9060). Tours: the operator application form, insurance and promotional material to the same address, or call (08) 8429 7577. Events and weddings: the event agreement application form, DEW.ParksLicensingandEvents@sa.gov.au. Park office: Port Augusta, (08) 8648 5300.",
+      "sources": [
+        "dew-filming",
+        "filming",
+        "cto-licensed",
+        "cto-costs",
+        "events",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs. Aircraft can't land or take off in the park. The park closes on Catastrophic Fire Danger days and may close on Extreme ones. The St Mary Peak, Malloga Falls and Mount Ohlssen-Bagge hikes are closed for summer, from 6pm 30 November 2026 to 6am 1 March 2027. Wood fires are banned from 15 October 2026 to 24 March 2027, and in Wilpena Pound all fires are banned year round except gas at Wilcolo Camp. No generators (except where permitted), chainsaws or firearms. Stay on designated trails and obey 'No public access' signs. A filming application has to show it won't affect the park or other visitors, and permits can carry special conditions.",
+      "sources": [
+        "park",
+        "summer-closure",
+        "drones",
+        "dew-filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park is co-managed by a board of Adnyamathanha and DEW representatives; the Adnyamathanha are its traditional custodians. They ask visitors not to climb to the summit of St Mary Peak, which is central to their creation story (Tanderra Saddle is the shorter option). Yura Mulka (Sacred Canyon) is restricted access and visited on an Adnyamathanha guided tour booked through a tour operator. Akurra Adnya (Arkaroo Rock) and the Perawurtina site hold significant rock paintings and engravings, and the Adnyamathanha ask that places of cultural importance be treated with respect. Co-managed parks take longer to process filming and events. No photography specific cultural guideline is stated on the pages read.",
+      "sources": [
+        "park",
+        "dew-filming",
+        "events"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "NPWS SA, Ikara-Flinders Ranges National Park",
+      "url": "https://www.parks.sa.gov.au/parks/ikara-flinders-ranges-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "summer-closure",
+      "title": "NPWS SA, Ikara-Flinders Ranges trails summer closure",
+      "url": "https://www.parks.sa.gov.au/know-before-you-go/closures-and-alerts/ikara-trails-summer-closure",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "NPWS SA, drones and aircraft",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/drones-and-aircraft",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NPWS SA, photography and filming permits",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/photography-and-filming-permits",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "dew-filming",
+      "title": "SA Department for Environment and Water, filming and photography in national parks and reserves",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto",
+      "title": "NPWS SA, commercial tour operators",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-licensed",
+      "title": "NPWS SA, becoming a licensed operator",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/becoming-a-licensed-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cto-costs",
+      "title": "NPWS SA, commercial tour operator licence costs",
+      "url": "https://www.parks.sa.gov.au/permits-and-licences/commercial-tour-operators/licence-costs",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "SA Department for Environment and Water, event agreements",
+      "url": "https://www.environment.sa.gov.au/licences-and-permits/event-agreements",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

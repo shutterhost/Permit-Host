@@ -1,0 +1,207 @@
+{
+  "kind": "location",
+  "id": "dandenong-ranges",
+  "name": "Dandenong Ranges National Park",
+  "preposition": "in the",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "dandenong ranges drone",
+    "dandenongs drone",
+    "1000 steps drone",
+    "dandenong ranges photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed anywhere on Parks Victoria land, and that includes this park. Commercial drone filming is only possible if a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map.",
+      "sources": [
+        "filming",
+        "media"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. The management plan allows commercial filming and photography in every zone of the park with Parks Victoria authorisation.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. The plan allows licensed tours in every zone except the small education zone.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Parks Victoria doesn't accept any wedding ceremony or wedding photography bookings in Dandenong Ranges National Park, so plan wedding shoots elsewhere. Dandenong Ranges Gardens, which Parks Victoria lists separately, have their own wedding form and rates.",
+      "sources": [
+        "park",
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "not-allowed"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. No wedding rate, as the park takes no wedding bookings (Dandenong Ranges Gardens: ceremony and photography $724.70 for 2 hours, photography only $225 for 1 hour). Tour operator licence from $435.40 a year plus use fees.",
+      "sources": [
+        "fee-schedule",
+        "park",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour operator applications through ParkConnect. Filming: events@parks.vic.gov.au or 13 19 63. Park enquiries: 13 19 63.",
+      "sources": [
+        "filming",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The whole park, 1000 Steps included, closes on days when the Fire Danger Rating is Extreme or above and in severe weather. Vehicle gates at the picnic grounds have set hours: Ferntree Gully (1000 Steps) 6am to 9pm, Doongalla and One Tree Hill 6am to 9pm in daylight saving and 6am to 6pm otherwise, Valley and Eagles Nest 9am to 6pm in daylight saving and 9am to 4pm otherwise. Georges Track at the Herman Track intersection is closed to vehicles (walkers and horses only). The park page says dogs aren't allowed. No camping, and no fishing or firewood collection.",
+      "sources": [
+        "park",
+        "plan"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park is in the traditional Country of the Wurundjeri People of the Woiwurrung language group. The management plan says a number of Aboriginal places have been recorded in the park and are protected by law, and that some landscape features may be part of Wurundjeri Dreaming. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The park page says dogs aren't allowed in the park, but the visitor guide (May 2017) and the management plan (amended 2017) allow dogs on a lead on the Tan Track loop in Sherbrooke and in the Mount Dandenong Arboretum. Confirm with Parks Victoria.",
+      "sources": [
+        "park",
+        "guide",
+        "plan"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "The park page says the park closes on Extreme or above fire danger days and gives Doongalla gates as 6am to 9pm in daylight saving, while the visitor guide (May 2017) says it closes on Total Fire Ban days, Severe fire danger or strong winds and gives Doongalla gates as 9am to 6pm. Confirm with Parks Victoria.",
+      "sources": [
+        "park",
+        "guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Dandenong Ranges National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/dandenong-ranges-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Dandenong Ranges National Park visitor guide, May 2017 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/dandenong-ranges-national-park/dandenong-ranges-national-park-visitor-guide-overview.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Dandenong Ranges National Park Management Plan 2006, amended 2017 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/dandenong-ranges-national-park---management-plan---2006---amended-2017.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
