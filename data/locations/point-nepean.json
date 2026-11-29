@@ -1,0 +1,273 @@
+{
+  "kind": "location",
+  "id": "point-nepean",
+  "name": "Point Nepean National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "point nepean drone",
+    "fort nepean drone",
+    "point nepean photography permit",
+    "quarantine station point nepean wedding",
+    "point nepean wedding photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Signs at Fort Nepean and the Quarantine Station say no drones without a permit, the visitor guide lists remote controlled drones among the activities that need one, and recreational drones aren't allowed on any Parks Victoria land. Commercial drone filming is only possible if a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map. For events and weddings, the Point Nepean event prospectus treats drones as aircraft activity: daylight only, with an aircraft operations plan, pilot licences, operator certificate, insurance, a job safety analysis and CASA area approval if needed.",
+      "sources": [
+        "fort-site",
+        "qs-site",
+        "guide",
+        "filming",
+        "media",
+        "prospectus"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit, and the park's visitor guide lists commercial photography and filming among the activities that need one. Selected Quarantine Station buildings are open 9am to 4:30pm, and the prospectus says no building access is possible for photography after 4:30pm.",
+      "sources": [
+        "filming",
+        "guide",
+        "park",
+        "prospectus"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity; the visitor guide also says organised tours need a permit. A one off event, or more than 30 people, will likely need an event permit instead; the prospectus lists workshops among the private events that can be held under an event permit, including in buildings such as the Commanding Officer's House.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "guide",
+        "prospectus"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Point Nepean has its own wedding application form, and the permit covers the ceremony and any wedding photography or filming, applied for at least 8 weeks ahead. Ceremony sites include Observatory Point beach and, in the Quarantine Station, the Bath House lawn, Quarantine Station Beach, Jarman Oval, the Parade Ground, the Hospital 4 lawn, the First Class precinct and the Commanding Officer's House. Wedding photography may be done in the publicly accessible areas and buildings of the Quarantine Station, on foot only. Ceremonies run between 10am and 5pm (6pm in daylight saving) for up to 3 hours, with up to 140 people (200 standing at the Commanding Officer's House), and no exclusive use.",
+      "sources": [
+        "weddings",
+        "prospectus"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Wedding rates, GST inclusive, 2026 to 2027 (2027 to 2028 in brackets), at Observatory Point and the Quarantine Station grounds: ceremony and photography $510.10 ($524.10), photography only $204.60 ($210.20). Quarantine Station wedding packages with 3 days' exclusive access: Commanding Officer's House 4 hours $2,668.30, 8 hours to 6pm $3,556.30, First Class Dining Hall 8 hours to 11pm $6,224.60, both $8,003.10, Jarman Oval and Parade Ground marquee site $3,498.40; general site hire for up to 150 people $316.10 a half day or $501.70 a full day. Building hire outside weddings: Commanding Officer's House $2,592.10 a half day or $3,454.70 a full day, First Class Dining Hall $902.40 or $1,455.70. Filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. Tour operator licence from $435.40 a year plus use fees.",
+      "sources": [
+        "fee-schedule",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings, private events and major events 8 weeks, with all documents in no later than 8 weeks before the date. Allow 3 months if a liquor licence is needed. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "prospectus",
+        "events",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding, event and tour operator applications through ParkConnect, using the Point Nepean wedding form for weddings. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Site inspections at Point Nepean are by appointment only: 03 8427 2099 or PointNepean@parks.vic.gov.au.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "prospectus"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The whole of Point Nepean, forts and Quarantine Station included, is on the National Heritage List and the Victorian Heritage Register, and all historic artefacts are protected. Sections of the former Range Area still hold unexploded ordnance from army weapons training, which limits trail access to the southern coast; Parks Victoria and the Department of Defence cleared enough of it to open the Range Area Walk, so stay on it. Access from the shore to the ocean beaches and the marine national park is prohibited, Cheviot Beach included. At Fort Nepean the Engine House and part of its walking track are closed after a landslip, and parts of the defence complex are fenced off for restoration expected to finish by May 2027. The Bend beach steps and track are closed after storm damage. Fox and rabbit shooting runs at night from 1 to 18 December 2026, closing control zones. No dogs, fires or generators; bikes stay out of the Fort Nepean precinct and the Range Area. No drinking water beyond the Quarantine Station. The park closes on Catastrophic fire danger days. At weddings, no confetti or rice anywhere, no non indigenous flowers or seeds outside the Quarantine Station, and no candles or balloon releases.",
+      "sources": [
+        "master-plan",
+        "guide",
+        "highlights",
+        "park",
+        "fort-works",
+        "fort-site",
+        "prospectus"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Point Nepean is part of the Country of the Bunurong People, with evidence of their presence going back tens of thousands of years, and the Bunurong Land Council Aboriginal Corporation is the Registered Aboriginal Party. Parks Victoria says there are 70 registered Aboriginal archaeological sites in the park, and extensive shell middens along the coast. The event prospectus bans digging, trenching or significant ground disturbance at any event and encourages organisers to involve the Corporation, for example with a Welcome to Country. The master plan records that the Traditional Owner community holds the story of women kidnapped by sealers as making this place especially significant. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "fort-works",
+        "highlights",
+        "prospectus",
+        "master-plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "weddings",
+      "text": "The wedding permit page says wedding filming and photography at Point Nepean goes through the park's own wedding application, and the fee schedule has a Point Nepean photography only wedding rate, but the Point Nepean event prospectus (November 2025) says enquiries for wedding photography only need a Filming and Photography application. Confirm with Parks Victoria.",
+      "sources": [
+        "weddings",
+        "fee-schedule",
+        "prospectus"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "The park page says vehicles may enter between 6am and 6pm (6am to 8pm in daylight saving) and exit at any time, while the visitor guide says vehicles can enter or exit at any time. Confirm with Parks Victoria before planning a sunrise or night shoot.",
+      "sources": [
+        "park",
+        "guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Point Nepean National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/point-nepean-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fort-site",
+      "title": "Parks Victoria, Fort Nepean site page (warnings and restrictions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/fort-nepean",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "qs-site",
+      "title": "Parks Victoria, Point Nepean Quarantine Station site page (warnings and restrictions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/point-nepean-quarantine-station",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "highlights",
+      "title": "Parks Victoria, Point Nepean historic highlights",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/point-nepean-national-park/things-to-do/point-nepean-historic-highlights",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fort-works",
+      "title": "Parks Victoria, Fort Nepean Heritage Icons Project",
+      "url": "https://www.parks.vic.gov.au/projects/statewide-projects/heritage-icons-projects/fort-nepean---heritage-icons-project",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Point Nepean National Park visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/point-nepean-national-park/point-nepean-national-park-visitor-guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "master-plan",
+      "title": "Parks Victoria, Point Nepean National Park Master Plan 2017 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/point-nepean-national-park---master-plan---2017.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "prospectus",
+      "title": "Parks Victoria, Point Nepean National Park event prospectus, November 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/point_nepean_national_park_all_event_prospectus_nov_2025.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "events",
+      "title": "Parks Victoria, apply for an event permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-an-event-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
