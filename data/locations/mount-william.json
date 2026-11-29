@@ -1,0 +1,247 @@
+{
+  "kind": "location",
+  "id": "mount-william",
+  "name": "Mount William National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "mount william drone",
+    "mount william national park photography",
+    "wukalina mount william",
+    "eddystone point lighthouse drone",
+    "eddystone point lighthouse photography",
+    "larapuna eddystone point",
+    "forester kangaroos mount william"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Mount William National Park, wukalina/Mount William and larapuna/Eddystone Point included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). PWS puts the Eddystone Point Lighthouse at the southern end of the park, but its pages don't say who manages the lighthouse itself, so ask PWS before any authorised flight or shoot there. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "park",
+        "bay-of-fires"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. PWS tells visitors to bring a camera for the orange lichen on the granite boulders and the spring and summer wildflowers. The park was set up in the 1970s partly as a refuge for the Forester kangaroo, and they're a common sight in the banksia heathland at the start of the Cobler Rocks walk. The wukalina/Mount William summit walk (90 minutes return, 216 m) looks out to the Bass Strait islands on a clear day.",
+      "sources": [
+        "filming",
+        "faq",
+        "park"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. PWS's management plans page lists no plan for Mount William National Park, and photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "plans"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Mount William National Park isn't one of PWS's featured wedding locations, but couples can choose another park. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Every guest needs a parks pass. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A parks pass is needed to enter the park. Camping at the six campgrounds (Deep Creek, Top Camp and Stumpys Bay 1 to 4) is $18 a night per site, up to 6 people, booked online. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "camping",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Local questions, including the lighthouse: St Helens Field Centre, Eagle Street, St Helens, 03 6387 5510, StHelensParks@parks.tas.gov.au.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park is reached on unsealed roads from Gladstone or St Helens, and PWS asks you to avoid driving there at night because of wildlife. Campgrounds and their narrow tracks don't suit large caravans or motorhomes. Campfires only in the fireplaces at the campgrounds, never during seasonal fire bans; Stumpys Bay 2 is a Fuel Stove Only Area. There's no drinking water or power, so bring your own water and firewood. Beaches are unpatrolled with rips and undertows, and reefs sit just below the surface offshore. Aboriginal middens are protected by law and must not be disturbed. No pets in national parks. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "camping",
+        "weddings",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The North East coast has a rich Aboriginal history. The mountain is dual named wukalina/Mount William and is culturally significant, and the park holds more than ninety shell middens and nearly sixty artefact sites. larapuna is the Aboriginal name for the coast from Eddystone Point south to Binalong Bay. Middens are protected by law, so leave them undisturbed. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval first.",
+      "sources": [
+        "park",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Mount William National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/mount-william-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Mount William camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/mount-william-national-park/mount-william-camping",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "bay-of-fires",
+      "title": "PWS Tasmania, Bay of Fires Conservation Area",
+      "url": "https://parks.tas.gov.au/explore-our-parks/bay-of-fires-conservation-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plans",
+      "title": "PWS Tasmania, management plans and reports",
+      "url": "https://parks.tas.gov.au/about-us/managing-our-parks-and-reserves/management-plans-and-reports",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

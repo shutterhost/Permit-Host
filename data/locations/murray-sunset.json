@@ -1,0 +1,279 @@
+{
+  "kind": "location",
+  "id": "murray-sunset",
+  "name": "Murray-Sunset National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "murray sunset national park drone",
+    "pink lakes drone",
+    "lake hardy drone",
+    "pink lakes photography permit",
+    "murray sunset national park wedding"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, so you can't fly one over the Pink Lakes, Lake Hardy or the Murray River floodplain for fun. The Mt Jess lookout page lists no drones without a permit, and the River Red Gum Parks plan, which covers the park's Murray River section, says launching and landing drones is prohibited in parks managed under the National Parks Act. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map.",
+      "sources": [
+        "filming",
+        "media",
+        "mt-jess",
+        "rrg-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. A permit can cover several named dates and parks for up to six months. Parks Victoria says the remote park draws photographers from all over the world, and the River Red Gum Parks plan, covering its Murray River section, also says commercial filming and photography needs a Parks Victoria permit.",
+      "sources": [
+        "filming",
+        "park",
+        "rrg-plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. When the 1996 Mallee Parks plan was written, a small number of commercial operators ran four wheel drive, nature study, canoeing, bushwalking and camping tours here, and the plan said limits may be needed as numbers grow.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "mallee-plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead. Murray-Sunset National Park has no named wedding rate in the fee schedule. No confetti, rice, petals or balloon releases, and nothing fixed to buildings, structures or trees.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per staff member per hour (4 hour minimum) if needed. Murray-Sunset National Park has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each site in the park isn't stated. Tour operator licence from $435.40 a year plus use fees. Camping in the park's campgrounds, including Lake Crosbie and Lake Becking at the Pink Lakes, is free with no bookings. The Shearers Quarters must be booked: $488.10 a night for the whole building or $124.30 for one room (2026 to 2027). No entry fee is mentioned on the park's page or visitor guide.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "guide",
+        "lake-crosbie",
+        "lake-becking",
+        "shearers",
+        "park"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Park enquiries: 13 19 63.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "A remote park with no mobile reception in most of it: carry plenty of water, food and fuel, and avoid walking in the midday heat in summer. Pioneer Drive and the Pink Lakes (Lake Hardy, Crosbie, Becking and Kenyon) can be reached by 2WD, but 4WD with good clearance is recommended for most other tracks, which have deep sand and can become impassable in wet weather, so check road conditions with Parks Victoria first. Vehicles only on formed open roads. The lakes are usually pinkest in winter and spring, and Lake Hardy is popular with photographers at sunrise and sunset; no camping or fires at Lake Hardy. No dogs or firearms in the park, and no generators at the Pink Lakes sites. Fires only in the fire pits provided, none on Total Fire Ban days, and the park closes on Catastrophic fire danger days. Along the Murray River, bush camp at least 20 m from the water. The park has four designated wilderness zones. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "guide",
+        "park",
+        "pioneer",
+        "lake-hardy",
+        "lake-crosbie",
+        "kline",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Murray-Sunset National Park as part of an Aboriginal cultural landscape that includes the traditional Country of the Latji Latji, Ngintait and Nyeri Nyeri Peoples, and its visitor guide acknowledges the First Peoples of the Millewa-Mallee as the Traditional Owners. All historical and archaeological sites are protected by law. The Mallee Parks plan records over 3800 Aboriginal archaeological sites in the region, mostly along the Murray River, and keeps significant sites confidential. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "guide",
+        "mallee-plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The fee schedule lists the Shearers Quarters as 4 bedrooms with 14 beds, the site page says it sleeps up to 10 people and the visitor guide up to 12.",
+      "sources": [
+        "fee-schedule",
+        "shearers",
+        "guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Murray-Sunset National Park",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/murray---sunset-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Murray-Sunset National Park visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/murray-sunset/murray-sunset-national-park-visitor-guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lake-hardy",
+      "title": "Parks Victoria, Lake Hardy Day Visitor Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-hardy-day-visitor-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lake-crosbie",
+      "title": "Parks Victoria, Lake Crosbie campground site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-crosbie-campground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lake-becking",
+      "title": "Parks Victoria, Lake Becking campground site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-becking-campground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kline",
+      "title": "Parks Victoria, Kline Loop Nature Walk site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/kline-loop-nature-walk",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pioneer",
+      "title": "Parks Victoria, Pioneer Drive site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/pioneer-drive",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mt-jess",
+      "title": "Parks Victoria, Mt Jess site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/mt-jess",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "shearers",
+      "title": "Parks Victoria, Shearers Quarters site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/shearers-quarters",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mallee-plan",
+      "title": "Parks Victoria, Mallee Parks Management Plan 1996 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/mallee-parks---management-plan---1996.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rrg-plan",
+      "title": "Parks Victoria, River Red Gum Parks Management Plan 2018 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/river-red-gum-parks---management-plan---2018.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
