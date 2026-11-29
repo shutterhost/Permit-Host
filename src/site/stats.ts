@@ -79,3 +79,12 @@ export function renderStats(stats: SiteStats): string {
   <ul class="legend">${legend}</ul>
 </div></section>`;
 }
+
+/**
+ * dist/stats.json: the headline counts for other Shutter Host sites (the
+ * marketing page reads `places`), so they never need updating by hand.
+ */
+export function statsJson(stats: SiteStats, built: string): string {
+  const { places, countries, managers, sources } = stats;
+  return `${JSON.stringify({ places, countries, managers, sources, built })}\n`;
+}

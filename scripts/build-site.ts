@@ -16,6 +16,7 @@ import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
 import { renderSearchTemplate, searchIndex } from "../src/site/search.ts";
 import { regionHubs, regionPath, renderRegion } from "../src/site/region.ts";
+import { siteStats, statsJson } from "../src/site/stats.ts";
 import { loadData } from "./load.ts";
 
 const siteUrl = (process.env.SITE_URL ?? "https://permits.shutterhost.com.au").replace(/\/$/, "");
@@ -76,6 +77,7 @@ writeFileSync(
     .join("\n")}\n</urlset>\n`,
 );
 writeFileSync(join(out, "alerts.json"), renderAlerts(data, { siteUrl }));
+writeFileSync(join(out, "stats.json"), statsJson(siteStats(data), lastmod));
 mkdirSync(join(out, "search"), { recursive: true });
 writeFileSync(join(out, "search", "index.html"), renderSearchTemplate({ siteUrl }));
 writeFileSync(join(out, "search-index.json"), `${JSON.stringify(searchIndex(data))}\n`);

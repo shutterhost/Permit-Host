@@ -137,11 +137,15 @@ console.log(`site: ${data.locations.size} pages render with every field, data es
 
 // The home page stats are counted from the data and add up.
 {
-  const { siteStats } = await import("./stats.ts");
+  const { siteStats, statsJson } = await import("./stats.ts");
   const s = siteStats(data);
   assert.equal(s.places, data.locations.size);
   assert.equal(s.answers.reduce((n, a) => n + a.count, 0), s.places, "stats: drone answers add up to the places");
   assert.ok(renderIndex(data, opts).includes(`<b>${s.places}</b><span>places</span>`), "home shows the place count");
+  // stats.json, read by the marketing site: only the public counts.
+  const json = JSON.parse(statsJson(s, "2026-01-01"));
+  assert.deepEqual(Object.keys(json).sort(), ["built", "countries", "managers", "places", "sources"]);
+  assert.equal(json.places, data.locations.size);
 }
 
 // No inline style attributes: the CSP blocks them, so they'd be silently ignored.
