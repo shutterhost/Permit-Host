@@ -1,0 +1,98 @@
+{
+  "kind": "location",
+  "id": "karlu-karlu",
+  "name": "Karlu Karlu / Devils Marbles",
+  "preposition": "at",
+  "manager": "nt-parks",
+  "jurisdiction": "au-nt",
+  "searchTerms": [
+    "devils marbles drone",
+    "karlu karlu drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "banned",
+      "sources": [
+        "aircraft",
+        "schedules"
+      ],
+      "text": "Recreational drones are not permitted at Karlu Karlu / Devils Marbles Conservation Reserve, for cultural reasons. NT Parks considers commercial and research exemptions individually, through a trade and commerce permit for commercial drones."
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "depends",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "A commercial drone or a piloted aircraft (such as a helicopter) needs a trade and commerce permit. Rules for commercial photography and filming without an aircraft aren't on this page, so ask Parks and Wildlife."
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Parks and Wildlife Commission NT (pwpermits@nt.gov.au)"
+    },
+    "cost": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "The operation of aircraft permit for recreational drones is free. A trade and commerce permit (piloted aircraft and commercial drones) has a $55 application fee. Other filming and photography fees are not stated."
+    },
+    "leadTime": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "Drone and aircraft applications can take 5 or more business days."
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "aircraft"
+      ],
+      "text": "Online through Territory Services, or by emailing the operation of aircraft (recreational drone) or trade and commerce (commercial drone) application form to pwpermits@nt.gov.au. Include the drone's weight class and description and any CASA reference or licence number. Commercial applicants also need an ABN, a site map, when and where you'll fly, $20 million public liability insurance, workers compensation if required, and for a company an ASIC extract from the last 6 months."
+    },
+    "restrictions": {
+      "status": "stated",
+      "sources": [
+        "schedules"
+      ],
+      "text": "No recreational drones anywhere in the reserve."
+    },
+    "cultural": {
+      "status": "stated",
+      "sources": [
+        "schedules"
+      ],
+      "text": "Cultural considerations are the reason recreational drones are not permitted here. Other cultural protocols for photography are not stated, so ask Parks and Wildlife."
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "aircraft",
+      "title": "NT Government, permits to use aircraft and drones in parks",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "schedules",
+      "title": "NT Parks and Wildlife Commission, drones in parks policy and guidelines: schedules (PDF linked from the aircraft and drones page)",
+      "url": "https://nt.gov.au/parks/permits-for-parks/permits-to-use-aircraft-and-drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    }
+  ]
+}
