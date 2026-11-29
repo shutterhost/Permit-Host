@@ -145,6 +145,10 @@ from the dataset's query endpoint (`DATASETS`) into a folder, one
 `FETCHED=YYYY-MM-DD npm run import:maps -- <folder>`. The import merges the
 polygons, simplifies them for a 640 px map and rounds to about 10 m.
 
+K'gari's map keeps only the Great Sandy National Park polygons north of
+25.85 degrees south (the island), leaving off the mainland Cooloola section;
+filter the raw file the same way before a refresh.
+
 Places with no official boundary (beaches, buildings, towns, and Antarctica,
 whose openly reachable coastline data forbids commercial use) get no map
 rather than a guessed one. DOC has said its open data service addresses change

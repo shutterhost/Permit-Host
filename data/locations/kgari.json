@@ -1,0 +1,133 @@
+{
+  "kind": "location",
+  "id": "kgari",
+  "name": "K'gari",
+  "preposition": "on",
+  "manager": "qpws",
+  "jurisdiction": "au-qld",
+  "searchTerms": [
+    "kgari drone",
+    "fraser island drone",
+    "lake mckenzie drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "allowed-with-conditions",
+      "sources": [
+        "faq",
+        "notice",
+        "drones"
+      ],
+      "text": "Recreational drones can be flown on K'gari under CASA's rules, except in any camping area and anywhere a regulatory notice bans them. Lake McKenzie (Boorangoora) is a drone restriction area: no flying over the lake, its shores, the car park or the day use areas unless authorised, with a maximum penalty of 20 penalty units under the Recreation Areas Management Act 2006. In camping areas and restricted areas, keep the drone stored in a container in or on your vehicle or vessel. Commercial filming and drones over 2 kg need a permit."
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Queensland Parks and Wildlife Service (parkaccess@qld.gov.au)"
+    },
+    "commercial": {
+      "status": "stated",
+      "permit": "depends",
+      "sources": [
+        "filming"
+      ],
+      "text": "Commercial filming and photography needs a Commercial Activity Permit if it involves 11 or more people or prescribed structures (towers, platforms, generators, vehicles, shelters or drones; a drone of 2 kg or less outside a restricted area may be exempt). Up to 10 people with handheld gear and tripods need no permit. Everyone filming commercially must still lodge an online filming and photography notification at least 14 days before entering."
+    },
+    "workshops": {
+      "status": "stated",
+      "permit": "yes",
+      "sources": [
+        "cap"
+      ],
+      "text": "Running a business in a national park needs a Commercial Activity Permit. Photography workshops aren't named specifically, so confirm with QPWS."
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Queensland Parks and Wildlife Service (parkaccess@qld.gov.au)"
+    },
+    "cost": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "From 1 July 2026, filming or photography with 11 or more people and no structures: $434.60 application fee plus $217.90 per day. With prescribed structures, per application and per day: $217.90 for 1 to 5 people, $1,077 for 6 to 25, $2,171 for 26 to 50, $4,356 for 51 or more."
+    },
+    "leadTime": {
+      "status": "stated",
+      "sources": [
+        "filming"
+      ],
+      "text": "The filming and photography notification is due at least 14 days before you go in. Permit assessment times aren't stated: a free pre-lodgement meeting covers them."
+    },
+    "howToApply": {
+      "status": "stated",
+      "sources": [
+        "filming",
+        "cap"
+      ],
+      "text": "Lodge and pay through the Queensland Government's Online Services. Enquiries: parkaccess@qld.gov.au, 07 3199 7514."
+    },
+    "restrictions": {
+      "status": "stated",
+      "sources": [
+        "faq",
+        "notice",
+        "filming",
+        "cap"
+      ],
+      "text": "No drones at Lake McKenzie or in any camping area. K'gari's Fraser Island Recreation Area is one of the areas where a Commercial Activity Permit is legally required to do business. Business Queensland points commercial operators on island national parks to a biosecurity management plan. Check park alerts for closures before applying and before visiting."
+    },
+    "cultural": {
+      "status": "stated",
+      "sources": [
+        "filming",
+        "drones"
+      ],
+      "text": "The filming notification goes to First Nations people as well as rangers, so culturally sensitive areas aren't filmed. QPWS notes drones can affect places of First Nations cultural heritage."
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "faq",
+      "title": "Queensland Parks, K'gari frequently asked questions",
+      "url": "https://parks.qld.gov.au/parks/kgari-fraser/about/faq",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "notice",
+      "title": "Queensland Parks, Lake McKenzie (Boorangoora) drone restricted area regulatory notice (linked from the K'gari FAQ)",
+      "url": "https://parks.qld.gov.au/parks/kgari-fraser/about/faq",
+      "checked": "2026-11-29",
+      "readBy": "supplied-file",
+      "recheck": "manual"
+    },
+    {
+      "id": "drones",
+      "title": "Queensland Parks and Wildlife Service, drone safety and regulation",
+      "url": "https://parks.qld.gov.au/before-you-visit/visit-with-care/drone-safety",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "filming",
+      "title": "Business Queensland, commercial filming and photography in national parks",
+      "url": "https://www.business.qld.gov.au/industries/hospitality-tourism-sport/tourism/starting-up/regulations/parks-recreation-forests/filming-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cap",
+      "title": "Business Queensland, Commercial Activity Permits for protected areas",
+      "url": "https://www.business.qld.gov.au/industries/hospitality-tourism-sport/tourism/starting-up/regulations/parks-recreation-forests/commercial-activity-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
