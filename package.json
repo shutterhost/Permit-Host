@@ -12,7 +12,8 @@
     "validate": "tsx scripts/validate-data.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx src/shared/validate.test.mts && tsx src/shared/resolve.test.mts && tsx src/site/site.test.mts",
-    "start": "node scripts/serve.mjs"
+    "start": "node scripts/serve.mjs",
+    "sync:tokens": "tsx scripts/sync-tokens.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
