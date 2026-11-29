@@ -1,0 +1,234 @@
+{
+  "kind": "location",
+  "id": "castle-hill",
+  "name": "Kura Tāwhiti / Castle Hill",
+  "manager": "doc",
+  "jurisdiction": "nz-canterbury",
+  "searchTerms": [
+    "castle hill drone",
+    "kura tawhiti drone",
+    "castle hill nz drone",
+    "castle hill photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's Kura Tāwhiti pages say no drones: flying without a permit is strictly prohibited (see DOC's rules for all conservation land). On DOC's drone zone map data, Kura Tāwhiti (Castle Hill) Scenic Reserve is red for recreational flying (rarely approved) and orange for commercial flying (case by case); the surrounding Castle Hill conservation area is orange for both. The Canterbury CMS says easy road access, ground based visitors and vulnerable wildlife rule out aircraft landings on most conservation land in the high country basins, and that visitors there should rarely meet aircraft. It allows aircraft only in line with its aircraft zone map, and its definition of aircraft covers drones.",
+      "sources": [
+        "place",
+        "track",
+        "zones",
+        "cms"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. The Canterbury CMS defines commercial filming and photography as any done on conservation land for gain or reward. Follow DOC's visitor code of conduct (see Restrictions).",
+      "sources": [
+        "cms",
+        "place"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. Outside national parks the Canterbury CMS grants one only where clashes with visitors are avoided or managed (for example by time or place), effects on conservation values and Ngāi Tahu sites of significance are avoided or mitigated, any aircraft use follows its aircraft policies, and the shoot fits the outcomes for the place. For Kura Tāwhiti those outcomes include protecting the Tōpuni values across the whole reserve and visitors not meeting large groups. DOC should not authorise concession events or other activities there involving more than 50 visitors. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Kura Tāwhiti Access Track is not on DOC's Eastern South Island conforming tracks schedule, so guiding there needs a full land-based guiding application. Nearby tracks in the Castle Hill conservation area, such as the Leith Hill Loop Track and Hogs Back Track, are on the schedule (groups up to 15, 1 trip a day). Under the Tōpuni, DOC gives rock climbing guides material explaining that, to Ngāi Tahu, climbing the outcrops denigrates their tapu status and can damage rock art, and reviews the conditions put on new concessions. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "esi-schedule",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "The Canterbury CMS notes that weddings and other large group events in the basin mostly happen off conservation land, and sees little need for them on it. DOC should not authorise concession events or activities at Kura Tāwhiti involving more than 50 people. No page states how a smaller wedding is handled, so ask DOC (its Other activities category may apply).",
+      "sources": [
+        "cms",
+        "other"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Commercial drone processing in an orange zone from $2,450, plus a $360 management fee, then $250 half day or $500 full day for photography. Recreational red zone applications from $180. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications vary; red zone recreational applications take 5 working days to process.",
+      "sources": [
+        "process",
+        "processing",
+        "filming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, sent to the same address. Local information: Arthur's Pass National Park Visitor Centre, 104 West Coast Road, arthurspassvc@doc.govt.nz, +64 3 318 9211.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "place"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "DOC's code of conduct: no dogs, stay on the access track (the paddocks are private), eat and drink only at the car park and picnic shelter, don't dig or disturb the ground, don't mark or graffiti the rocks, and walk in the open spaces between outcrops rather than at the bases of rock faces, where critically endangered plants grow. Climbers use established access only, add no bolts, don't use plants as belays and brush off chalk. The CMS bars new fixed anchors (existing ones are being reviewed with Ngāi Tahu), discourages abseiling from the high tors and keeps mountain bikes out of the reserve. Lance McCaskill Nature Reserve, among the tors, is permit only. Busiest November to April; snow can close SH73; thieves target the car park and there's no overflow parking.",
+      "sources": [
+        "place",
+        "track",
+        "cms"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Kura Tāwhiti has Tōpuni status under the Ngāi Tahu settlement, and DOC says Ngāi Tūāhuriri hold mana whenua. There are wāhi tapu here and DOC calls the boulders spiritually significant. The Canterbury CMS manages the whole scenic reserve as if the Tōpuni values apply, lists it as a Deed of Recognition site, and records that rock art on the outcrops gives them tapu status for Ngāi Tahu. The pou whenua at the start of the track represent the ancestors Tūrākautahi, Tāne Tiki and Tāwhitinui. The CMS draws filming applicants' attention to A Guideline for Filming within the Takiwā of Ngāi Tahu (2010). DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "place",
+        "track",
+        "cms",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "place",
+      "title": "DOC, Kura Tāwhiti (Castle Hill)",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/kura-tawhiti-castle-hill/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track",
+      "title": "DOC, Kura Tāwhiti Access Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/kura-tawhiti-castle-hill/kura-tawhiti-access-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Canterbury (Waitaha) Conservation Management Strategy 2016, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/canterbury-cms/canterbury-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "esi-schedule",
+      "title": "DOC, Eastern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/eastern-south-island-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
