@@ -6,6 +6,7 @@ import { join } from "node:path";
 import { indexEntries } from "../src/shared/resolve.ts";
 import type { Entry } from "../src/shared/types.ts";
 import { validate } from "../src/shared/validate.ts";
+import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
 import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
 import { loadData } from "./load.ts";
@@ -34,6 +35,13 @@ for (const location of data.locations.values()) {
   urls.push(`${siteUrl}/${locationPath(location)}`);
 }
 
+for (const country of hubCountries(data)) {
+  const dir = join(out, hubPath(country));
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), renderHub(data, country, { siteUrl }));
+  urls.push(`${siteUrl}/${hubPath(country)}`);
+}
+
 const lastmod = new Date().toISOString().slice(0, 10);
 writeFileSync(
   join(out, "sitemap.xml"),
@@ -43,4 +51,4 @@ writeFileSync(
 );
 writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
-console.log(`Built ${data.locations.size} location pages to ${out}/ for ${siteUrl}`);
+console.log(`Built ${data.locations.size} location pages and ${hubCountries(data).length} country hubs to ${out}/ for ${siteUrl}`);

@@ -104,3 +104,11 @@ fields are paid detail (`LOCKED_FIELDS` in `src/site/page.ts`): they are never
 written into a public page, and `npm test` fails if any of their text appears in
 one. Keep fees and lead times in those two fields, not in the free ones, so the
 split holds. Members will get them from the Hub, enforced on the server.
+
+## Country hubs
+
+A country with two or more locations gets a hub page (`src/site/hub.ts`): its
+national drone rules, then every location's drone answer grouped by state or
+region. Its summary ("Of the 15 places ..., 8 ban recreational flying ...") is
+counted from the locations' `droneState`, so a hub never says anything the
+location pages don't.

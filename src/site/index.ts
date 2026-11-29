@@ -2,7 +2,7 @@
 
 import type { Data } from "../shared/resolve.ts";
 import { chain } from "../shared/resolve.ts";
-import { esc, layout } from "./html.ts";
+import { countryPath, esc, layout } from "./html.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
@@ -18,7 +18,7 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
           (l) => `<a class="spot" href="${locationPath(l)}"><strong>${esc(l.name)}</strong>${dronePill(l)}<small>${esc(data.managers.get(l.manager)?.name ?? "")}</small></a>`,
         )
         .join("");
-      return `<section class="band pt0"><div class="wrap"><h2>${esc(country.name)}</h2><div class="list">${items}</div></div></section>`;
+      return `<section class="band pt0"><div class="wrap"><h2>${spots.length >= 2 ? `<a href="${countryPath(country.name)}">${esc(country.name)}</a>` : esc(country.name)}</h2><div class="list">${items}</div></div></section>`;
     })
     .join("");
   const body = `<section class="band"><div class="wrap">
