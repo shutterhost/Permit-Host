@@ -1,0 +1,275 @@
+{
+  "kind": "location",
+  "id": "curio-bay",
+  "name": "Curio Bay petrified forest and Porpoise Bay",
+  "preposition": "at",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "curio bay drone",
+    "curio bay petrified forest photography",
+    "curio bay fossil forest drone",
+    "porpoise bay drone",
+    "porpoise bay hectors dolphins photography",
+    "catlins drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones at the fossil forest: DOC's Curio Bay and Petrified Forest Walk pages both say drones aren't allowed there (see DOC's rules for all conservation land). The forest sits in Curio Bay Scientific Reserve, which DOC's drone zone map data shows as red for recreational flying (rarely approved) and orange for commercial flying (case by case). Behind the beach, the Porpoise Bay marginal strip is green for both, and a small DOC recreation reserve nearby is orange for both. Most of the Porpoise Bay beach, the campground and the car parks fall outside conservation land in DOC's data, and who manages them is not stated. DOC's conditions still matter: Hector's dolphins, fur seals and sea lions are marine mammals, so a drone must stay at least 150 m horizontally from them and take off at least 100 m from any on shore, keep 50 m from other wildlife, not fly over nesting birds such as the yellow-eyed penguins, and keep away from campgrounds, car parks and people. The Southland CMS outcome for this part of Southland is that aircraft don't land at all on scientific reserves.",
+      "sources": [
+        "curio",
+        "forest",
+        "zones",
+        "pcl",
+        "drones-cond",
+        "slcms"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. The DOC brochure welcomes photos of the yellow-eyed penguins but asks you to limit flash, as their eyes are very sensitive. The fossil forest is best explored at low tide, from the steps below the viewing platform at the end of the short sealed Petrified Forest Walk.",
+      "sources": [
+        "filming",
+        "brochure",
+        "curio",
+        "forest"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for commercial filming or still photography on public conservation land. The Southland CMS grants filming outside national parks only where clashes with visitors are avoided or managed (for example by separating them in time or space), effects on conservation values and sites of significance to Ngāi Tahu are avoided or softened, aircraft, vehicle and animal use follow its other rules, and the shoot fits the outcomes for the place. Concessions require the filming code of practice. The CMS names Curio Bay Scientific Reserve as a particularly important destination for its fossil forest, Hector's dolphins and yellow-eyed penguins. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "filming",
+        "slcms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. No Curio Bay or Porpoise Bay track is on DOC's Southern South Island conforming tracks schedule, so a guided trip here needs a full land-based guiding application. The Southland CMS wants commercial activities such as nature-based tourism here to support learning about the area's conservation values. It allows commercial water or aerial based marine mammal viewing in Porpoise Bay only if research shows its effects can be prevented. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule",
+        "slcms"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Murihiku/Invercargill Office (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day. Guiding: one-off processing fee from $930; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Recreational drone applications: red zone (the fossil forest reserve) from $180; a green zone permit (the Porpoise Bay marginal strip) is $180; orange zone from $2,450. Commercial drone processing from $2,450 in an orange zone or from $180 in a green zone, plus a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Red zone recreational drone applications take 5 working days; green zone recreational permits are issued online straight away, green zone commercial applications take 5 working days, and orange zone applications vary.",
+      "sources": [
+        "process",
+        "processing",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange and red zones use DOC's orange and red category form, and green zone commercial applications DOC's green category form, sent to the same address; green zone recreational permits are applied for online. Local information: DOC Murihiku/Invercargill Office, invercargill@doc.govt.nz, 0800 275 362.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-com",
+        "drones-rec",
+        "curio"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Taking fossils from the petrified forest is illegal, so leave it undisturbed. Rocks are extremely slippery at low tide and the waves here are powerful and unpredictable. Don't fish at the fossil forest, as it puts the yellow-eyed penguins at risk, and don't go into the vegetation where they nest; rangers may restrict access around them, and they are most vulnerable while moulting from February to April. Dogs aren't allowed in the campground or the fossil forest area, and should be kept well clear of penguins, seals and sea lions. Don't feed or touch the Hector's dolphins, and enter the water at least 50 m from them. The beaches are in the Catlins Coast Marine Mammal Sanctuary, with a set net ban. Much of the road from Otara to Curio Bay is unsealed. Disturbing or harassing native wildlife is an offence.",
+      "sources": [
+        "curio",
+        "brochure"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC's page says the whole of the Catlins was an important area for Māori, with forest birds, cabbage tree sugar, fish, shellfish, eels and lamprey as food, and Waikawa Harbour was a seasonal campsite. The Southland CMS says historic and cultural values in this part of Southland are largely cared for by Ngāi Tahu and local communities, and filming must avoid or soften effects on sites of significance to Ngāi Tahu. No Curio Bay specific photography guideline is stated; DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "curio",
+        "slcms",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's Curio Bay and Petrified Forest Walk pages say drones are not allowed at the fossil forest; DOC's drone zone map data puts Curio Bay Scientific Reserve in the red zone for recreational flying (rarely approved) and the orange zone for commercial flying (case by case).",
+      "sources": [
+        "curio",
+        "forest",
+        "zones"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "DOC's Curio Bay page says to keep at least 30 m from seals and sea lions; DOC's 2014 Curio Bay brochure says at least 10 m from sea lions, even when they are sleeping, and 10 m from any wildlife.",
+      "sources": [
+        "curio",
+        "brochure"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "curio",
+      "title": "DOC, Curio Bay/Porpoise Bay",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/curio-bay-porpoise-bay/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "forest",
+      "title": "DOC, Petrified Forest Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/curio-bay-porpoise-bay/things-to-do/petrified-forest-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "brochure",
+      "title": "DOC, Experiencing Curio Bay and its wildlife brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/places-to-visit/southland/curio-bay-porpoise-bay.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "slcms",
+      "title": "DOC, Southland Murihiku Conservation Management Strategy 2016, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/southland/southland-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pcl",
+      "title": "DOC, Public Conservation Land (map data)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Public_Conservation_Land_FHV/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

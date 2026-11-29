@@ -67,7 +67,7 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
 4. First 10 entries: done.
 5. Static site on its own subdomain: started. Location pages and the home page
    build from the data with FAQ and breadcrumb schema, a sitemap and
-   robots.txt. Maps with park boundaries from official data: done for 114
+   robots.txt. Maps with park boundaries from official data: done for 122
    places. State and region pages (each with two or more places, e.g.
    /australia/victoria/): done. Still to come: land manager pages. Search by
    place, other name, state or land manager: done, run on the server. Deployed
@@ -92,8 +92,10 @@ permits.shutterhost.com.au, served by Railway. Account features use the Hub's si
    Foulwind, Southwest National Park, Hastings Caves, Narawntapu, the Alpine
    National Park, Werribee Gorge, Organ Pipes, the Stirling Range,
    Torndirrup, Porongurup, the Coorong, Deep Creek, Mount Remarkable, Barrington
-   Tops and Mount Kaputar, among others. Held: Jenolan Caves, whose show caves
-   and Grand Arch are run by the Jenolan Caves Reserve Trust, not NPWS. Pages that block
+   Tops, Mount Kaputar, Curio Bay, Kahurangi, Mount William, Arthur-Pieman, Ben
+   Lomond, Murray-Sunset, Hattah-Kulkyne and Little Desert, among others. Held: Jenolan Caves, whose show caves
+   and Grand Arch are run by the Jenolan Caves Reserve Trust, not NPWS, and
+   Whanganui National Park, which needs a Manawatu-Whanganui jurisdiction first. Pages that block
    automated reading (Queensland and NT parks, the Great Ocean Road authority,
    several councils) were pasted by hand. Not reachable from the build
    environment: Lake Burley Griffin (National Capital Authority) and kunanyi /

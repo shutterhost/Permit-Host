@@ -1,0 +1,272 @@
+{
+  "kind": "location",
+  "id": "arthur-pieman",
+  "name": "Arthur-Pieman Conservation Area",
+  "preposition": "in the",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "arthur pieman drone",
+    "arthur pieman conservation area photography",
+    "edge of the world tasmania drone",
+    "gardiner point photography",
+    "tarkine coast drone",
+    "takayna photography",
+    "arthur river drone",
+    "corinna drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones on Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The Arthur-Pieman is a conservation area, one of the reserve classes PWS manages under the Nature Conservation Act 2002, so the ban covers it. The 2002 management plan left the shack settlements (Arthur River, Bluff Hill Point, Nelson Bay, Sarah Anne, Couta Rocks, Stinking Beach and Temma) and the Arthur River itself out of the reserve, and names Sundown Point, West Point and the Pieman River as separate state reserves next door. That plan is old, so check the PWS reserve map (LISTmap) before flying near any of them, Gardiner Point (the Edge of the World) and Corinna included. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "listing",
+        "park",
+        "plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content, and no parks pass is needed to visit. The Edge of the World viewing platform at the Gardiner Point day use area at Arthur River is accessible, with a barbecue area and toilets. Two wheel drives can reach the coast on the main roads; only off road 4WD tracks need a Recreational Driver Pass. Tasmanian devils, possums and spotted-tailed quolls are most often seen at dusk, and hooded plovers nest on the beaches.",
+      "sources": [
+        "filming",
+        "faq",
+        "park",
+        "driver-pass"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. Guided walks follow track party size limits and guide ratios. The 2002 management plan recorded authorised walking and 4WD tour groups in the reserve, requires commercial 4WD tours to follow the same vehicle rules as the public, and notes that the Arthur River cruises operate outside the reserve. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "The Arthur-Pieman isn't one of PWS's featured wedding locations, but couples can choose another site. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "No parks pass needed. Recreational Driver Pass for off road 4WD tracks: $33 for a month, $55 for a year. Camping: $18 a night per site (up to 6 people) at Manuka, Peppermint and Prickly Wattle near Arthur River, $10 a night at Nelson Bay, Camp Elsewhere and Stinking Beach (paid at the Couta Rocks machine or the visitor centre), and included in the driver pass south of Temma. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "driver-pass",
+        "camping",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Recreational Driver Passes: the Parks Pass Portal, the Arthur River Field Centre or Service Tasmania. Local questions: Arthur River Field Centre, 1409 Arthur River Road, Arthur River, 03 6457 1225, ArthurRiver@parks.tas.gov.au (open 9 am to 4 pm daily).",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "driver-pass",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Seas are wild and unpredictable: boats can't go out at the Arthur River mouth, and Pieman Heads is just as dangerous. Drive only on the tracks, beaches and areas in the Recreational Driving Guide, obey closure signs, keep off tracks that look too wet, and avoid beach driving in swells of 4 m or more. There's no 2WD access to the coast south of Temma, and the Corinna barge over the Pieman River runs 9 am to 5 pm in winter and 9 am to 7 pm in summer. Campfires only in your own elevated fire pot, never during seasonal fire bans, with wood collected only from beaches. There's no treated water; camp self contained south of Prickly Wattle. Dogs must be under control and are banned in the Sundown Point and West Point state reserves; on beaches keep them at the water's edge, away from shorebird nests. Chainsaws need special authority. The 2002 plan requires a permit for aircraft, helicopters included, to land or take off except in emergencies. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "camping",
+        "driver-pass",
+        "driving-guide",
+        "plan",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Arthur-Pieman is part of the homelands of four clans of the North West nation (Peerapper, Manegin, Tarkiner and Peternidic), who have lived here for at least 35,000 years, and the coast is part of the National Heritage listed Western Tasmania Aboriginal Cultural Landscape. It is rich in shell middens, hut depressions, artefacts and rock engravings, with a quarter of Tasmania's recorded ceremonial stone arrangements. laraturunawn/Sundown Point is one of many protected sites. The Aboriginal Heritage Act 1975 makes it an offence to damage any Aboriginal heritage, including driving over middens. The 2002 plan names the Tasmanian Aboriginal Land Council as the peak Aboriginal group advising PWS. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval first.",
+      "sources": [
+        "park",
+        "driving-guide",
+        "plan",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Arthur-Pieman Conservation Area",
+      "url": "https://parks.tas.gov.au/explore-our-parks/arthur-pieman-conservation-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Arthur-Pieman camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/arthur-pieman-conservation-area/arthur-pieman-camping",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "driver-pass",
+      "title": "PWS Tasmania, Arthur-Pieman Conservation Area Recreational Driver Pass",
+      "url": "https://parks.tas.gov.au/explore-our-parks/arthur-pieman-conservation-area/apca-recreational-driver-pass",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "driving-guide",
+      "title": "PWS Tasmania, Arthur-Pieman Conservation Area Recreational Driving Guide, March 2019 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/APCA%20Rec%20Driving%20Guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "PWS Tasmania, Arthur-Pieman Conservation Area Management Plan 2002 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Arthur-Pieman%20Conservation%20Area%20Management%20Plan%202002.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "listing",
+      "title": "PWS Tasmania, reserve listing",
+      "url": "https://parks.tas.gov.au/about-us/managing-our-parks-and-reserves/reserve-listing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

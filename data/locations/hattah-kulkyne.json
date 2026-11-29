@@ -1,0 +1,242 @@
+{
+  "kind": "location",
+  "id": "hattah-kulkyne",
+  "name": "Hattah-Kulkyne National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "hattah kulkyne drone",
+    "hattah lakes drone",
+    "hattah kulkyne national park drone",
+    "hattah kulkyne photography permit",
+    "hattah kulkyne wedding"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, so you can't fly one over the Hattah Lakes or the river red gums for fun. The River Red Gum Parks plan, which covers Hattah-Kulkyne, says launching and landing drones is prohibited in parks managed under the National Parks Act. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map.",
+      "sources": [
+        "filming",
+        "media",
+        "rrg-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. A permit can cover several named dates and parks for up to six months. The River Red Gum Parks plan also says commercial filming and photography in these parks needs a Parks Victoria permit.",
+      "sources": [
+        "filming",
+        "rrg-plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. The River Red Gum Parks plan says commercial tours need a Parks Victoria permit and that licensed operators must keep to the right standards for their activity, including group sizes.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "rrg-plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead. Hattah-Kulkyne National Park has no named wedding rate in the fee schedule. No confetti, rice, petals or balloon releases, and nothing fixed to buildings, structures or trees.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per staff member per hour (4 hour minimum) if needed. Hattah-Kulkyne National Park has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each site in the park isn't stated. Tour operator licence from $435.40 a year plus use fees. Camping at Lake Hattah and Lake Mournpall must be booked and paid ahead year round: $16.00 to $17.80 a night depending on season ($14.40 to $16.00 concession), plus $11.70 a night for each extra vehicle (2026 to 2027). The river camps at Ki Bend, Firemans Bend and Jinkers Bend need no booking or fee. No entry fee is mentioned on the park's page or visitor guide.",
+      "sources": [
+        "fee-schedule",
+        "lto",
+        "guide",
+        "lake-hattah-camp",
+        "mournpall-camp",
+        "park"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Park enquiries: 13 19 63.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Raak Track and Goosefoot Track are closed because of fire damage. From June to December 2026, Victorian Murray Floodplain Restoration Project works in the north of the park bring heavy vehicles and temporary track closures: part of River Track is closed, roads in the marked area may open and close, Mournpall Track carries heavy machinery, and some tracks are for management vehicles only, so check the access map and obey signs. Most tracks suit 2WD but sandy ones can become slippery or impassable after rain. No dogs anywhere in the national park (they are allowed on a lead in neighbouring Murray-Kulkyne Park, which is a different park), no firearms, and no generators at Ki Bend. Camp only in the designated areas, light fires only in the fireplaces, and none on Total Fire Ban days; the park closes on Catastrophic fire danger days. Lake Hattah Day Visitor Area has no camping, fires or vehicles. River red gums can drop limbs at any time, so take care when camping along the river. The Chalka Creek and Kia reference areas have no public access. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "park",
+        "access-map",
+        "guide",
+        "lake-hattah-dva",
+        "ki-bend",
+        "rrg-plan",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Hattah-Kulkyne National Park as part of an Aboriginal cultural landscape, without naming the Traditional Owners on the park page. The River Red Gum Parks plan says the park is one of many areas dense with recorded Aboriginal places and that Parks Victoria is preparing Cultural Heritage Management Plans for it. All native plants, animals, historical and archaeological sites are protected by law. The Hattah Lakes are a Ramsar listed wetland. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "rrg-plan",
+        "guide",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Hattah-Kulkyne National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/hattah---kulkyne-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Hattah-Kulkyne National Park and Murray-Kulkyne Park visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/hattah---kulkyne-and-murray-kulkyne-visitor-guide/hattah-kulkyne-national-park-and-murray-kulkyne-park-visitor-guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "access-map",
+      "title": "Parks Victoria, Hattah-Kulkyne access changes May to December 2026 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/coc-uploads/hattah-kulkyne-access-changes-may-dec-2026_28052026055432865.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lake-hattah-dva",
+      "title": "Parks Victoria, Lake Hattah Day Visitor Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-hattah-day-visitor-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lake-hattah-camp",
+      "title": "Parks Victoria, Lake Hattah Camping Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-hattah-camping-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "mournpall-camp",
+      "title": "Parks Victoria, Lake Mournpall Camping Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/lake-mournpall-camping-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ki-bend",
+      "title": "Parks Victoria, Ki Bend Camping Area site page",
+      "url": "https://www.parks.vic.gov.au/places-to-see/sites/ki-bend-camping-area",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rrg-plan",
+      "title": "Parks Victoria, River Red Gum Parks Management Plan 2018 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/river-red-gum-parks---management-plan---2018.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
