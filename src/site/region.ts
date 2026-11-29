@@ -7,6 +7,7 @@ import type { Jurisdiction, Location } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
 import { summary } from "./hub.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
+import { REGION_PHOTOS, credit, img } from "./photos.ts";
 
 export interface RegionHub {
   region: Jurisdiction;
@@ -81,6 +82,7 @@ export function renderRegion(data: Data, hub: RegionHub, opts: SiteOptions): str
   <p class="crumbs"><a href="${root}">PermitHost</a> / <a href="${root}${countryPath(country.name)}">${esc(country.name)}</a> / ${esc(region.name)}</p>
   <h1>Can you fly a drone in ${esc(possessive(region.name))} parks?</h1>
   <p class="checked">${esc(sum)} The land manager's rule comes on top of the ${esc(ruleFrom === region ? region.name : country.name)} rules below.</p>
+  ${REGION_PHOTOS[region.id] ? `<figure class="banner">${img(REGION_PHOTOS[region.id], root, { eager: true, className: "banner-img" })}<figcaption>${credit()}</figcaption></figure>` : ""}
 </div></section>
 
 <section class="band pt0"><div class="wrap">

@@ -54,6 +54,14 @@ const sydneyOperaHouse: Photo = {
   focus: "55% 42%",
 };
 
+const twelveApostles: Photo = {
+  file: "twelve-apostles",
+  alt: "The Twelve Apostles limestone stacks in late afternoon light, with surf and the beach below the cliffs, Port Campbell National Park",
+  width: 1600,
+  height: 1066,
+  focus: "50% 55%",
+};
+
 /** Every photo on the site is the owner's own. */
 export const CREDIT = { name: "Craig Turnbull", url: "https://ctphotography.com.au/" };
 
@@ -70,6 +78,12 @@ export const LOCATION_PHOTOS: Record<string, Photo> = {
   antarctica: antarcticaShip,
   "sydney-opera-house": sydneyOperaHouse,
   "aoraki-mount-cook": hookerValley,
+  "twelve-apostles": twelveApostles,
+};
+
+/** State and region pages: a header photo, by jurisdiction id. */
+export const REGION_PHOTOS: Record<string, Photo> = {
+  "au-vic": twelveApostles,
 };
 
 /** Country hubs: a header photo and an optional second photo further down. */
