@@ -104,8 +104,20 @@ export const HUB_PHOTOS: Record<string, { cover: Photo; extra?: Photo }> = {
 
 export function img(photo: Photo, root: string, opts: { eager?: boolean; className?: string } = {}): string {
   const src = (w: number) => `${root}photos/${photo.file}-${w}.jpg`;
-  return `<img class="${opts.className ?? "photo"}" src="${src(1600)}" srcset="${src(800)} 800w, ${src(1600)} 1600w" sizes="(max-width: 900px) 100vw, 1180px" width="${photo.width}" height="${photo.height}" alt="${esc(photo.alt)}"${photo.focus ? ` style="object-position:${photo.focus}"` : ""} ${opts.eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  return `<img class="${opts.className ?? "photo"}${photo.focus ? ` ph-${photo.file}` : ""}" src="${src(1600)}" srcset="${src(800)} 800w, ${src(1600)} 1600w" sizes="(max-width: 900px) 100vw, 1180px" width="${photo.width}" height="${photo.height}" alt="${esc(photo.alt)}" ${opts.eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 }
 
 /** A drone with a question mark: the "can you fly here?" mark on the cover. */
 export const DRONE_QUESTION = `<svg class="drone-q" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="14" cy="14" r="8"/><circle cx="50" cy="14" r="8"/><circle cx="14" cy="50" r="8"/><circle cx="50" cy="50" r="8"/><path d="M20 20 27 27M44 20 37 27M20 44 27 37M44 44 37 37"/><rect x="25" y="25" width="14" height="14" rx="4"/></g><circle cx="50" cy="50" r="13" fill="var(--amber)"/><text x="50" y="56" text-anchor="middle" font-size="18" font-weight="800" font-family="Sora, Inter, sans-serif" fill="#1a1300">?</text></svg>`;
+
+/**
+ * Each photo's crop as a stylesheet rule. The site's CSP blocks inline
+ * style attributes, so the build appends these to styles.css instead.
+ */
+export function photoCss(): string {
+  const all = new Map<string, Photo>();
+  for (const p of [HOME_PHOTO, ...Object.values(LOCATION_PHOTOS), ...Object.values(REGION_PHOTOS), ...Object.values(HUB_PHOTOS).flatMap((h) => [h.cover, h.extra])]) {
+    if (p?.focus) all.set(p.file, p);
+  }
+  return [...all.values()].map((p) => `.ph-${p.file}{object-position:${p.focus}}`).join("\n");
+}

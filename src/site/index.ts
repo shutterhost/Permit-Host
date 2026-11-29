@@ -8,6 +8,7 @@ import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 import { searchForm } from "./search.ts";
 import { regionOf } from "./hub.ts";
 import { regionHubs, regionPath } from "./region.ts";
+import { renderStats, siteStats } from "./stats.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
   const countries = [...data.jurisdictions.values()].filter((j) => j.parent === null);
@@ -51,6 +52,7 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
     ${searchForm("")}
   </div></div>
 </section>
+${renderStats(siteStats(data))}
 ${groups}`;
   return layout(
     {

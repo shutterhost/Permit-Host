@@ -30,6 +30,9 @@ the product and `docs/DATA.md` for the data.
   (`scripts/serve.mjs`, `scripts/search.mjs`): forms may only submit to the
   site itself (`form-action 'self'`), the query is cut to 100 characters, and
   it is escaped everywhere it reaches the page.
+- The CSP also blocks inline style attributes (`style="..."`), so pages use
+  none: per-photo crops are generated into `styles.css` by the build
+  (`photoCss()` in `src/site/photos.ts`). A test fails on any inline style.
 
 ## Design
 
