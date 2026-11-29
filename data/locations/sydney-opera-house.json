@@ -2,6 +2,7 @@
   "kind": "location",
   "id": "sydney-opera-house",
   "name": "Sydney Opera House",
+  "preposition": "at the",
   "manager": "sydney-opera-house-trust",
   "jurisdiction": "au-nsw",
   "searchTerms": [

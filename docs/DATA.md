@@ -18,8 +18,9 @@ jurisdictions up to the country (`src/shared/resolve.ts`). Nearest comes first.
 For Milford Sound the drone answer is the Milford rule, then DOC's rule for all
 conservation land, then the CAA rules for New Zealand.
 
-A location may set `preposition` (`at`, `in` or `on`, default `at`) so its
-heading reads naturally: "in Antarctica", "on Bruny Island", "at Bondi Beach".
+A location may set `preposition` (`at`, `in`, `on`, `at the`, `in the` or
+`on the`, default `at`) so its heading reads naturally: "in Antarctica", "on
+Bruny Island", "on the Tongariro Alpine Crossing", "at Bondi Beach".
 
 ## The fields
 

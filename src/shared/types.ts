@@ -116,11 +116,11 @@ export interface Manager extends Base {
  * A place someone searches for. Every field in FIELDS is answered on the
  * location itself, stated or not stated, so no page has a silent gap.
  */
-export const PREPOSITIONS = ["at", "in", "on"] as const;
+export const PREPOSITIONS = ["at", "in", "on", "at the", "in the", "on the"] as const;
 
 export interface Location extends Base {
   kind: "location";
-  /** How the place reads in "Can you fly a drone ___ X?". Default "at". */
+  /** How the place reads in "Can you fly a drone ___ X?", e.g. "on the". Default "at". */
   preposition?: (typeof PREPOSITIONS)[number];
   manager: string;
   jurisdiction: string;
