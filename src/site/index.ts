@@ -3,6 +3,7 @@
 import type { Data } from "../shared/resolve.ts";
 import { chain } from "../shared/resolve.ts";
 import { countryPath, esc, layout } from "./html.ts";
+import { DRONE_QUESTION, HOME_PHOTO, credit, img } from "./photos.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
@@ -21,10 +22,15 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
       return `<section class="band pt0"><div class="wrap"><h2>${spots.length >= 2 ? `<a href="${countryPath(country.name)}">${esc(country.name)}</a>` : esc(country.name)}</h2><div class="list">${items}</div></div></section>`;
     })
     .join("");
-  const body = `<section class="band"><div class="wrap">
-  <h1>Can you fly a drone here?</h1>
-  <p class="checked">Drone and photography permit rules for Australia and New Zealand, from the official sources, with the date each was checked.</p>
-</div></section>
+  const body = `<section class="cover">
+  ${img(HOME_PHOTO, "", { eager: true, className: "cover-img" })}
+  <div class="cover-text band"><div class="wrap">
+    ${DRONE_QUESTION}
+    <h1>Can you fly a drone here?</h1>
+    <p class="cover-credit">${credit()}</p>
+    <p>Drone and photography permit rules for parks and landmarks in Australia, New Zealand and Antarctica, from the official sources, with the date each was checked.</p>
+  </div></div>
+</section>
 ${groups}`;
   return layout(
     {

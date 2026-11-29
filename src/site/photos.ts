@@ -1,0 +1,76 @@
+// The site's own photos (src/site/photos/, resized to 800 and 1600 px wide
+// with all camera and location metadata stripped). Copied to dist/photos/.
+
+import { esc } from "./html.ts";
+
+export interface Photo {
+  /** File stem in src/site/photos/: <file>-800.jpg and <file>-1600.jpg. */
+  file: string;
+  alt: string;
+  /** Size of the 1600 version, so the browser keeps the space while loading. */
+  width: number;
+  height: number;
+  /** CSS object-position for the crop. */
+  focus?: string;
+}
+
+const tekapoChurch: Photo = {
+  file: "tekapo-church",
+  alt: "The Church of the Good Shepherd at Lake Tekapo, with snow on the mountains behind and a Drones are not permitted sign by the path",
+  width: 1600,
+  height: 1066,
+  focus: "50% 45%",
+};
+
+const antarcticaZodiac: Photo = {
+  file: "antarctica-zodiac",
+  alt: "Expedition passengers in a zodiac on the shore in Antarctica, with sea ice, an iceberg and their ship behind",
+  width: 1600,
+  height: 2400,
+  focus: "50% 30%",
+};
+
+const tasmanLake: Photo = {
+  file: "tasman-lake",
+  alt: "Icebergs in the milky water of Tasman Lake under low cloud, Aoraki / Mount Cook National Park",
+  width: 1600,
+  height: 1066,
+  focus: "50% 60%",
+};
+
+const hookerValley: Photo = {
+  file: "hooker-valley",
+  alt: "A glacial river running through the valley below snow covered peaks in Aoraki / Mount Cook National Park",
+  width: 1600,
+  height: 1066,
+  focus: "50% 50%",
+};
+
+/** Every photo on the site is the owner's own. */
+export const CREDIT = { name: "Craig Turnbull", url: "https://ctphotography.com.au/" };
+
+/** The credit line shown with each photo. */
+export function credit(): string {
+  return `Photo: <a href="${CREDIT.url}">${esc(CREDIT.name)}</a>`;
+}
+
+export const HOME_PHOTO = tekapoChurch;
+
+/** Header photos for location pages, by location id. */
+export const LOCATION_PHOTOS: Record<string, Photo> = {
+  "lake-tekapo": tekapoChurch,
+  antarctica: antarcticaZodiac,
+};
+
+/** Country hubs: a header photo and an optional second photo further down. */
+export const HUB_PHOTOS: Record<string, { cover: Photo; extra?: Photo }> = {
+  nz: { cover: tasmanLake, extra: hookerValley },
+};
+
+export function img(photo: Photo, root: string, opts: { eager?: boolean; className?: string } = {}): string {
+  const src = (w: number) => `${root}photos/${photo.file}-${w}.jpg`;
+  return `<img class="${opts.className ?? "photo"}" src="${src(1600)}" srcset="${src(800)} 800w, ${src(1600)} 1600w" sizes="(max-width: 900px) 100vw, 1180px" width="${photo.width}" height="${photo.height}" alt="${esc(photo.alt)}"${photo.focus ? ` style="object-position:${photo.focus}"` : ""} ${opts.eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+}
+
+/** A drone with a question mark: the "can you fly here?" mark on the cover. */
+export const DRONE_QUESTION = `<svg class="drone-q" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="14" cy="14" r="8"/><circle cx="50" cy="14" r="8"/><circle cx="14" cy="50" r="8"/><circle cx="50" cy="50" r="8"/><path d="M20 20 27 27M44 20 37 27M20 44 27 37M44 44 37 37"/><rect x="25" y="25" width="14" height="14" rx="4"/></g><circle cx="50" cy="50" r="13" fill="var(--amber)"/><text x="50" y="56" text-anchor="middle" font-size="18" font-weight="800" font-family="Sora, Inter, sans-serif" fill="#1a1300">?</text></svg>`;

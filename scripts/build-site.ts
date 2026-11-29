@@ -2,7 +2,7 @@
 // SITE_URL sets the address used in canonical links and the sitemap.
 
 import { createHash } from "node:crypto";
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { indexEntries } from "../src/shared/resolve.ts";
 import type { Entry } from "../src/shared/types.ts";
@@ -35,6 +35,7 @@ setAssetVersion(
     .slice(0, 10),
 );
 copyFileSync("src/site/tokens.css", join(out, "tokens.css"));
+cpSync("src/site/photos", join(out, "photos"), { recursive: true });
 copyFileSync("src/site/styles.css", join(out, "styles.css"));
 writeFileSync(join(out, "index.html"), renderIndex(data, { siteUrl }));
 

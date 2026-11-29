@@ -14,6 +14,7 @@ const TYPES = {
   ".xml": "application/xml; charset=utf-8",
   ".txt": "text/plain; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".jpg": "image/jpeg",
 };
 
 const HEADERS = {
@@ -28,7 +29,7 @@ async function send(res, status, file) {
   res.writeHead(status, {
     ...HEADERS,
     "Content-Type": TYPES[extname(file)] ?? "application/octet-stream",
-    "Cache-Control": extname(file) === ".css" ? "public, max-age=3600" : "public, max-age=300",
+    "Cache-Control": extname(file) === ".jpg" ? "public, max-age=86400" : extname(file) === ".css" ? "public, max-age=3600" : "public, max-age=300",
   });
   res.end(body);
 }

@@ -80,4 +80,16 @@ assert.notEqual(fingerprint(indexEntries([...entries.filter((e) => e.id !== "au"
 // The save button goes to the Hub's save page.
 assert.ok(renderLocation(data, "uluru", opts).includes('href="https://hub.shutterhost.com.au/permits/save/uluru"'));
 
+// Photos: the home cover, Lake Tekapo, Antarctica and the NZ hub, each with alt text and a file.
+const { existsSync } = await import("node:fs");
+assert.match(renderIndex(data, opts), /class="cover-img" src="photos\/tekapo-church-1600\.jpg"/);
+for (const id of ["lake-tekapo", "antarctica"]) {
+  const html = renderLocation(data, id, opts);
+  assert.match(html, /class="banner-img"[^>]*alt="[^"]{20,}"/, `${id}: no photo`);
+  assert.ok(html.includes('Photo: <a href="https://ctphotography.com.au/">Craig Turnbull</a>'), `${id}: no photo credit`);
+}
+for (const f of ["tekapo-church", "antarctica-zodiac", "tasman-lake", "hooker-valley"]) {
+  for (const w of [800, 1600]) assert.ok(existsSync(`src/site/photos/${f}-${w}.jpg`), `missing ${f}-${w}.jpg`);
+}
+
 console.log(`site: ${data.locations.size} pages render with every field, data escaped`);
