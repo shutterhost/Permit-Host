@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-canterbury",
+  "name": "Canterbury",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
