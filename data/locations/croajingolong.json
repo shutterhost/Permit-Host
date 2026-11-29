@@ -1,0 +1,269 @@
+{
+  "kind": "location",
+  "id": "croajingolong",
+  "name": "Croajingolong National Park",
+  "preposition": "in",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "croajingolong drone",
+    "croajingolong national park drone",
+    "point hicks drone",
+    "point hicks lighthouse drone",
+    "thurra river drone",
+    "thurra dunes drone",
+    "croajingolong photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drones aren't allowed on any Parks Victoria land, Croajingolong included, so you can't fly one over Point Hicks, the Thurra River Dunes or the Wilderness Coast for fun. Flying a drone is a prohibited filming activity unless a Parks Victoria filming and photography permit explicitly allows it, with a fully licensed pilot and CASA certified operator (even under 2 kg), $20 million aviation cover and a flight map. The park's 1996 management plan predates drones, but notes that low flying or persistent aircraft spoil visitors' enjoyment, especially in the wilderness zones.",
+      "sources": [
+        "filming",
+        "media",
+        "plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit. A permit can cover several named dates and parks for up to six months. The management plan rates nature study and photography as not appropriate in the park's Reference Area zones, and subject to conditions in Special Protection Areas.",
+      "sources": [
+        "filming",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead. The management plan encourages commercial tours that offer sustainable nature based experiences within set limits. Overnight groups on the Wilderness Coast Walk are capped at eight people, with a two night limit at remote campsites.",
+      "sources": [
+        "lto",
+        "lto-toolkit",
+        "plan",
+        "wilderness-coast"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming in the park, applied for at least 8 weeks ahead. Croajingolong has no named wedding rate in the fee schedule.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "2026 to 2027 (GST inclusive): filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. Croajingolong has no named wedding rate, so it falls under the all other parks rates of $152.70 to $524.20 depending on the site's visitor rating; the rating of each Croajingolong site isn't stated. Tour operator licence from $435.40 a year plus use fees. Camping at Thurra River, Mueller Inlet, Wingan Inlet and Shipwreck Creek: $17.80 a night in peak season, $16.90 shoulder and $16.00 off peak. Wilderness Coast Walk hike-in sites: $6.60 per person a night.",
+      "sources": [
+        "fee-schedule",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63. Tour operator licences: LTOlicensing@parks.vic.gov.au. Park enquiries and camping: 13 19 63. The Wilderness Coast Walk east of Mallacoota is booked through NSW National Parks (Merimbula office, 02 6495 5000).",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto",
+        "park",
+        "wilderness-coast"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park closes on Catastrophic fire danger days, and no fires may be lit on Total Fire Ban days. Fires only in designated fireplaces, and none at all at Mueller Inlet, where motor boats are also banned. No pets or firearms. Camping only in designated areas, with bookings. Point Hicks Lightstation is reached on foot from the reserve gate on unsealed Point Hicks Road, and only guests staying in the keepers' cottages can go inside the lightstation's stone walls. The Thurra River Dunes have no track markers, so note your way back. Don't land on the islands in Mallacoota and Tamboon inlets from October to February, when shorebirds nest. Closed after fire, flood or storm damage: Saros Track, Sledge Track, Wingan Inlet Rapids Walk, Miners Track and several Mallacoota jetties. Thurra River Campground reopened for Easter 2026 after a new bridge opened in September 2025. Deer and fox shooting runs with the park left open. Under any filming permit: $20 million public liability, nothing attached to trees, and declare any off track locations.",
+      "sources": [
+        "park",
+        "guide",
+        "point-hicks",
+        "thurra",
+        "filming",
+        "filming-guide"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Parks Victoria describes Croajingolong as part of an Aboriginal cultural landscape, and the visitor guide says the park is named after the Aboriginal people of the area. Parks Victoria's 2023 East Gippsland conservation action plan says the far east of Victoria is significant to the Bidwell-Maap Aboriginal Council, the Bidwell First Nations Clans Aboriginal Corporation, the Nindi-Ngujarn Ngarigo Monero Aboriginal Corporation, the Ngarigo Nations Indigenous Corporation and local Aboriginal co-operatives. The 1996 management plan records abundant artefacts and middens around the inlets and estuaries. All cultural features are protected by law. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "guide",
+        "cap",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The Point Hicks Lighthouse page says all accommodation there is closed until further notice because of fire impact and lighthouse tours are unavailable, while the Point Hicks and Tamboon Inlet page still invites visitors to stay in the keepers' cottage and join a tour, and the 2026 to 2027 fee schedule lists cottage and tour fees. Confirm with Parks Victoria.",
+      "sources": [
+        "point-hicks",
+        "point-hicks-tamboon",
+        "fee-schedule"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Parks Victoria pages give different whale seasons: May to October on the Point Hicks Lighthouse page, October to May on the park and Point Hicks and Tamboon Inlet pages, and August to October on the Thurra River Campground page. Confirm with Parks Victoria.",
+      "sources": [
+        "point-hicks",
+        "park",
+        "point-hicks-tamboon",
+        "thurra"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "The visitor guide says Thurra River and Mueller Inlet camping is booked through the Point Hicks Lighthouse operator, while the Thurra River Campground page books Thurra River and Thurra North through Parks Victoria's own booking system. Confirm with Parks Victoria.",
+      "sources": [
+        "guide",
+        "thurra"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Croajingolong National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "point-hicks",
+      "title": "Parks Victoria, Point Hicks Lighthouse",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park/where-to-stay/point-hicks-lighthouse",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "point-hicks-tamboon",
+      "title": "Parks Victoria, Point Hicks and Tamboon Inlet",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park/attractions/point-hicks-and-tamboon-inlet",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "thurra",
+      "title": "Parks Victoria, Thurra River Campground",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park/where-to-stay/thurra-river-campground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wilderness-coast",
+      "title": "Parks Victoria, walk the Wilderness Coast",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/croajingolong-national-park/things-to-do/walk-the-wilderness-coast",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guide",
+      "title": "Parks Victoria, Croajingolong National Park visitor guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/visitor-guides-and-publications/croajingolong-national-park/croajingolong-np-visitor-guide.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Croajingolong National Park Management Plan 1996 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/croajingolong-national-park---management-plan---1996.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cap",
+      "title": "Parks Victoria, Conservation Action Plan: East Gippsland, July 2023 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/conservation-and-science/caps/east-gippsland-conservation-action-plan.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Parks Victoria, writing about Parks Victoria (media guidance)",
+      "url": "https://www.parks.vic.gov.au/media-centre/writing-about-parks-victoria",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
