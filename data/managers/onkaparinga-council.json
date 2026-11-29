@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "onkaparinga-council",
+  "name": "City of Onkaparinga",
+  "jurisdiction": "au-sa",
+  "website": "https://www.onkaparingacity.com/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
