@@ -11,11 +11,12 @@
   "rules": {
     "drones": {
       "status": "stated",
-      "text": "Visitors can't fly drones on reserved land, which includes South Bruny National Park (National Parks and Reserved Land Regulations 2019). PWS can authorise commercial and event filming or scientific research, with CASA certification first; drones aren't allowed on an Enthusiast Business Licence. The park covers only the southern tip of the island, and PWS doesn't say whether The Neck is reserved land, so check the PWS reserve map before flying elsewhere on Bruny.",
+      "text": "Visitors can't fly drones on reserved land, which includes South Bruny National Park (National Parks and Reserved Land Regulations 2019). PWS can authorise commercial and event filming or scientific research, with CASA certification first; the drone application form covers only commercial and management use, and drones aren't allowed on an Enthusiast Business Licence. The park covers only the southern tip of the island, and PWS doesn't say whether The Neck is reserved land, so check the PWS reserve map before flying elsewhere on Bruny.",
       "sources": [
         "drones-parks",
         "drones",
-        "park"
+        "park",
+        "rpa-form"
       ],
       "droneState": "banned"
     },
@@ -89,9 +90,10 @@
     },
     "restrictions": {
       "status": "stated",
-      "text": "A parks pass is needed to enter South Bruny National Park. Seasonal campfire bans apply on reserved land on Bruny. The lighthouse can only be climbed on a guided tour. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, formed tracks and beaches only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace. No pets.",
+      "text": "A parks pass is needed to enter South Bruny National Park. Seasonal campfire bans apply on reserved land on Bruny. The lighthouse can only be climbed on a guided tour. At penguin colonies such as The Neck: no flash on the beach, dim red light only and never at the penguins, and stay at least 3 m from burrows. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, formed tracks and beaches only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace. No pets.",
       "sources": [
         "park",
+        "penguin-guide",
         "lighthouse",
         "commercial-licence",
         "faq",
@@ -115,6 +117,14 @@
         "faq",
         "commercial-licence"
       ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
     }
   ],
   "sources": [
@@ -130,6 +140,14 @@
       "id": "lighthouse",
       "title": "PWS Tasmania, Cape Bruny Lighthouse",
       "url": "https://parks.tas.gov.au/explore-our-parks/south-bruny-national-park/cape-bruny-lighthouse",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "penguin-guide",
+      "title": "NRE Tasmania, penguin watching guidelines",
+      "url": "https://nre.tas.gov.au/wildlife-management/penguin-watching-guidelines",
       "checked": "2026-11-29",
       "readBy": "fetched",
       "recheck": "auto"
@@ -178,6 +196,14 @@
       "id": "drones-parks",
       "title": "PWS Tasmania, drones in parks",
       "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
       "checked": "2026-11-29",
       "readBy": "fetched",
       "recheck": "auto"

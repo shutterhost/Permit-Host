@@ -1,0 +1,167 @@
+{
+  "kind": "location",
+  "id": "jervis-bay",
+  "name": "Booderee National Park, Jervis Bay",
+  "manager": "parks-australia",
+  "jurisdiction": "au-jbt",
+  "searchTerms": [
+    "jervis bay drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Booderee is a Commonwealth reserve, where taking off, landing or taxiing an aircraft is an offence except at a designated landing area, unless a permit allows it. The EPBC Act defines an aircraft as anything held up by the air, which takes in drones. Booderee's own pages don't mention drones or say whether permits are given for recreational flying, so ask Parks Australia before you fly.",
+      "sources": [
+        "regs",
+        "act"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "The park's permit list covers commercial photography only, so personal photos need no permit. The Director of National Parks can restrict photography in all or part of the park by published notice.",
+      "sources": [
+        "permits",
+        "regs"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming, audio capture, photography or artwork in Booderee needs a permit. Using any image of the park for commercial gain needs one too, even if it wasn't taken for that reason, and commercial activity in the airspace up to 3,000 m above the park counts as being in it. The permit requirement may be waived for news of the day stories.",
+      "sources": [
+        "permits",
+        "regs",
+        "media"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Operating commercial land, boat or diving tours needs a permit. Photography workshops aren't named specifically, so confirm with Parks Australia.",
+      "sources": [
+        "permits"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Holding an event, including a wedding, needs a permit. A paid wedding photographer falls under commercial photography, which also needs a permit; confirm with Parks Australia. The botanic gardens host weddings.",
+      "sources": [
+        "permits",
+        "gardens"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "EPBC Regulations permit fees (compilation of 14 October 2024), Booderee: still photography, painting or audio $10 a day; commercial filming $250 a day; other commercial activities $50 a year. No fee for a permit to fly an aircraft or to capture or sell images. Park pass from 1 August 2024: $20 a vehicle a day (walkers and cyclists free); clients of commercial tour operators $6.50 per adult, under 16 free.",
+      "sources": [
+        "regs",
+        "permits",
+        "faq"
+      ]
+    },
+    "leadTime": {
+      "status": "not-stated",
+      "ask": "Parks Australia, Booderee Visitor Centre"
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Apply through the permits and licences page on the DCCEEW website, linked from Booderee's park passes and permits page. Media enquiries: the Parks Australia media team (parksmedia@dcceew.gov.au, 0439 582 686).",
+      "sources": [
+        "permits",
+        "media"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Bowen Island, at the entrance to Jervis Bay, is a seabird sanctuary with a little penguin colony and no public visitation. Pets aren't permitted in the park. Jet skis aren't permitted in park waters.",
+      "sources": [
+        "penguins",
+        "fox-control",
+        "boating"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Parks Australia and the Wreck Bay Aboriginal Community Council"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "permits",
+      "title": "Booderee National Park, park passes and permits",
+      "url": "https://booderee.gov.au/plan/park-passes-permits/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "Booderee National Park, park pass frequently asked questions",
+      "url": "https://booderee.gov.au/plan/park-passes-permits/frequently-asked-questions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "media",
+      "title": "Booderee National Park, media centre",
+      "url": "https://booderee.gov.au/news/media-centre/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "gardens",
+      "title": "Booderee National Park, botanic gardens",
+      "url": "https://booderee.gov.au/things-do/visit/botanic-gardens/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "boating",
+      "title": "Booderee National Park, fishing, boating and watercraft",
+      "url": "https://booderee.gov.au/things-do/activities/fishing-boating-watercraft/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "regs",
+      "title": "Environment Protection and Biodiversity Conservation Regulations 2000 (regs 12.24, 12.36, 12.38, 12.58, Schedule 11)",
+      "url": "https://www.legislation.gov.au/F2000B00190/latest/text",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "act",
+      "title": "Environment Protection and Biodiversity Conservation Act 1999, section 528 (definition of aircraft)",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-08-24/2026-08-24/text/original/epub/OEBPS/document_3/document_3.html",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "penguins",
+      "title": "Parks Australia news, Booderee's little-known penguins (May 2021)",
+      "url": "https://parksaustralia.gov.au/news/booderees-little-known-penguins/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fox-control",
+      "title": "Parks Australia news, Booderee National Park red fox control notice (2026)",
+      "url": "https://parksaustralia.gov.au/news/booderee-national-park-red-fox-control-notice/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

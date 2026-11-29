@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "au-jbt",
+  "name": "Jervis Bay Territory",
+  "parent": "au",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
