@@ -3,7 +3,7 @@
 import type { Data } from "../shared/resolve.ts";
 import { chain } from "../shared/resolve.ts";
 import { countryPath, esc, layout } from "./html.ts";
-import { DRONE_QUESTION, HOME_PHOTO, img } from "./photos.ts";
+import { DRONE_QUESTION, HOME_PHOTO, credit, img } from "./photos.ts";
 import { dronePill, locationPath, type SiteOptions } from "./page.ts";
 
 export function renderIndex(data: Data, opts: SiteOptions): string {
@@ -27,6 +27,7 @@ export function renderIndex(data: Data, opts: SiteOptions): string {
   <div class="cover-text band"><div class="wrap">
     ${DRONE_QUESTION}
     <h1>Can you fly a drone here?</h1>
+    <p class="cover-credit">${credit()}</p>
     <p>Drone and photography permit rules for parks and landmarks in Australia, New Zealand and Antarctica, from the official sources, with the date each was checked.</p>
   </div></div>
 </section>

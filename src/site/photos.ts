@@ -46,6 +46,14 @@ const hookerValley: Photo = {
   focus: "50% 50%",
 };
 
+/** Every photo on the site is the owner's own. */
+export const CREDIT = { name: "Craig Turnbull", url: "https://ctphotography.com.au/" };
+
+/** The credit line shown with each photo. */
+export function credit(): string {
+  return `Photo: <a href="${CREDIT.url}">${esc(CREDIT.name)}</a>`;
+}
+
 export const HOME_PHOTO = tekapoChurch;
 
 /** Header photos for location pages, by location id. */

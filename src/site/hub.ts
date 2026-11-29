@@ -5,7 +5,7 @@
 import { chain, type Data } from "../shared/resolve.ts";
 import type { DroneState, Jurisdiction, Location } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
-import { HUB_PHOTOS, img } from "./photos.ts";
+import { HUB_PHOTOS, credit, img } from "./photos.ts";
 import { droneState, locationPath, type SiteOptions } from "./page.ts";
 
 const STATE_WORDS: Record<DroneState, string> = {
@@ -97,7 +97,7 @@ export function renderHub(data: Data, country: Jurisdiction, opts: SiteOptions):
   <p class="crumbs"><a href="../">PermitHost</a> / ${esc(country.name)}</p>
   <h1>Can you fly a drone in ${esc(country.name)}'s parks?</h1>
   <p class="checked">${esc(sum)} The land manager's rule comes on top of the national rules below.</p>
-  ${photos?.cover ? `<figure class="banner">${img(photos.cover, "../", { eager: true, className: "banner-img" })}</figure>` : ""}
+  ${photos?.cover ? `<figure class="banner">${img(photos.cover, "../", { eager: true, className: "banner-img" })}<figcaption>${credit()}</figcaption></figure>` : ""}
 </div></section>
 
 <section class="band pt0"><div class="wrap">
@@ -108,7 +108,7 @@ export function renderHub(data: Data, country: Jurisdiction, opts: SiteOptions):
   </table></div>
 </div></section>
 
-${photos?.extra ? `<section class="band pt0"><div class="wrap"><figure class="banner">${img(photos.extra, "../", { className: "banner-img" })}</figure></div></section>` : ""}
+${photos?.extra ? `<section class="band pt0"><div class="wrap"><figure class="banner">${img(photos.extra, "../", { className: "banner-img" })}<figcaption>${credit()}</figcaption></figure></div></section>` : ""}
 
 ${national?.status === "stated" ? `<section class="band pt0"><div class="wrap">
   <h2>The national rules, everywhere in ${esc(country.name)}</h2>
