@@ -1,0 +1,240 @@
+{
+  "kind": "location",
+  "id": "purnululu",
+  "name": "Purnululu National Park",
+  "preposition": "in",
+  "manager": "dbca-wa",
+  "jurisdiction": "au-wa",
+  "searchTerms": [
+    "purnululu drone",
+    "purnululu national park drone",
+    "bungle bungles drone",
+    "bungle bungle range drone",
+    "cathedral gorge drone",
+    "purnululu photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Purnululu is a no drone zone: unauthorised drone use is strictly prohibited across the park, campgrounds included, so DBCA's statewide rule letting recreational pilots fly without approval doesn't apply here. DBCA's reasons are the very busy airspace over the Bungle Bungle Range, where scenic planes and helicopters fly low, and the threat drones pose to World Heritage values and to places of cultural significance to the Traditional Owners. Commercial drone work needs a DBCA filming licence or lawful authority, and the licensee must phone HeliSpirit on (08) 9168 1101 with the places and times it plans to fly, confirm this with the Purnululu Senior Ranger, and accept that flights may be restricted when aviation is busy, such as in peak tourist periods. Licensed pilots also follow DBCA's general conditions: tell the district before flying, and don't fly over recreation sites, campgrounds, car parks, trails, lookouts or gorges, or over Aboriginal cultural sites without the Traditional Owners' permission.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "walardi",
+        "filming-handbook"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or non commercial photos, including speculative images you might sell later, as long as you follow park rules and stay in areas open to the public. The Gija and Jaru people ask visitors to take only photos and leave only footprints, so keep to marked trails and never climb the fragile rock formations for a better angle.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "visitor-guide"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Commercial filming and photography needs a DBCA commercial filming licence or lawful authority. In Purnululu the licensee must contact the Senior Ranger, through the Purnululu Visitor Centre or the East Kimberley District office in Kununurra, at least 48 hours before filming and again on arrival. DBCA warns that a large advertising production built around the Bungle Bungle Range may attract substantially higher charges than the standard access charges.",
+      "sources": [
+        "filming",
+        "filming-handbook"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid guided workshops or tours need a DBCA commercial operations (T class) licence, and the filming handbook also counts workshops and courses as commercial filming. Confirm with DBCA which applies. Licensed operators in Purnululu can't light wood fires and must follow all fire bans, and before any overnight camping in Piccaninny Gorge they must register at the visitor centre during office hours, use portable stoves only and carry a personal locator beacon. Licensed tour operators wanting to camp should contact the Purnululu Visitor Centre about their requirements rather than booking as ordinary campers.",
+      "sources": [
+        "licensing",
+        "filming-handbook",
+        "operator-handbook",
+        "walardi"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "DBCA doesn't generally treat wedding photography as commercial filming. A wedding is a non commercial event, which needs lawful authority from the Parks and Wildlife Service if it involves more than 100 people or other listed activities. Anyone organising an event who wants to camp in the park should contact the Purnululu Visitor Centre first. No Purnululu specific wedding rules are published, and the drone ban applies to wedding shoots too.",
+      "sources": [
+        "filming-handbook",
+        "activities",
+        "walardi",
+        "park"
+      ],
+      "permit": "depends"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "As listed at 29 November 2026. Park entry: $17 per standard vehicle ($10 concession), $8 a person in vehicles with more than 12 people ($3.50 concession), $10 per motorcycle, paid online when booking a campsite or at the ticket machine at the visitor centre; a WA park pass covers it, and filming authority holders don't pay entry. Camping is charged per person per night on DBCA's Purnululu rates: $20 an adult ($15 concession, $5.50 a child) at campgrounds with facilities, $15 ($12.50 concession, $4.50 a child) without, paid by card when booking. Commercial filming: $117 application fee plus access charges (stills $137.50 half day, $275 full day; motion $550 half day, $770 full day; $1,100 for three or more days), possibly much more for big advertising shoots of the Bungle Bungle Range, and supervision $55 an hour where needed. T class licence: $117 application fee, annual licence charge waived to 30 June 2028. Tour passengers $8 a day each ($8.50 from 1 September 2027). No separate drone fee is published.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "camping-fees",
+        "walardi",
+        "filming",
+        "filming-handbook",
+        "licensing"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial filming: apply at least four weeks ahead, and contact the Senior Ranger at least 48 hours before filming starts. T class licence: usually seven to 10 working days. Non commercial events: at least eight weeks. Campsites book up to 180 days ahead through Park Stay WA, but only for the May to September tourist season; other dates open once the park's seasonal opening and closing are confirmed. The Piccaninny Gorge Trek must be booked online, as numbers are limited.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "licensing",
+        "activities",
+        "walardi",
+        "visitor-guide"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming and tour licences through DBCA's Commercial Operator Licensing System (https://cols.dbca.wa.gov.au/). Filming questions: filming@dbca.wa.gov.au. Local contacts: Purnululu Visitor Centre, (08) 9168 4295 or purnululuvisitorcentre@dbca.wa.gov.au (8 am to 12 pm and 1 pm to 4 pm), and the Kununurra Parks and Wildlife office (East Kimberley District), Lot 248 Ivanhoe Road, Kununurra, (08) 9168 4200 or kununurra@dbca.wa.gov.au. Commercial drone pilots also call HeliSpirit on (08) 9168 1101. Campsites are booked through Park Stay WA (parkstay.dbca.wa.gov.au), the private Bellburn lodges through the Kununurra Visitor Centre on (08) 9168 1177, and non commercial events use the lawful authority form sent to the local office.",
+      "sources": [
+        "filming",
+        "filming-handbook",
+        "park",
+        "visitor-guide",
+        "walardi",
+        "activities"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park opens only in the dry season. Access is by high clearance four wheel drive on the unsealed 53 km Spring Creek Track (allow 1.5 to 3 hours), with single axle trailers and caravans only, a 50 km/h limit on all roads and no fuel in the park, so carry enough for at least 300 km. Register at the visitor centre on arrival. Walk only on marked trails, don't climb on any rock formation (The Window included), and leave plants, animals and rocks where they are. Heat can top 40°C, with radiant heat over 50°C, so carry a litre of water per person for every hour of walking. Helicopters fly throughout the park and the Bellburn airstrip is very busy with planes and helicopters from April to October; don't wave at a helicopter unless it's an emergency. No fires (bring a gas stove), no generators at Walardi, no pets, firearms or fishing, no bins, and bore water must be treated. The Piccaninny Gorge Trek is for very experienced hikers only: register and deregister at the visitor centre, carry a registered PLB, and don't swim or use soap at Black Rock Pool. Commercial work needs $10 million public liability.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "bellburn",
+        "walardi",
+        "filming-handbook"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DBCA recognises the Gija and Jaru people as the Traditional Owners, and the park is their traditional homeland. They ask visitors to respect the cultural significance of the landscape by walking only on marked trails, leaving everything as they find it (take only photos, leave only footprints), not climbing on rock structures and obeying signs. DBCA counts harm to areas of cultural significance among its reasons for the drone ban, and the Stonehenge trail introduces traditional Aboriginal uses of plants. No further park specific photography protocol is published, so DBCA's statewide rules apply: Aboriginal cultural content needs the written consent of the relevant Native Title group or Traditional Owners, commercial drones mustn't fly over or film known Aboriginal cultural sites without their permission, and commercial photography on registered Aboriginal sites needs Department of Planning, Lands and Heritage approval.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "filming",
+        "filming-handbook"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "restrictions",
+      "text": "The April 2026 filming handbook says Purnululu closes on 31 December and reopens on 1 April each year, while the park page says it's generally open from April or May until late November, weather permitting, and closes from about November to April. Check park alerts and confirm dates with the visitor centre.",
+      "sources": [
+        "filming-handbook",
+        "park"
+      ]
+    },
+    {
+      "field": "howToApply",
+      "text": "The park page and the March 2026 visitor guide give the Purnululu Visitor Centre number as (08) 9168 4295, while the visitor centre's own page and the filming handbook give (08) 9168 7300.",
+      "sources": [
+        "park",
+        "visitor-guide",
+        "visitor-centre",
+        "filming-handbook"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Explore Parks WA, Purnululu National Park",
+      "url": "https://exploreparks.dbca.wa.gov.au/park/purnululu-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-guide",
+      "title": "DBCA, Purnululu National Park visitor guide, March 2026 (PDF)",
+      "url": "https://exploreparks.dbca.wa.gov.au/media/3781/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "visitor-centre",
+      "title": "Explore Parks WA, Purnululu Visitor Centre",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/purnululu-visitor-centre",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "bellburn",
+      "title": "Explore Parks WA, Bellburn Airstrip",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/bellburn-airstrip",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walardi",
+      "title": "Explore Parks WA, Walardi Campground",
+      "url": "https://exploreparks.dbca.wa.gov.au/site/walardi-campground",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping-fees",
+      "title": "Explore Parks WA, camping fees",
+      "url": "https://exploreparks.dbca.wa.gov.au/camping-fees",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DBCA, commercial filming",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-filming",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-handbook",
+      "title": "DBCA, Commercial Filming and Photography Handbook, effective April 2026 (PDF), section 7.4 Purnululu National Park, section 6.8 closures and section 18 contacts",
+      "url": "https://www.dbca.wa.gov.au/media/430/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "operator-handbook",
+      "title": "DBCA, Commercial Operator Handbook, effective April 2026 (PDF), section 10.10 Purnululu National Park",
+      "url": "https://www.dbca.wa.gov.au/media/581/download",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "licensing",
+      "title": "DBCA, commercial operations licensing",
+      "url": "https://www.dbca.wa.gov.au/management/nature-based-tourism/commercial-activities/commercial-operations-licensing",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Explore Parks WA, events, school and group activities in parks",
+      "url": "https://exploreparks.dbca.wa.gov.au/events-school-and-group-activities-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
