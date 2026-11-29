@@ -1,0 +1,28 @@
+{
+  "kind": "manager",
+  "id": "auckland-council",
+  "name": "Auckland Council",
+  "jurisdiction": "nz-auckland",
+  "website": "https://www.aucklandcouncil.govt.nz/",
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "droneState": "allowed-with-conditions",
+      "sources": [
+        "drones"
+      ],
+      "text": "Drones can be flown without a permit in most local parks, following Auckland Council's rules and CAA Part 101. Some places are always off limits, including several regional parks (among them Whatipū in the Waitākere Ranges and the Muriwai gannet colony), cemeteries, Tūpuna Maunga, Auckland Botanic Gardens and Cornwall Park. Professional drone filming in public places needs a permit through Screen Auckland."
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "drones",
+      "title": "Auckland Council, flying drones and unmanned aerial vehicles (UAVs)",
+      "url": "https://www.aucklandcouncil.govt.nz/en/parks-recreation/get-outdoors/drones-unmanned-aerial-vehicles.html",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}

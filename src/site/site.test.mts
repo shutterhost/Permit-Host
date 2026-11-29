@@ -82,10 +82,10 @@ assert.ok(renderLocation(data, "uluru", opts).includes('href="https://hub.shutte
 
 // Photos: the home cover, Lake Tekapo, Antarctica and the NZ hub, each with alt text and a file.
 const { existsSync } = await import("node:fs");
-assert.match(renderIndex(data, opts), /class="cover-img" src="photos\/tekapo-church-1600\.jpg"/);
+assert.match(renderIndex(data, opts), /class="cover-img ph-tekapo-church" src="photos\/tekapo-church-1600\.jpg"/);
 for (const id of ["lake-tekapo", "antarctica"]) {
   const html = renderLocation(data, id, opts);
-  assert.match(html, /class="banner-img"[^>]*alt="[^"]{20,}"/, `${id}: no photo`);
+  assert.match(html, /class="banner-img[^"]*"[^>]*alt="[^"]{20,}"/, `${id}: no photo`);
   assert.ok(html.includes('Photo: <a href="https://ctphotography.com.au/">Craig Turnbull</a>'), `${id}: no photo credit`);
 }
 for (const f of ["tekapo-church", "antarctica-ship", "tasman-lake", "hooker-valley"]) {
@@ -134,3 +134,18 @@ console.log(`site: ${data.locations.size} pages render with every field, data es
   assert.ok(renderIndex(data, opts).includes('href="australia/victoria/"'), "home links the victoria page");
   assert.ok(hubs.every((h) => h.locations.length >= 2), "no single-place state pages");
 }
+
+// The home page stats are counted from the data and add up.
+{
+  const { siteStats } = await import("./stats.ts");
+  const s = siteStats(data);
+  assert.equal(s.places, data.locations.size);
+  assert.equal(s.answers.reduce((n, a) => n + a.count, 0), s.places, "stats: drone answers add up to the places");
+  assert.ok(renderIndex(data, opts).includes(`<b>${s.places}</b><span>places</span>`), "home shows the place count");
+}
+
+// No inline style attributes: the CSP blocks them, so they'd be silently ignored.
+for (const l of data.locations.values()) {
+  assert.ok(!/<[^>]+\sstyle="/.test(renderLocation(data, l.id, opts)), `${l.id}: inline style attribute`);
+}
+assert.ok(!/<[^>]+\sstyle="/.test(renderIndex(data, opts)), "home: inline style attribute");

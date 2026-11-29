@@ -11,6 +11,7 @@ import { renderAlerts } from "../src/site/alerts.ts";
 import { loadMaps } from "../src/site/maps.ts";
 import { hubCountries, hubPath, renderHub } from "../src/site/hub.ts";
 import { setAssetVersion } from "../src/site/html.ts";
+import { photoCss } from "../src/site/photos.ts";
 import { renderIndex } from "../src/site/index.ts";
 import { locationPath, renderLocation } from "../src/site/page.ts";
 import { renderSearchTemplate, searchIndex } from "../src/site/search.ts";
@@ -31,16 +32,18 @@ const maps = loadMaps();
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
+// Photo crops go in the stylesheet: the CSP blocks inline style attributes.
+const styles = `${readFileSync("src/site/styles.css", "utf8")}\n/* Photo crops (generated) */\n${photoCss()}\n`;
 setAssetVersion(
   createHash("sha256")
     .update(readFileSync("src/site/tokens.css"))
-    .update(readFileSync("src/site/styles.css"))
+    .update(styles)
     .digest("hex")
     .slice(0, 10),
 );
 copyFileSync("src/site/tokens.css", join(out, "tokens.css"));
 cpSync("src/site/photos", join(out, "photos"), { recursive: true });
-copyFileSync("src/site/styles.css", join(out, "styles.css"));
+writeFileSync(join(out, "styles.css"), styles);
 writeFileSync(join(out, "index.html"), renderIndex(data, { siteUrl }));
 
 const urls = [`${siteUrl}/`];
