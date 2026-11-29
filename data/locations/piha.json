@@ -1,0 +1,83 @@
+{
+  "kind": "location",
+  "id": "piha",
+  "name": "Piha",
+  "manager": "auckland-council",
+  "jurisdiction": "nz-auckland",
+  "searchTerms": [
+    "piha drone",
+    "piha beach drone",
+    "lion rock drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Piha isn't on Auckland Council's list of parks where drones are banned (Whatipū, further south in the Waitākere Ranges, is), so the council's rules for council-managed land apply: log every flight on Airshare, stay 30 m from people, dogs and livestock, 20 m from buildings and 50 m from power lines, never fly over or within 30 m of shorebirds, nesting birds or their dune and beach habitat (take off at least 100 m away), don't fly over park roads, crowds or private property, and don't fly over sites of significance to mana whenua without permission. Drones over 2.5 kg need council permission. Professional drone filming needs a permit.",
+      "sources": [
+        "drones"
+      ],
+      "droneState": "allowed-with-conditions"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Auckland Council (09 301 0101)"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Professional filming with a drone in public places (film and TV, advertising, paid or promotional video) needs a permit, arranged through Screen Auckland. Rules for commercial photography without a drone aren't on this page.",
+      "sources": [
+        "drones"
+      ],
+      "permit": "depends"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "Auckland Council (09 301 0101)"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Auckland Council (09 301 0101)"
+    },
+    "cost": {
+      "status": "not-stated",
+      "ask": "Auckland Council (09 301 0101)"
+    },
+    "leadTime": {
+      "status": "not-stated",
+      "ask": "Auckland Council (09 301 0101)"
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Log recreational flights on Airshare. For professional drone filming, see Screen Auckland for the permit. Drones over 2.5 kg need Auckland Council's permission.",
+      "sources": [
+        "drones"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Follow the Public Safety and Nuisance Bylaw 2013 (no flying that scares, harms or bothers people) and the Privacy Act 2020: identifiable images of people taken without permission, especially over private property, can breach it. Stop flying if council staff ask.",
+      "sources": [
+        "drones"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Don't fly over sites of significance to mana whenua without permission. Which sites at Piha count isn't stated on this page, so ask Auckland Council.",
+      "sources": [
+        "drones"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "drones",
+      "title": "Auckland Council, flying drones and unmanned aerial vehicles (UAVs)",
+      "url": "https://www.aucklandcouncil.govt.nz/en/parks-recreation/get-outdoors/drones-unmanned-aerial-vehicles.html",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    }
+  ]
+}
