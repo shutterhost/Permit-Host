@@ -1,0 +1,261 @@
+{
+  "kind": "location",
+  "id": "ben-lomond",
+  "name": "Ben Lomond National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "ben lomond drone",
+    "ben lomond national park drone",
+    "ben lomond photography",
+    "jacobs ladder drone",
+    "jacobs ladder ben lomond photography",
+    "legges tor photography",
+    "ben lomond ski field drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Ben Lomond National Park, Jacobs Ladder, the plateau, Legges Tor and the alpine village included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The ski field sits inside the park: the 2010 Ski Slope Plan says PWS is its managing authority, with commercial and private sites held under PWS or Crown leases and licences. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "village",
+        "ski-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. The plateau sits about 1500 m up, ringed by dolerite cliffs, columns and boulder fields, with alpine wildflowers in summer and snow in winter. Bennetts wallabies and wombats are common around the alpine village, pademelons are abundant, and Forester kangaroos turn up especially along the south west edge of the park. Walking up the Jacobs Ladder road isn't allowed, for safety.",
+      "sources": [
+        "filming",
+        "faq",
+        "park"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. On the mountain, private operators run equipment hire and lessons, and the village lodges are owned privately or by alpine clubs and generally kept for members and their guests.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "park",
+        "village"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. The 1998 management plan allows licences for services tied to tourism, recreation, education or scientific study, and caps licensed walking, skiing and other groups in the Natural Zone at 13 people: up to 10 clients with at least one guide per five clients. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Ben Lomond National Park isn't one of PWS's featured wedding locations, but couples can choose another park. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Every guest needs a parks pass. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A parks pass is needed to enter the park. The campground 1 km inside the park is free: 6 unpowered sites, first come first served. Village lodges are for members and their guests, with fees set by each lodge. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "camping",
+        "village",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Local questions: Tamar Field Centre, 03 6724 7790, Tamar@parks.tas.gov.au, or the PWS Northern Regional Office, 171 Westbury Road, Prospect, 03 6777 2179. Road conditions in ski season: 0429 646 557.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park",
+        "village"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The road is unsealed, with a 30 km/h limit, and the last climb up Jacobs Ladder is steep and winding; uphill traffic gives way. All vehicles must carry snow chains from June to September, and the road can close without notice in snow and ice at the barrier 4.5 km below the village. You use the road at your own risk, and PWS won't help recover vehicles except in an emergency. Alpine weather can bring snow, rain and wind at any time of year, so carry waterproofs and warm layers and stay on formed tracks. Bush campers must be at least 500 m from any road and should use fuel stoves. Air drops are only allowed for management or emergencies. No pets in national parks. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "camping",
+        "plan",
+        "weddings",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park lies within the country of the Ben Lomond nation, thought to have been three or four clans of 150 to 200 people, and that long association gives it special significance to today's Tasmanian Aboriginal community. The 1998 management plan records an Aboriginal quarry site below Coalmine Crag and says sites of Aboriginal significance aren't publicised unless they've been assessed with the Aboriginal community as suitable. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval first.",
+      "sources": [
+        "park",
+        "plan",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Ben Lomond National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/ben-lomond-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "village",
+      "title": "PWS Tasmania, Ben Lomond Alpine Village",
+      "url": "https://parks.tas.gov.au/explore-our-parks/ben-lomond-national-park/ben-lomond-alpine-village",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Ben Lomond camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/ben-lomond-national-park/ben-lomond-camping",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "PWS Tasmania, Ben Lomond National Park Management Plan 1998 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Ben%20Lomond%20Management%20Plan%201998.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ski-plan",
+      "title": "PWS Tasmania, Ben Lomond National Park Ski Slope Plan, April 2010 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Draft_Ben_Lomond_National_Park_Ski_Slope_Plan_2010.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

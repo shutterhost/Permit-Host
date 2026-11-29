@@ -155,6 +155,9 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "little-desert": { source: "capad-terrestrial", feature: "Little Desert National Park", query: "PA_ID='VIC_3298'" },
   "curio-bay": { source: "doc-pcl", feature: "Curio Bay Scientific Reserve", query: "NaPALIS_ID=2800551" },
   "kahurangi": { source: "doc-pcl", feature: "Kahurangi National Park", query: "NaPALIS_ID=2799319" },
+  "mount-william": { source: "capad-terrestrial", feature: "Mount William National Park", query: "PA_ID='TAS_50247'" },
+  "arthur-pieman": { source: "capad-terrestrial", feature: "Arthur-Pieman Conservation Area", query: "PA_ID='TAS_50014'" },
+  "ben-lomond": { source: "capad-terrestrial", feature: "Ben Lomond National Park", query: "PA_ID='TAS_50237'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
