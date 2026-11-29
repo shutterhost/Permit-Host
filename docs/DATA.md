@@ -127,6 +127,14 @@ place when its fingerprint changes (see sony-loan-gear `docs/permithost.md`).
 Each location page's "Save and get alerts" button links to the Hub's save
 page; the Hub does the saving, behind its own sign-in.
 
+## stats.json
+
+Every build also writes `dist/stats.json`: the number of places, countries,
+land managers and official sources, and the build date (`statsJson()` in
+`src/site/stats.ts`, the same counts as the home page band). The Shutter Host
+marketing site reads `places` from it, so its PermitHost card never needs
+updating by hand. It holds nothing but those public counts.
+
 ## Maps
 
 `data/maps/<location id>.json` holds a park's boundary as a small outline, drawn
