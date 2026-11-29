@@ -1,0 +1,168 @@
+{
+  "kind": "location",
+  "id": "wilsons-promontory",
+  "name": "Wilsons Promontory National Park",
+  "preposition": "at",
+  "manager": "parks-victoria",
+  "jurisdiction": "au-vic",
+  "searchTerms": [
+    "wilsons promontory drone",
+    "wilsons prom drone",
+    "wilsons promontory photography permit"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "The park's visitor rules list no drones or remotely piloted aircraft, and recreational drones aren't allowed on any Parks Victoria land. Commercial drone filming is only possible if a Parks Victoria filming and photography permit explicitly allows it, with a licensed pilot and CASA certified operator.",
+      "sources": [
+        "park",
+        "filming"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit needed for hobby photos with basic gear that aren't made commercially available, or for personal video.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Shoots done as a trade or business, including portrait and commercial photographers, need a Parks Victoria filming and photography permit.",
+      "sources": [
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Paid workshops or tours run regularly need a Parks Victoria tour operator licence, and Photography Tours are a licensable activity. A one off event, or more than 30 people, will likely need an event permit instead.",
+      "sources": [
+        "lto",
+        "lto-toolkit"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "A Parks Victoria wedding permit covers the ceremony and any wedding photography or filming, applied for at least 8 weeks ahead. The Prom has its own wedding rates, including a photography only rate.",
+      "sources": [
+        "weddings",
+        "fee-schedule"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Wedding rates, GST inclusive, 2026 to 2027 (2027 to 2028 in brackets): photography only $214.60 ($220.60), ceremony and photography $392.80 ($403.60), ceremony, photography and reception $676.60 ($695.20). Filming administration $78.30 per staff member per hour (2 hour minimum, more for drones), supervision $97.80 per hour if needed. Tour operator licence from $435.40 a year plus use fees.",
+      "sources": [
+        "fee-schedule",
+        "lto"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Filming 10 business days, 20 with a drone. Weddings 8 weeks. Tour operator licence 8 weeks before the first activity is recommended.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, wedding and tour operator applications through ParkConnect. Filming and weddings: events@parks.vic.gov.au or 13 19 63.",
+      "sources": [
+        "filming",
+        "weddings",
+        "lto"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No pets, fires, solid fuel BBQ heating, generators or firearms. Big Drift Walk and the Stockyard car park are closed for Prom Sanctuary works, and Stockyard Campground is closed until further notice. Invasive species control programs run from 1 July 2025 to 30 June 2027.",
+      "sources": [
+        "park"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The Prom is part of an Aboriginal cultural landscape. The 2000 management plan records it as highly significant to the Gunai Kurnai and Boonerwrung, with shell middens and artefact scatters along much of the coast and on offshore islands, all protected by law. Filming applications are assessed under the Aboriginal Heritage Act 2006, and Parks Victoria suggests consulting Traditional Owners early.",
+      "sources": [
+        "park",
+        "plan",
+        "filming-guide"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "park",
+      "title": "Parks Victoria, Wilsons Promontory National Park (incl. change of conditions)",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "Parks Victoria, Wilsons Promontory National Park Management Plan 2000 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/management-plans/resource-library/wilsons-promontory-national-park---management-plan---2000.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "Parks Victoria, apply for a filming and photography permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-filming-and-photography-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming-guide",
+      "title": "Parks Victoria, sustainable filming and photography guide (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/events-and-filming-permits/parks-victoria-sustainable-filming-and-photography-guide-20201203-pdf.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "Parks Victoria, apply for a wedding permit",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/events-and-filming-permits/apply-for-a-wedding-permit",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto",
+      "title": "Parks Victoria, become a licensed tour operator",
+      "url": "https://www.parks.vic.gov.au/get-into-nature/licensed-tour-operators/become-a-licensed-tour-operator",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lto-toolkit",
+      "title": "Parks Victoria, tour operator and activity provider licensing toolkit 2024 to 2025 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/get-into-nature/licensed-tour-operators/tour-operator-and-activity-provider-licensing-toolkit.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fee-schedule",
+      "title": "Parks Victoria, fees and charges schedule 2026 to 2027 (PDF)",
+      "url": "https://www.parks.vic.gov.au/-/media/project/pv/main/parks/documents/about-us/parks-victoria-fees-and-charges-2026-27.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

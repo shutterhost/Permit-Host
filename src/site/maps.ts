@@ -47,6 +47,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "whitehaven-beach": { source: "capad-terrestrial", feature: "Whitsunday Islands National Park", query: "PA_ID='QLD_0058WHS001'" },
   kosciuszko: { source: "capad-terrestrial", feature: "Kosciuszko National Park", query: "PA_ID='NSW_N0018'" },
   "sydney-harbour-national-park": { source: "capad-terrestrial", feature: "Sydney Harbour National Park", query: "PA_ID='NSW_N0039'" },
+  grampians: { source: "capad-terrestrial", feature: "Grampians National Park", query: "PA_ID='VIC_3316'" },
+  "wilsons-promontory": { source: "capad-terrestrial", feature: "Wilsons Promontory National Park", query: "PA_ID='VIC_3308'" },
   kakadu: { source: "capad-terrestrial", feature: "Kakadu National Park", query: "PA_ID='CWTH_06'" },
   "wineglass-bay": { source: "capad-terrestrial", feature: "Freycinet National Park", query: "PA_ID='TAS_50241'" },
   "great-barrier-reef": { source: "capad-marine", feature: "Great Barrier Reef Marine Park", query: "AUTHORITY='GBRMPA'" },
