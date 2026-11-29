@@ -125,3 +125,26 @@ the same. The Hub reads this file once a day and emails people who saved a
 place when its fingerprint changes (see sony-loan-gear `docs/permithost.md`).
 Each location page's "Save and get alerts" button links to the Hub's save
 page; the Hub does the saving, behind its own sign-in.
+
+## Maps
+
+`data/maps/<location id>.json` holds a park's boundary as a small outline, drawn
+on its page as plain SVG with a scale bar and the dataset's attribution
+(`src/site/maps.ts`). Only official boundary data is used:
+
+| Dataset | Places | Licence and attribution |
+| --- | --- | --- |
+| CAPAD 2024 (terrestrial and marine), DCCEEW | Australian national parks, the Great Barrier Reef Marine Park | CC BY: "Collaborative Australian Protected Areas Database (CAPAD) 2024, Commonwealth of Australia 2025", acknowledging DCCEEW. Current as at 30 June 2024 |
+| DOC Public Conservation Land and Marine Reserves | NZ national parks, the Stack Conservation Area, Cathedral Cove | CC BY 4.0: "Crown Copyright: Department of Conservation Te Papa Atawhai [year]", with when the data was acquired and that it may now be out of date |
+
+`MAP_SOURCES` in `src/site/maps.ts` records each place's dataset and the query
+that selects its feature. To refresh: fetch each feature as GeoJSON (EPSG:4326)
+from the dataset's query endpoint (`DATASETS`) into a folder, one
+`<location id>.geojson` each, then run
+`FETCHED=YYYY-MM-DD npm run import:maps -- <folder>`. The import merges the
+polygons, simplifies them for a 640 px map and rounds to about 10 m.
+
+Places with no official boundary (beaches, buildings, towns, and Antarctica,
+whose openly reachable coastline data forbids commercial use) get no map
+rather than a guessed one. DOC has said its open data service addresses change
+from April 2026, so check `DATASETS` before a refresh.

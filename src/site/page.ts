@@ -4,6 +4,7 @@
 import { chain, resolve, type Data, type Layer } from "../shared/resolve.ts";
 import type { DroneState, Field, FieldName, Location, PermitAnswer, Source } from "../shared/types.ts";
 import { countryPath, esc, layout, niceDate } from "./html.ts";
+import { renderMap, type MapFile } from "./maps.ts";
 import { LOCATION_PHOTOS, credit, img } from "./photos.ts";
 
 export const HUB_URL = "https://hub.shutterhost.com.au/";
@@ -69,6 +70,8 @@ function permitCell(field: Field | undefined): string {
 
 export interface SiteOptions {
   siteUrl: string;
+  /** Park boundary outlines by location id (data/maps). */
+  maps?: Map<string, MapFile>;
 }
 
 export function locationPath(location: Location): string {
@@ -180,7 +183,11 @@ export function renderLocation(data: Data, id: string, opts: SiteOptions): strin
   </div>
 </div></section>
 
-<section class="band pt0"><div class="wrap near-wrap">
+${opts.maps?.get(id) ? `<section class="band pt0"><div class="wrap">
+  <h2>Where the rules apply</h2>
+  ${renderMap(opts.maps.get(id)!)}
+</div></section>
+` : ""}<section class="band pt0"><div class="wrap near-wrap">
   <h2>Nearby spots</h2>
   <div class="near">${nearby || `<p class="src">No other researched spots nearby yet.</p>`}</div>
 </div></section>

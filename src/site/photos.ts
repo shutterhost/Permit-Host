@@ -46,6 +46,14 @@ const hookerValley: Photo = {
   focus: "50% 50%",
 };
 
+const sydneyOperaHouse: Photo = {
+  file: "sydney-opera-house",
+  alt: "The Sydney Opera House across Circular Quay under grey cloud, seen from stone stairs in The Rocks",
+  width: 1600,
+  height: 1066,
+  focus: "55% 42%",
+};
+
 /** Every photo on the site is the owner's own. */
 export const CREDIT = { name: "Craig Turnbull", url: "https://ctphotography.com.au/" };
 
@@ -60,10 +68,12 @@ export const HOME_PHOTO = tekapoChurch;
 export const LOCATION_PHOTOS: Record<string, Photo> = {
   "lake-tekapo": tekapoChurch,
   antarctica: antarcticaShip,
+  "sydney-opera-house": sydneyOperaHouse,
 };
 
 /** Country hubs: a header photo and an optional second photo further down. */
 export const HUB_PHOTOS: Record<string, { cover: Photo; extra?: Photo }> = {
+  au: { cover: sydneyOperaHouse },
   nz: { cover: tasmanLake, extra: hookerValley },
 };
 
