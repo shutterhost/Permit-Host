@@ -1,0 +1,222 @@
+{
+  "kind": "location",
+  "id": "tunnel-beach",
+  "name": "Tunnel Beach",
+  "manager": "doc",
+  "jurisdiction": "nz-otago",
+  "searchTerms": [
+    "tunnel beach drone",
+    "tunnel beach dunedin drone",
+    "tunnel beach photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "DOC's Tunnel Beach Walk page says no drones: flying without a permit is strictly prohibited (see DOC's rules for all conservation land). On DOC's drone zone map data, Tunnel Beach Recreation Reserve and the Tunnel Beach marginal strip are orange for both recreational and commercial flying (case by case). The Otago CMS allows aircraft in this part of Otago only as shown on its aircraft access map and policies, and its definition of aircraft includes remotely piloted aircraft. DOC's conditions keep drones 150 m horizontally from seals and sea lions, which rest on the beach here, and away from car parks.",
+      "sources": [
+        "walk",
+        "zones",
+        "cms",
+        "drones-cond"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. The Otago CMS defines commercial filming and photography as any done on public conservation land for gain or reward. Follow the track rules (see Restrictions).",
+      "sources": [
+        "cms",
+        "walk"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for commercial filming or still photography on public conservation land. The Otago CMS grants one outside national parks only where clashes with visitors are avoided or managed (for example by time or place), effects on conservation values and Ngāi Tahu sites of significance are avoided or mitigated, any aircraft use follows its aircraft policies, and the shoot fits the outcome for the place. For this stretch of coast that outcome includes keeping its natural and often wild character, marine mammals and seabirds breeding well where people watch them, and operators managing their effects on wildlife. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "cms",
+        "process"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. The Tunnel Beach Walk is not on DOC's Southern South Island conforming tracks schedule, so guiding there needs a full land-based guiding application rather than a conforming tracks permit. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930 (one-off categories run $740 to $930); per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Orange zone drone applications from $2,450 (recreational or commercial); commercial drone permits add a $360 management fee and, for photography or filming, $250 a half day or $500 a full day. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "fees",
+        "drones-rec",
+        "drones-com",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Orange zone drone applications vary.",
+      "sources": [
+        "process",
+        "processing",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Orange zone drone applications use DOC's orange and red category form, sent to the same address. Local information: DOC Ōtepoti/Dunedin office, dunedinoffice@doc.govt.nz, 0800 275 362.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-rec",
+        "walk"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs. Stay on the gravel track to protect critically endangered coastal turf on the headland, keep clear of the high, unfenced and unstable cliff edges, and avoid trespassing on private land. The beach is unsafe at high tide and in rough seas, and the tunnel is dark with slippery steps (bring a torch). Fur seals and sea lions rest on the beach: stay at least 20 m away. The car park, run by Dunedin City Council, opens 8 am to 9 pm from September to March and 9 am to 5 pm from April to August; cars left after closing are locked in and may be impounded, and there's no parking on Tunnel Beach Road, which matters for sunrise and sunset shoots. Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "walk",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC says Te Rūnanga o Ōtākou hold mana whenua over Tunnel Beach. Early Kāi Tahu named coastal Otago Te Tai o Ārai te Uru, after the waka Ārai te Uru, wrecked at Matakaea/Shag Point. The Otago CMS describes this part of Otago as ancestral land (whenua tupuna) of great importance to Ngāi Tahu and draws filming applicants' attention to A Guideline for Filming within the Takiwā of Ngāi Tahu (2010). DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply.",
+      "sources": [
+        "walk",
+        "cms",
+        "process"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "walk",
+      "title": "DOC, Tunnel Beach Walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/dunedin-area/things-to-do/tunnel-beach-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Otago Conservation Management Strategy 2016 incorporating the 2022 partial review, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/otago/otago-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

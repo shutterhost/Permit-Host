@@ -1,0 +1,266 @@
+{
+  "kind": "location",
+  "id": "lake-pukaki",
+  "name": "Lake Pukaki",
+  "manager": "linz",
+  "jurisdiction": "nz-canterbury",
+  "searchTerms": [
+    "lake pukaki drone",
+    "lake pukaki photography",
+    "lake pukaki photoshoot"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No official page we could read sets drone rules for Lake Pukaki itself. Many South Island lakebeds, including most major lakes, are Crown land managed by Toitū Te Whenua, which charges a drone only filming fee on Land Act land, so commercial drone work over Crown land it manages needs its permission; it says recreation activities on Crown land need a permit but doesn't name recreational drones. DOC conservation land at the lake needs a DOC permit to take off, land or hover, recreational or commercial: on DOC's drone zone map data the Lake Pūkaki marginal strip and the Lake Pūkaki Terminal Moraine Conservation Area are orange for both (case by case). CAA rules apply everywhere.",
+      "sources": [
+        "lakebeds",
+        "linz-fees",
+        "activities",
+        "drones",
+        "zones",
+        "drones-rec",
+        "drones-com"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property), or DOC for its conservation land at the lake"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "It depends whose land you're on. Toitū Te Whenua says filming on Crown land it manages needs a permit, and many South Island lakebeds, including most major lakes, are among that land; it doesn't name Lake Pukaki, so ask before a shoot. DOC conservation land at the lake, such as the marginal strip and the Pukaki tracks, needs a DOC filming concession. Outside national parks the Canterbury CMS grants one only where clashes with visitors are avoided or managed, effects on conservation values and Ngāi Tahu sites of significance are avoided or mitigated, any aircraft use follows its aircraft policies, and the shoot fits the outcomes for the place.",
+      "sources": [
+        "activities",
+        "lakebeds",
+        "filming",
+        "cms",
+        "zones"
+      ],
+      "permit": "depends"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Toitū Te Whenua says tourism, hiking and trekking on Crown land it manages need a permit. On DOC land, guided walks need a guiding concession. The Pukaki Kettlehole Track, Pukaki Flats Track and Tasman River Track are on DOC's Eastern South Island conforming tracks schedule (groups up to 15 including guides, 1 trip a day), so a guided day walk under 8 hours there can use a conforming tracks permit; the Marker Bay Track and Pukaki Boulders Track are not listed. Photography workshops aren't named specifically, so confirm with both.",
+      "sources": [
+        "activities",
+        "guiding",
+        "conforming",
+        "esi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property), or DOC (its Other activities category may apply) for its conservation land"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Toitū Te Whenua charges an application processing fee, then fees for using the land. Its filming fees on Land Act land: photo shoot $100 a half day or $200 a full day, drone only the same, crews of up to 10 without structures $400 a half day or $750 a full day plus set up and contingency fees (GST not stated). On DOC land, all plus GST: filming processing fee from $930, still photography location fee $500 a day plus $25 per person a day; orange zone drone applications from $2,450; conforming tracks from $740 for up to 10 tracks.",
+      "sources": [
+        "eoi",
+        "linz-fees",
+        "filming",
+        "drones-rec",
+        "drones-com",
+        "conforming"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Toitū Te Whenua says processing times vary with the consultation and assessment needed, and it keeps you updated once your expression of interest reaches the application stage. DOC conforming tracks applications take about 20 working days; DOC's target for 2025/26 is 95% of permits within 4 months, and orange zone drone applications vary.",
+      "sources": [
+        "linz-fees",
+        "conforming",
+        "processing",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Crown land: send Toitū Te Whenua an expression of interest through its Crown property contact form, choosing Expression of Interest to use Crown Land, with the location, activity, timing and a map. If it can progress, you get an application form and a fee invoice. DOC land: email the forms (applicant information form 1b, plus form 5a for filming, the guiding or conforming tracks forms, or DOC's orange and red drone form) to permissions@doc.govt.nz. Local information: Aoraki/Mount Cook National Park Visitor Centre, mtcookvc@doc.govt.nz, +64 3 435 1186.",
+      "sources": [
+        "eoi",
+        "filming",
+        "guiding",
+        "conforming",
+        "drones-rec",
+        "kettle"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Recreational hunting isn't allowed on land Toitū Te Whenua manages for the Crown. No dogs on the Pukaki Kettle Hole, Marker Bay and Pukaki Boulders tracks. The Marker Bay Track starts on a public access easement through private land, and the Pukaki Flats walk crosses private land, so keep to the track. DOC's drone conditions apply on its land (line of sight, under 120 m, away from car parks and people). Concession holders follow the DOC and Film New Zealand filming code of practice.",
+      "sources": [
+        "activities",
+        "kettle",
+        "marker",
+        "boulders",
+        "flats",
+        "drones-cond",
+        "filming"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "Toitū Te Whenua Land Information New Zealand (Crown property), or DOC, which can connect you with Ngāi Tahu"
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "lakebeds",
+      "title": "Toitū Te Whenua Land Information New Zealand, lakebeds and riverbeds",
+      "url": "https://www.linz.govt.nz/our-work/crown-property-management/lakebeds-and-riverbeds",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "activities",
+      "title": "Toitū Te Whenua Land Information New Zealand, activities allowed on Crown land",
+      "url": "https://www.linz.govt.nz/products-services/crown-property-applications/activities-agreements-and-forms/activities",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "linz-fees",
+      "title": "Toitū Te Whenua Land Information New Zealand, Crown property fees and timeframes",
+      "url": "https://www.linz.govt.nz/products-services/crown-property-applications/fees-and-timeframes",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eoi",
+      "title": "Toitū Te Whenua Land Information New Zealand, expression of interest and application process",
+      "url": "https://www.linz.govt.nz/products-services/crown-property-applications/expression-interest-and-application-process",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kettle",
+      "title": "DOC, Pukaki Kettle Hole Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-pukaki-area/things-to-do/pukaki-kettle-hole-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "marker",
+      "title": "DOC, Marker Bay Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-pukaki-area/things-to-do/marker-bay-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "boulders",
+      "title": "DOC, Pukaki Boulders Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-pukaki-area/things-to-do/pukaki-boulders-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "flats",
+      "title": "DOC, Pukaki Flats walk",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/pukaki-flats-walk/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Canterbury (Waitaha) Conservation Management Strategy 2016, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/canterbury-cms/canterbury-cms-2016-volume-1.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "esi-schedule",
+      "title": "DOC, Eastern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/eastern-south-island-region-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "DOC, drone use on conservation land",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
