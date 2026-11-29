@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "phillip-island-nature-parks",
+  "name": "Phillip Island Nature Parks",
+  "jurisdiction": "au-vic",
+  "website": "https://www.penguins.org.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

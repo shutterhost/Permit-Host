@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-waikato",
+  "name": "Waikato",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

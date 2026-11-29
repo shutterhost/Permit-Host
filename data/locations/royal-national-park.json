@@ -1,0 +1,226 @@
+{
+  "kind": "location",
+  "id": "royal-national-park",
+  "name": "Royal National Park",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "royal national park drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Recreational drone flying is prohibited in Royal National Park, so the NPWS recreational drone approval doesn't apply here. Commercial drone filming goes through a filming application and counts as low impact or above. Keep drones more than 100 m from whales and other marine mammals. Park alerts override any approval.",
+      "sources": [
+        "visitor-info",
+        "drones-policy",
+        "more-info"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Royal's visitor info says commercial filming or photography is prohibited without prior consent. Approval covers anything commercial, including monetised influencer content, student films and stock. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50.",
+      "sources": [
+        "visitor-info",
+        "filming",
+        "more-info"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Photography workshops aren't named specifically, so confirm with NPWS. Operators need $10 million public liability and complete an Aboriginal cultural awareness module.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office. Ironbark Flat picnic area is one of NPWS's top tier wedding venues. Private events under 40 people generally need no permission.",
+      "sources": [
+        "policy",
+        "more-info",
+        "host-event",
+        "wedding-fees"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Filming, per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Weddings from 1 July 2026 (Royal is a high use park): $400 for a 3 hour ceremony, $550 at a top tier venue such as Ironbark Flat, plus $200 for late notice. Parks Eco Pass 2026 to 2027 (Royal is a high value park): $584.05 a year on a 1 year licence, plus $3.75 per client.",
+      "sources": [
+        "fees",
+        "wedding-fees",
+        "eco-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days, up to 12 months ahead. Parks Eco Pass about 2 weeks once all documents are in. Small scale filming: not stated.",
+      "sources": [
+        "more-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval, and contact the local office. Weddings: email the Royal National Park office (npws.royal@environment.nsw.gov.au). Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082).",
+      "sources": [
+        "filming",
+        "visitor-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park is open 7am to 8.30pm and can close for weather or fire danger. No filming in a closed park; after hours filming only with NPWS supervision. Wedding Cake Rock is unstable and fenced: stay behind the fence, and the track closes on total fire ban days. Commercial shoots need $10 million public liability. Written consent to film NPWS staff or use NPWS logos.",
+      "sources": [
+        "visitor-info",
+        "more-info",
+        "wedding-cake-rock",
+        "policy"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application.",
+      "sources": [
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The drones policy says commercial drone use can happen in a drone exclusion area with approval; the filming more information page says neither commercial nor recreational drones can fly in one. Royal's visitor info says the park may be an exclusion zone.",
+      "sources": [
+        "drones-policy",
+        "more-info",
+        "visitor-info"
+      ]
+    },
+    {
+      "field": "leadTime",
+      "text": "Weddings: the host an event page says apply at least 15 days ahead, but the fees PDF charges a late notice fee under 15 business days. Confirm with the park office.",
+      "sources": [
+        "host-event",
+        "wedding-fees"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Royal National Park visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/royal-national-park/visitor-info",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-cake-rock",
+      "title": "NSW National Parks, Wedding Cake Rock",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/wedding-cake-rock",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

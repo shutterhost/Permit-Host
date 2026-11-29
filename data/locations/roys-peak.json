@@ -1,0 +1,172 @@
+{
+  "kind": "location",
+  "id": "roys-peak",
+  "name": "Roys Peak Track",
+  "manager": "doc",
+  "jurisdiction": "nz-otago",
+  "searchTerms": [
+    "roys peak drone"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's track page says flying without one is strictly prohibited (see DOC's rules for all conservation land). Most of the track crosses private farmland, and whether the landowner allows drones is not stated. The track's zone colour on DOC's drone map is not stated.",
+      "sources": [
+        "roys"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. Stay on the marked track, as most of it is on private land.",
+      "sources": [
+        "filming",
+        "roys"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for commercial filming or still photography on public conservation land. One-off concession: up to 3 months, minor effects, not the same spot more than once in three years. Most of the track is private farmland, and what the landowner requires for a shoot there is not stated.",
+      "sources": [
+        "filming",
+        "roys"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours on public conservation land need a guiding concession. Roys Peak Track isn't on DOC's conforming tracks schedule for the region, so the conforming tracks permit doesn't cover it: apply for a land based guiding concession. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC (its Other activities category may apply) and the private landowner"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding processing fee from $930. Commercial drone processing from $180 (green) or $2,450 (orange) plus a $360 management fee. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "drones-com",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi consultation takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Green zone commercial drone permits 5 working days.",
+      "sources": [
+        "process",
+        "processing",
+        "drones-com"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Track conditions: Tititea/Mount Aspiring National Park Visitor Centre in Wānaka, wanakavc@doc.govt.nz, +64 3 443 7660.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "roys"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Closed for lambing from 1 October to 10 November every year, reopening 11 November. The track crosses private farmland: stay on the marked track, give livestock space, leave gates as you find them and use the stiles. No dogs, no mountain bikes, no campfires. Above 1,000 m is avalanche terrain in winter, and there is no shade or water. The car park fills up; don't park on the road edge.",
+      "sources": [
+        "roys"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC consults Treaty Partners on most applications and can connect you with local iwi, hapū and whānau before you apply. No Roys Peak specific guideline is stated.",
+      "sources": [
+        "process",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "roys",
+      "title": "DOC, Roys Peak Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-11-29",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

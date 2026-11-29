@@ -1,0 +1,9 @@
+{
+  "kind": "jurisdiction",
+  "id": "nz-tasman",
+  "name": "Tasman",
+  "parent": "nz",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

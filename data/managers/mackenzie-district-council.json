@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "mackenzie-district-council",
+  "name": "Mackenzie District Council",
+  "jurisdiction": "nz-canterbury",
+  "website": "https://www.mackenzie.govt.nz/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

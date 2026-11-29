@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "antarctica-nz-mfat",
+  "name": "New Zealand Ministry of Foreign Affairs and Trade (MFAT), Antarctica and Environment Unit",
+  "jurisdiction": "aq",
+  "website": "https://www.mfat.govt.nz/en/environment/antarctica-and-the-southern-ocean",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}

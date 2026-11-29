@@ -1,0 +1,109 @@
+{
+  "kind": "location",
+  "id": "lake-tekapo",
+  "name": "Lake Tekapo / Takapō",
+  "manager": "mackenzie-district-council",
+  "jurisdiction": "nz-canterbury",
+  "searchTerms": [
+    "lake tekapo drone",
+    "lake tekapo photoshoot"
+  ],
+  "launch": true,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "There is a No Drone Zone within Lake Tekapo. To fly inside it you need permission from the Civil Aviation Authority (drones@caa.govt.nz). Drones on conservation land need a DOC permit, and flying on, over or beside a state highway needs Waka Kotahi NZ Transport Agency's say so.",
+      "sources": [
+        "drone-page",
+        "doc-drones"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "commercial": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "workshops": {
+      "status": "not-stated",
+      "ask": "the council"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "the council, and the Church of the Good Shepherd for the church and its grounds"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Council flying approval application: $155 (2026/27 fees).",
+      "sources": [
+        "drone-page"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Council flying approvals: apply in advance, during normal working hours. No minimum notice is stated.",
+      "sources": [
+        "policy"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Inside the No Drone Zone: ask the Civil Aviation Authority at drones@caa.govt.nz. Other council land: apply to the council manager responsible for that land. Check airspace near airfields on airshare.co.nz.",
+      "sources": [
+        "drone-page",
+        "policy"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The council's 2015 drone policy gives standing consent over most council land for drones under 25 kg, but not over council offices, plantation forest, cemeteries, leased land (golf clubs, camping grounds, grazing), organised gatherings, formed roads, playgrounds, water and sewer sites, or Pukaki Airport. Keep 10 m from the boundary of a neighbouring home, 20 m from people, livestock and buildings, don't fly over people or private property without consent, don't fly during a fire ban, and stop if council staff ask. CAA rules still apply, including 4 km from aerodromes.",
+      "sources": [
+        "policy",
+        "drone-page"
+      ]
+    },
+    "cultural": {
+      "status": "not-stated",
+      "ask": "the council"
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "The council's 2015 drone policy gives standing consent to fly over most council land, while its current drone page says there is a No Drone Zone within Lake Tekapo needing CAA permission. Treat the No Drone Zone as applying and confirm with the council and the CAA.",
+      "sources": [
+        "policy",
+        "drone-page"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "drone-page",
+      "title": "Mackenzie District Council, flying of UAV (drones), with flying approval fee",
+      "url": "https://www.mackenzie.govt.nz/community/flying-of-uav-drones",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "policy",
+      "title": "Mackenzie District Council, Policy on Flying Unmanned Aircraft 2015 (PDF)",
+      "url": "https://www.mackenzie.govt.nz/__data/assets/pdf_file/0004/512365/Drone-Policy-2015.pdf",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "manual"
+    },
+    {
+      "id": "doc-drones",
+      "title": "DOC, drone use on conservation land",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/",
+      "checked": "2026-11-29",
+      "readBy": "pasted",
+      "recheck": "auto"
+    }
+  ]
+}

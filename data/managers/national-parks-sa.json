@@ -1,0 +1,10 @@
+{
+  "kind": "manager",
+  "id": "national-parks-sa",
+  "name": "National Parks and Wildlife Service South Australia",
+  "jurisdiction": "au-sa",
+  "website": "https://www.parks.sa.gov.au/",
+  "rules": {},
+  "conflicts": [],
+  "sources": []
+}
