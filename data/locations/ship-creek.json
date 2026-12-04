@@ -1,0 +1,270 @@
+{
+  "kind": "location",
+  "id": "ship-creek",
+  "name": "Ship Creek Tauparikākā",
+  "preposition": "at",
+  "manager": "doc",
+  "jurisdiction": "nz-west-coast",
+  "searchTerms": [
+    "ship creek drone",
+    "ship creek haast photography",
+    "tauparikaka drone",
+    "ship creek dune lake walk",
+    "ship creek swamp forest walk",
+    "haast coast drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "A DOC permit is needed to fly (see DOC's rules for all conservation land). DOC's Ship Creek pages don't mention drones. DOC's guided walks schedule puts the Dune Lake and Swamp Forest walks on Conservation Area Cook River/Weheka to Haast River, and DOC's drone zone map data shows that area as orange for both recreational and commercial flying (case by case). The tidal lagoon and foreshore, out to 200 m offshore, are the Tauparikākā Marine Reserve, which has no zone colour in DOC's data; DOC asks you to email permissions@doc.govt.nz with the name of any conservation land that has no colour. Hector's dolphins often play in the surf here, so DOC's conditions mean staying at least 150 m from them horizontally and taking off at least 100 m from any marine mammal on shore, as well as keeping away from the car park, picnic area and people. The West Coast CMS counts hovering as an aircraft landing.",
+      "sources": [
+        "walks",
+        "wsi-schedule",
+        "zones",
+        "pcl",
+        "marine-reserve",
+        "drones-rec",
+        "drones-cond",
+        "cms"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. Two short walks start from the same car park, signposted off SH6 20 km north of Haast: the Kahikatea Swamp Forest Walk (20 min return) and the Dune Lake Walk (30 min loop), with viewing platforms over the dune lake and the coast south west to Jackson Head. Both are suitable for wheelchairs for at least part of the way, and there are toilets and picnic tables at the car park; the West Coast CMS says DOC maintains the toilets here.",
+      "sources": [
+        "filming",
+        "walks",
+        "area",
+        "cms"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed for commercial filming or still photography on public conservation land. The West Coast CMS weighs other visitors' access, whether the result suggests that unsuitable activities are allowed on conservation land, the status of the land, and effects on natural, historic and cultural values. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a DOC permit. DOC's Western South Island conforming tracks schedule lists the Dune Lake Walk and a Swamp Forest Walk (South Westland district) and a Kahikatea Swamp Forest Walk (Hokitika district), all on Conservation Area Cook River/Weheka to Haast River, each for groups up to 15 including guides and 1 trip a day. A guided day walk under those limits can use a conforming tracks permit; anything else needs a full land-based guiding application. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "wsi-schedule"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Awarua/Haast Visitor Centre (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Drone applications in an orange zone from $2,450, recreational or commercial; commercial permits add a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Orange zone drone applications are reviewed case by case and processing times vary.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form, or the conforming tracks form with the ticked schedule) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange zones use DOC's orange and red category form, sent to the same address. Local information: Awarua/Haast Visitor Centre, haastvc@doc.govt.nz, +64 27 303 4890.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "process",
+        "drones-rec",
+        "walks"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs. Stay on the tracks, boardwalk and beach. In the Tauparikākā Marine Reserve there is no fishing and nothing may be taken, disturbed or fed, though stones (up to 256 mm across), shells, driftwood, sand and gravel can be gathered by hand, one trip's worth, with little disturbance. Quad bikes and horses are allowed in the reserve if they cause little disturbance. Swimming isn't generally advisable. The area is part of the Te Wāhipounamu World Heritage Area, with pīngao dunes and rare coastal plants. Bring a raincoat and sandfly repellent.",
+      "sources": [
+        "walks",
+        "marine-reserve",
+        "regional-brochure",
+        "cms"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC's marine reserve page says pounamu here can only be collected by members of Ngāi Tahu Whānui or with the permission of Te Rūnanga o Ngāi Tahu. The West Coast CMS says DOC will consult the relevant Papatipu Rūnanga when filming or photography relates to interpreting Poutini Ngāi Tahu values, and filming must avoid effects on sites significant to Poutini Ngāi Tahu. No Ship Creek specific photography guideline is stated; DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "marine-reserve",
+        "cms",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "walks",
+      "title": "DOC, Ship Creek Tauparikākā walks",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/haast-paringa-and-moeraki-rivers-area/things-to-do/tracks/ship-creek-tauparikaka-walks/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "area",
+      "title": "DOC, Ship Creek area",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/haast-paringa-and-moeraki-rivers-area/ship-creek-area/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "marine-reserve",
+      "title": "DOC, Tauparikākā Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/tauparikaka-marine-reserve/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "regional-brochure",
+      "title": "DOC, Walks and activities in the Haast area brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/west-coast/haast-regional-walks.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, West Coast Te Tai o Poutini Conservation Management Strategy 2010, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/west-coast-cms-2010/westcoast-cms-complete.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wsi-schedule",
+      "title": "DOC, Western South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/western-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pcl",
+      "title": "DOC, Public Conservation Land (map data)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Public_Conservation_Land_FHV/FeatureServer",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

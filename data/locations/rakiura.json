@@ -1,0 +1,337 @@
+{
+  "kind": "location",
+  "id": "rakiura",
+  "name": "Rakiura National Park",
+  "preposition": "in",
+  "manager": "doc",
+  "jurisdiction": "nz-southland",
+  "searchTerms": [
+    "rakiura national park drone",
+    "stewart island drone",
+    "stewart island photography",
+    "ulva island drone",
+    "ulva island photography",
+    "rakiura track drone",
+    "stewart island kiwi photography"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit: DOC's Rakiura National Park page says flying without one is strictly prohibited, its Ulva Island pages say no drones above the island without a permit, and the Rakiura Track brochure and walking guide say no unpermitted drones (see DOC's rules for all conservation land). DOC's drone zone map data shows the whole of Rakiura National Park, Ulva Island included, as orange for both recreational and commercial flying (case by case). The park plan says every aircraft taking off or landing in the park needs a concession, counts hovering as landing, and says landings on the summit of Mt Anglem/Hananui should be avoided for its cultural values. It also says the Southland Regional Council manages aircraft below mean high water springs on the beaches next to the park, such as Mason Bay. DOC's conditions keep drones away from huts, campsites and people, at least 50 m from wildlife (taking off 100 m away), never over nesting birds, and 150 m from sea lions, seals and other marine mammals.",
+      "sources": [
+        "park",
+        "ulva",
+        "track-brochure",
+        "track-guide",
+        "zones",
+        "plan",
+        "drones-cond"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated. DOC concessions cover filming for commercial purposes. All huts and campsites on the Rakiura Track must be booked in advance all year round. Ulva Island is reached by water taxi, ferry or your own boat to Post Office Bay, and night visits aren't allowed. For kiwi, DOC asks you to use a red light or a red filter on your torch and not to use flash photography or bright lights.",
+      "sources": [
+        "filming",
+        "track-fees",
+        "ulva",
+        "track-history"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed; the park plan says commercial filming in the park requires one and is allowed only where effects on park values and other visitors are avoided or kept to a minimum. DOC aims to make small shoots easy: generally under 48 hours with up to six people, preferably in quieter periods for the spot. Large shoots are kept to places where access already exists, and no animals may be brought in for filming. Applicants must know the Te Rūnanga o Ngāi Tahu and Screen Production and Directors Association filming guidelines (2002) and follow the DOC and Film New Zealand filming code of practice. National news media can film at short notice with a permit from the area manager. One-off concessions run up to 3 months and can't repeat at the same spot within three years.",
+      "sources": [
+        "plan",
+        "filming"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours need a guiding concession. Neither the Rakiura Track nor the Ulva Island tracks are on DOC's Southern South Island conforming tracks schedule, so guiding there needs a full land-based guiding application; some short walks around Oban on reserves outside the park are on it (for example Ackers Point and Observation Rock, groups up to 15 including guides, 1 trip a day). The plan limits guided groups on Ulva Island to 13 including guides, with occasional tour groups of up to 30, and encourages operators to use the west end of the island. On the Rakiura Track guided groups are limited to 15 including guides, and guided overnight trips may use at most half the bunks in the Port William and North Arm huts. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "ssi-schedule",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Rakiura National Park Visitor Centre (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "All plus GST. Filming processing fee from $930. Still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less. Guiding: one-off processing fee from $930; conforming tracks from $740 for up to 10 tracks; per person fees $2 (an hour or less), $7.50 (1 to 4 hours), $15 (over 4 hours). Drone applications in an orange zone from $2,450, recreational or commercial; commercial permits add a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum. Rakiura Track huts cost $44 a night for New Zealand adults and $66 for international adults from 1 October to 30 April, $38 from 1 May to 30 June and $31 from 1 July to 30 September; campsites $19 and $28 from 1 October to 30 April and $6 the rest of the year.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other",
+        "track-fees"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Conforming tracks about 20 working days. Orange zone drone applications are reviewed case by case and processing times vary.",
+      "sources": [
+        "process",
+        "processing",
+        "conforming",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming, the land based guided activities form, or the conforming tracks form with the ticked schedule) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for orange zones use DOC's orange and red category form, sent to the same address. Local information: Rakiura National Park Visitor Centre, 15 Main Road, Oban, stewartisland@doc.govt.nz, +64 219 02295.",
+      "sources": [
+        "filming",
+        "guiding",
+        "conforming",
+        "process",
+        "drones-rec",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "No dogs in the park. Ulva Island is a predator-free open sanctuary: check your boat, bags and footwear for rats and seeds before you go, keep to the paths, don't play bird calls, don't feed the weka, and take your rubbish home. There is no camping or accommodation on Ulva Island, and 7.6 ha between Post Office Bay and Sydney Cove is private land. The waters around it are the Ulva Island-Te Wharawhara Marine Reserve: no fishing, taking or disturbing anything, and no feeding fish. Keep at least 20 m from sea lions and seals, which rest on beaches and tracks. On the Rakiura Track camp only at the designated campsites, stay no more than 2 nights at each hut or campsite, and expect mud above boot height between Port William and North Arm after rain. Mobile coverage is limited to the township. Deer hunters are active all year.",
+      "sources": [
+        "park",
+        "ulva",
+        "ulva-marine",
+        "track-guide",
+        "track-fees",
+        "track-kbyg",
+        "stewart"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The plan says the area is in the takiwā of Ngāi Tahu, with four papatipu rūnanga (Awarua, Hokonui, Oraka/Aparima and Waihopai) whose rohe includes Rakiura, and Ngāi Tahu have a deed of recognition over Mt Anglem/Hananui. DOC's park page says Rakiura Māori are kaitiaki of over 10,000 ha of the island and the tītī islands, and that Māori lived on the island from the 13th century. On Ulva Island, archaeological sites, named places and urupā (burial grounds) show the long Ngāi Tahu presence. Parts of the Rakiura Track cross Māori land, and access is by courtesy of the owners. Filming applicants must know the Te Rūnanga o Ngāi Tahu filming guidelines; DOC consults Treaty Partners on most applications.",
+      "sources": [
+        "plan",
+        "park",
+        "ulva",
+        "track",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's Stewart Island/Rakiura short walks brochure (November 2022) says drones are not permitted in Rakiura National Park; DOC's park page, Ulva Island pages and Rakiura Track brochure say no drones without a permit, and DOC's drone zone map data puts the park in the orange zone (case by case) for recreational and commercial flying.",
+      "sources": [
+        "short-walks",
+        "park",
+        "ulva",
+        "track-brochure",
+        "zones"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "DOC, Rakiura National Park",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "stewart",
+      "title": "DOC, Stewart Island/Rakiura",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ulva",
+      "title": "DOC, Ulva Island/Te Wharawhara",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/ulva-island-te-wharawhara/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ulva-marine",
+      "title": "DOC, Ulva Island-Te Wharawhara Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/ulva-island-te-wharawhara-marine-reserve/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track",
+      "title": "DOC, Rakiura Track",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/things-to-do/rakiura-track/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track-fees",
+      "title": "DOC, Rakiura Track fees and bookings",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/things-to-do/rakiura-track/fees-and-bookings/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track-kbyg",
+      "title": "DOC, Rakiura Track know before you go",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/things-to-do/rakiura-track/know-before-you-go/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track-history",
+      "title": "DOC, Rakiura Track nature and history",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/southland/places/stewart-island-rakiura/rakiura-national-park/things-to-do/rakiura-track/nature-and-history/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track-brochure",
+      "title": "DOC, Rakiura Track brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/rakiura-track-brochure.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "track-guide",
+      "title": "DOC, Rakiura Track walking guide (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/rakiura-track-guide.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "short-walks",
+      "title": "DOC, Short walks on Stewart Island/Rakiura brochure (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/stewart-island-rakiura-short-walks-brochure.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "DOC, Stewart Island/Rakiura Conservation Management Strategy and Rakiura National Park Management Plan 2011 (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/cms/stewart-island-rakiura-cms-and-rakiura-np-mp-2012.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "ssi-schedule",
+      "title": "DOC, Southern South Island conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/southern-south-island-conforming-tracks-schedule.docx",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

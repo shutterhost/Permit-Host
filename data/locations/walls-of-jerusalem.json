@@ -1,0 +1,288 @@
+{
+  "kind": "location",
+  "id": "walls-of-jerusalem",
+  "name": "Walls of Jerusalem National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "walls of jerusalem drone",
+    "walls of jerusalem national park drone",
+    "walls of jerusalem photography",
+    "dixons kingdom photography",
+    "solomons jewels photography",
+    "walls of jerusalem walker registration"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Walls of Jerusalem National Park, the Central Walls, Dixons Kingdom and the walk in from the Fish River carpark included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The park is part of the Tasmanian Wilderness World Heritage Area, whose 2016 management plan rules out recreational and private drone use in every zone. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "twwha-plan",
+        "park"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. There are no roads in the park, so every photo is a walk in: the circuit is about 23 km, Grade 4, and most people take around 3 days. Expect dolerite peaks, glacial lakes and tarns, groves of pencil pines, cushion plants, and wildflowers in spring and summer. PWS points out the sunsets from Wild Dog Creek campsite, under King Davids Peak. Every overnight walker must register (see restrictions).",
+      "sources": [
+        "filming",
+        "faq",
+        "park",
+        "walk",
+        "camping"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. The World Heritage Area plan allows commercial filming in every zone under a licence.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "twwha-plan"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. The World Heritage Area plan allows commercial tourism (without built infrastructure) in every zone. Groups of 7 to 16, commercial operator groups included, must book the group camping areas at Wild Dog Creek, Dixons Kingdom or Lake Adelaide, and 16 is the most allowed. The 2013 Recreation Zone Plan links the number of commercial walking licences to group campsite capacity, and commercial licence conditions cap group sizes by track class. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "twwha-plan",
+        "walk",
+        "camping",
+        "rzp"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Walls of Jerusalem National Park isn't one of PWS's featured wedding locations, but couples can choose another park. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Every guest needs a parks pass. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A parks pass is needed to enter the park. No camping fees apply at Wild Dog Creek, Dixons Kingdom or Lake Adelaide. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "camping",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Walker registration: online through PWS (Tracks team, 1300 827 727, tracks@parks.tas.gov.au). Group camping bookings: the PWS Tracks team, 1300 827 727, Tracks@parks.tas.gov.au. Local questions: Great Western Tiers Field Office, PO Box 13, Deloraine, 03 6701 2104, GreatWesternTiers@parks.tas.gov.au.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "registration",
+        "camping",
+        "park"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "This is exposed alpine country: snow and blizzards can come at any time of year, summer included, low cloud can cut visibility to a few metres, and deaths have happened when walkers were caught unprepared. The walk is Grade 4, there are few facilities and no permanent rangers, and ironstone can upset compass readings. The park is a Fuel Stove Only Area with no fires, and on Total Fire Ban days no naked flames at all, stoves included. Overnight walkers must register. Use the platforms and formal campsites, don't camp within 15 m of Dixons Kingdom Hut or Trappers Hut or within 200 m of the Pool of Siloam, and don't camp around Dixons Kingdom Hut or under the mature pencil pines. The historic huts are for emergencies only. Stay on formed tracks, fan out where there's no track, carry out all rubbish, and stow food in your pack inside your tent because possums rip tents. Water is untreated. Current alert: track works near Dixons Kingdom from 31 October 2026 for four to six weeks, with the track staying open. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "walk",
+        "camping",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "Tasmanian Aboriginal people have a continuing connection to this country, which was part of the Big River nation's territory when Europeans arrived, and Aboriginal heritage sites are found throughout the park. The 2013 Recreation Zone Plan records at least 10,000 years of use, with artefacts, artefact scatters and quarries in the Recreation Zone, and notes that tracks and camping can disturb sites. Stockmen and trappers followed from the 1800s; Reg Dixon built Dixons Kingdom Hut from pencil pine in the 1930s. The park was proclaimed in 1981 and became part of the World Heritage Area in 1982. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval before they're filmed.",
+      "sources": [
+        "park",
+        "rzp",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Camping: the park page lists three main camping areas and allows camping elsewhere away from water, with camping in the Central Walls only discouraged. The multi-day walk page says camping is only allowed on designated platforms and calls Wild Dog Creek the one formal campsite. The 2013 Recreation Zone Plan said camping in the Central Walls would be disallowed once the new campsites were built. Confirm with PWS.",
+      "sources": [
+        "park",
+        "walk",
+        "rzp"
+      ]
+    },
+    {
+      "field": "howToApply",
+      "text": "Groups of 7 to 16: the multi-day walk page says to register walk intentions with the Great Western Tiers Field Centre, while the camping page says to book the group camping areas through the PWS Tracks team. Confirm with PWS.",
+      "sources": [
+        "walk",
+        "camping"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Walls of Jerusalem National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/walls-of-jerusalem-national-park",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walk",
+      "title": "PWS Tasmania, Walls of Jerusalem multi-day walk",
+      "url": "https://parks.tas.gov.au/explore-our-parks/walls-of-jerusalem-national-park/walls-of-jerusalem-multi-day-walk",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "camping",
+      "title": "PWS Tasmania, Walls of Jerusalem overnight walker camping",
+      "url": "https://parks.tas.gov.au/explore-our-parks/walls-of-jerusalem-national-park/walls-of-jerusalem-overnight-walker-camping",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "registration",
+      "title": "PWS Tasmania, overnight walker registration",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/overnight-walker-registration",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rzp",
+      "title": "PWS Tasmania, Walls of Jerusalem Recreation Zone Plan 2013 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Walls%20of%20Jerusalem%20Recreation%20Zone%20Plan%202013.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "twwha-plan",
+      "title": "PWS Tasmania, Tasmanian Wilderness World Heritage Area Management Plan 2016 (PDF), table of use and sections 6.3 and 6.4",
+      "url": "https://parks.tas.gov.au/Documents/TWWHA_Management_Plan_2016.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

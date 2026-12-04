@@ -1,0 +1,264 @@
+{
+  "kind": "location",
+  "id": "franklin-gordon",
+  "name": "Franklin-Gordon Wild Rivers National Park",
+  "preposition": "in",
+  "manager": "parks-wildlife-tasmania",
+  "jurisdiction": "au-tas",
+  "searchTerms": [
+    "franklin gordon wild rivers drone",
+    "nelson falls drone",
+    "nelson falls photography",
+    "donaghys hill photography",
+    "gordon river drone",
+    "gordon river cruise photography",
+    "heritage landing gordon river"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "Visitors can't fly drones anywhere in Franklin-Gordon Wild Rivers National Park, Nelson Falls, Donaghys Hill, the Franklin River and the lower Gordon River included, as on all Tasmanian reserved land (National Parks and Reserved Land Regulations 2019). The park is part of the Tasmanian Wilderness World Heritage Area, whose 2016 management plan rules out recreational and private drone use in every zone, and the 2023 Lower Gordon River Recreation Zone Plan repeats that drones aren't allowed on the river, with exceptions only for commercial filming, scientific research or management. PWS cites disturbance to wildlife (birds especially), visitors' experience and privacy, and the risk of collision with helicopters and fire operations. Drones can only be authorised for commercial or event filming and scientific research, the pilot must hold CASA certification before PWS will assess the application, and an Enthusiast Business Licence never covers drones.",
+      "sources": [
+        "drones-parks",
+        "drones",
+        "twwha-plan",
+        "lgr-plan"
+      ],
+      "droneState": "banned"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed if there's no intent to make money from the content. Along the Lyell Highway, Nelson Falls is a 20 minute, 1.4 km return Grade 1 walk through mossy rainforest to falls that roar after heavy rain, and Donaghys Hill is a 40 minute, 2.2 km return Grade 2 walk to a rocky lookout over the Franklin River valley to Frenchmans Cap; PWS suggests taking your camera. The lower Gordon River is reached by commercial cruises from Strahan, and the 2023 Recreation Zone Plan lists photography among the quiet activities the river provides for. The 2023 plan names World Heritage Cruises and Gordon River Cruises as the two cruise companies, centred on Heritage Landing, with West Coast Yacht Charters' yacht Stormbreaker and Gordon River Cruises' MV Sophia licensed to go further upriver. Short stay visitors can only go ashore at Heritage Landing and Sir John Falls, and the plan keeps Heritage Landing to one commercial vessel at a time.",
+      "sources": [
+        "filming",
+        "faq",
+        "nelson",
+        "donaghys",
+        "park",
+        "lgr-plan"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A licence is needed whenever you get money or any other benefit (sponsorship, gear, accommodation, travel). Enthusiast Business Licence: individuals, handheld and tripod, formed tracks and beaches, no drones, covering influencers, stock, books and galleries. Commercial Filming Licence: crews, productions, advertising and work off formed tracks. The World Heritage Area plan allows commercial filming in every zone under a licence.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "faq",
+        "twwha-plan"
+      ],
+      "permit": "licence"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Any business operating on PWS land needs a Nature Based Tourism licence, a 5 year contract that may need a reserve activity assessment and Tourism Industry Council accreditation within 12 months. The World Heritage Area plan allows commercial tourism (without built infrastructure) in every zone, and caps commercial Franklin River rafting trips at 15 people, guides included, subject to review. On the lower Gordon River, commercial vessel licences set speeds by the wash rule and require trip data, passenger numbers included. Photography workshops aren't named specifically, so confirm with PWS.",
+      "sources": [
+        "leases",
+        "twwha-plan",
+        "lgr-plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Franklin-Gordon Wild Rivers National Park isn't one of PWS's featured wedding locations, but couples can choose another park. Book through PWS, up to 12 months and at least 4 weeks ahead, and ask about any limits on guest numbers. Every guest needs a parks pass. Marquees up to 5 m by 15 m must be put up and taken down on the day by a commercial operator. Paid wedding photographers need a commercial licence.",
+      "sources": [
+        "weddings",
+        "faq"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "A parks pass is needed to enter the park. Commercial Filming Licence $440 (GST inclusive) for up to 8 people, plus $55 each extra person. Enthusiast Business Licence $100, valid up to 24 months. Nature Based Tourism licence admin fee $300 a year (GST exclusive). Wedding fees assessed per booking. Drone application fee not stated.",
+      "sources": [
+        "park",
+        "nelson",
+        "commercial-licence",
+        "enthusiast",
+        "leases",
+        "weddings"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Commercial Filming Licence at least 21 business days. Enthusiast Business Licence at least 7 business days. Weddings at least 4 weeks, and no more than 12 months, ahead.",
+      "sources": [
+        "commercial-licence",
+        "enthusiast",
+        "weddings"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming forms on the PWS filming and photography pages (commercial, enthusiast, drone authority). Commercial drone applications to enquiries.NBToperators@parks.tas.gov.au, non-commercial ones to the relevant PWS regional office (North, Northwest or South). Weddings: the wedding booking enquiry form or 1300 827 727. Nature Based Tourism and filming licences: 03 6169 9015. Local questions: Lake St Clair Visitor Centre, Derwent Bridge, 03 6289 1115, LakeStClair@parks.tas.gov.au, for the park; West Coast Field Centre, Strahan, 03 6409 1020, PWS.WestCoast@parks.tas.gov.au, for Nelson Falls and Donaghys Hill.",
+      "sources": [
+        "filming",
+        "commercial-licence",
+        "enthusiast",
+        "drones-parks",
+        "weddings",
+        "leases",
+        "park",
+        "nelson",
+        "donaghys"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "The park is the wettest part of Tasmania and the weather changes fast. The whole park is a Fuel Stove Only Area with no fires. The Lyell Highway can close in winter snow; avoid driving at night because of wildlife. At Nelson Falls supervise children near the flowing water, and Donaghys Hill has unprotected track edges; the nearest toilets to Donaghys Hill are at the Franklin River, 9 km away. Planned burns from August to November can close tracks. White water paddling on the Franklin is highly hazardous and only for experienced paddlers or with a qualified guide. On the lower Gordon River: private vessels 5 knots at most, keep to the centre of the river, go ashore only at the jetties at Boom Camp, Heritage Landing and Sir John Falls or the sandy banks at Boom Camp and Sir John Falls Hut, and no jet skis, hovercraft, water skiing or wakeboarding. Licensed shoots: $20 million public liability naming the Crown in Right of Tasmania, set dates and locations, formed tracks only, no temporary sets (tripods on tracks are fine), no single use plastics, Leave No Trace.",
+      "sources": [
+        "park",
+        "nelson",
+        "donaghys",
+        "lgr-plan",
+        "commercial-licence",
+        "faq"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The park holds many Aboriginal sites that mark the southernmost human occupation during the last ice age, and it remains of great spiritual significance to the Aboriginal community; some sites, Kutikina Cave among them, were returned to the community under the Aboriginal Lands Act 1995. The 2023 Gordon River plan records at least 20,000 years of habitation in the area and calls the Kutikina and Deena Reena caves some of the most significant archaeological deposits in Australia. The park is also where the Franklin dam fight was won in the High Court on 1 July 1983, and the lower Gordon carries the history of Sarah Island convicts and Huon pine piners. Filming must fit Tasmanian Aboriginal cultural objectives, and sensitive sites need consultation and approval before they're filmed.",
+      "sources": [
+        "park",
+        "lgr-plan",
+        "faq"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "cost",
+      "text": "The FAQ calls the licences proposed and lists a 2 year individual commercial licence at $450, which the Commercial Filming Licence page doesn't mention. Confirm with PWS.",
+      "sources": [
+        "faq",
+        "commercial-licence"
+      ]
+    },
+    {
+      "field": "restrictions",
+      "text": "Public liability: the drone application form asks for at least $10 million, the Commercial Filming Licence page for at least $20 million. Confirm with PWS.",
+      "sources": [
+        "rpa-form",
+        "commercial-licence"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "park",
+      "title": "PWS Tasmania, Franklin-Gordon Wild Rivers National Park",
+      "url": "https://parks.tas.gov.au/explore-our-parks/franklin-gordon-wild-rivers-national-park",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "nelson",
+      "title": "PWS Tasmania, Nelson Falls",
+      "url": "https://parks.tas.gov.au/explore-our-parks/franklin-gordon-wild-rivers-national-park/nelson-falls",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "donaghys",
+      "title": "PWS Tasmania, Donaghys Hill",
+      "url": "https://parks.tas.gov.au/explore-our-parks/franklin-gordon-wild-rivers-national-park/donaghys-hill",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lgr-plan",
+      "title": "PWS Tasmania, Lower Gordon River Recreation Zone Plan 2023 (PDF)",
+      "url": "https://parks.tas.gov.au/Documents/Lower%20Gordon%20River%20Recreation%20Zone%20Plan%202023.PDF",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "twwha-plan",
+      "title": "PWS Tasmania, Tasmanian Wilderness World Heritage Area Management Plan 2016 (PDF), table of use and sections 6.3 and 6.4",
+      "url": "https://parks.tas.gov.au/Documents/TWWHA_Management_Plan_2016.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "PWS Tasmania, filming and photography in national parks and reserves",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "commercial-licence",
+      "title": "PWS Tasmania, Commercial Filming Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/commercial-filming-licence",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "enthusiast",
+      "title": "PWS Tasmania, Enthusiast Business Licence",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/enthusiast-business-licence",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "faq",
+      "title": "PWS Tasmania, filming frequently asked questions",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/frequently-asked-questions",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones",
+      "title": "PWS Tasmania, drones (filming)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/filming-and-photography-in-national-parks-and-reserves/drones",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-parks",
+      "title": "PWS Tasmania, drones in parks",
+      "url": "https://parks.tas.gov.au/explore-our-parks/know-before-you-go/drones-in-parks",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "rpa-form",
+      "title": "PWS Tasmania, remotely piloted aircraft (drones) application form (PDF, draft 2017)",
+      "url": "https://parks.tas.gov.au/Documents/RPA%20Authority%20Application%20Form.PDF",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "weddings",
+      "title": "PWS Tasmania, weddings",
+      "url": "https://parks.tas.gov.au/things-to-do/weddings",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "leases",
+      "title": "PWS Tasmania, leases and licences (nature based tourism)",
+      "url": "https://parks.tas.gov.au/about-us/conducting-business-in-parks-and-reserves/property-services/leases-and-licences-(nature-based-tourism-reserved-land-and-crown-land)",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

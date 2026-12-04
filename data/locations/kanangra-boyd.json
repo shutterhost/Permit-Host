@@ -1,0 +1,267 @@
+{
+  "kind": "location",
+  "id": "kanangra-boyd",
+  "name": "Kanangra-Boyd National Park",
+  "preposition": "in",
+  "manager": "npws-nsw",
+  "jurisdiction": "au-nsw",
+  "searchTerms": [
+    "kanangra walls drone",
+    "kanangra boyd drone",
+    "kanangra-boyd national park drone",
+    "kanangra walls photography",
+    "kanangra boyd photography permit",
+    "mount cloudmaker drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "NPWS approval is needed before you launch, land or fly a drone in any park, even for fun, on the recreational drone application form. Some parks or parts of parks are exclusion areas where approval isn't given, and NPWS says these are listed in each park's visitor info. Kanangra-Boyd's visitor info and its lookout and walk pages don't name one, and the 2001 plan of management doesn't mention drones. NPWS weighs impacts on wilderness areas when it assesses an application, and the Kanangra-Boyd Wilderness takes in most of the park. Commercial drone use goes through a filming application. CASA's rules apply on top, and park alerts override any approval.",
+      "sources": [
+        "drones-policy",
+        "visitor-info",
+        "lookout",
+        "lookout-info",
+        "kalang",
+        "kalang-info",
+        "plan",
+        "filming"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No approval needed for personal or hobby photos and video.",
+      "sources": [
+        "filming",
+        "policy"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "Approval needed for anything commercial, including monetised influencer content, student films and stock uploads. Small scale (1 camera operator, 1 assistant, handheld or tripod, no drone, no talent or sets) is free. Low impact 3 to 25 people, medium 26 to 50, high over 50. Any commercial drone use is low impact or above. NPWS lists filming in wilderness areas as needing approval. The plan of management says commercial activity in the wilderness is only approved when it is self-reliant, low impact and fits existing use, and that the Kanangra Walls facility sits in the public road reserve, outside the declared wilderness.",
+      "sources": [
+        "filming",
+        "more-info",
+        "policy",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Running a commercial guided experience (charging a fee, running regularly, open to the public) needs a Parks Eco Pass licence. Operators need $10 million public liability and complete an Aboriginal cultural awareness module. The plan of management names photographic instruction among the park's guided activities and says all commercial recreation needs a licence and the Regional Manager's prior approval, with licences setting locations, group sizes and guide ratios. Groups are limited to 8 in the wilderness, and operators may have to consult local Aboriginal community groups. Kanangra-Boyd isn't on the Eco Pass high value park list, so the lower fees apply.",
+      "sources": [
+        "tour-policy",
+        "eco-pass",
+        "eco-handbook",
+        "plan"
+      ],
+      "permit": "licence"
+    },
+    "weddings": {
+      "status": "stated",
+      "text": "Wedding photography needs approval as small scale filming, unless the wedding booking covers it. Booking a wedding site: email the park office at least 15 days ahead, up to 12 months ahead. Private events under 40 people generally need no permission. The plan of management also needs prior approval for group activities where more than 20 people camp overnight or go more than 300 m from a public access road.",
+      "sources": [
+        "more-info",
+        "policy",
+        "host-event",
+        "plan"
+      ],
+      "permit": "yes"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Park entry fees are under review, and none are collected. Filming, per park, GST inclusive, 1 March 2026 to 30 June 2027: small scale free, low impact $350, medium $532, high $830, drone add-on $166. Kanangra-Boyd isn't on the high use park list, so weddings are $300 for a 3 hour ceremony, $100 extra on less than 15 business days notice, supervision $110 an hour (3 hour minimum) if needed. Parks Eco Pass 2026 to 2027 (low value park): $435.40 a year on a 1 year licence, plus $3.25 per client.",
+      "sources": [
+        "visitor-info",
+        "fees",
+        "wedding-fees",
+        "eco-handbook"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "Low impact 7 business days, medium and high 10, any drone use 10. An extra 40 calendar days if an environmental review is needed. Weddings at least 15 days. Parks Eco Pass about 2 weeks once all documents are in. Small scale filming: not stated.",
+      "sources": [
+        "more-info",
+        "host-event",
+        "eco-pass"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Filming, including commercial drones: https://account.nationalparks.nsw.gov.au/filmingapproval. Recreational drones: the NPWS recreational drone application form. Weddings: email the local park office. Tours: Parks Eco Pass, starting with a pre-application meeting (02 9585 6082). Local office: Oberon office, 38 Ross Street, Oberon, 02 6336 6200 (weekdays 9am to 4.30pm) or npws.kanangra@environment.nsw.gov.au. Blue Mountains Heritage Centre, 270 Govetts Leap Road, Blackheath, 02 4787 8877 (9am to 4pm daily, closed Christmas Day).",
+      "sources": [
+        "filming",
+        "drones-policy",
+        "host-event",
+        "eco-pass",
+        "visitor-info"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "Kanangra-Boyd lookout looks over Kanangra Deep to Kanangra Walls and Mount Cloudmaker. It is unfenced, at the end of a 520 m gravel track from the Kanangra Walls carpark, with 11 timber steps and no handrail down to the platform. The road from the park entrance to the carpark is unsealed and takes about an hour. Winter can bring snow, with recorded lows of minus 10.1 degrees, and mobile reception is limited. The plan of management limits groups to 8 in the wilderness, 8 for abseiling and abseiling canyons, and 4 per roped climbing party, and doesn't permit bungy jumping or hang gliding. Pets and smoking are prohibited, and the park can close in bad weather or high fire danger. No filming in a park that is closed to the public. Written consent to film NPWS staff or use NPWS logos or uniforms, and equipment and construction need approval.",
+      "sources": [
+        "lookout",
+        "lookout-info",
+        "visitor-info",
+        "plan",
+        "more-info",
+        "policy"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "The plan of management says the Kanangra region was home to the Gundangarra language group and possibly the Wiradjuri, and that features such as the Coxs and Kowmung rivers and Jenolan Caves are believed to figure strongly in Gundangarra beliefs. About forty Aboriginal sites are recorded in the park, mostly art and grinding grooves, including some important sites around Kanangra Walls. The park lies within the Wiradjuri and Gandangara Local Aboriginal Land Council areas and the Gundangarra Tribal Council's area. It is part of the Greater Blue Mountains Area World Heritage Property. Filming culturally sensitive places, Aboriginal people or aspects of Aboriginal culture needs endorsement from the relevant Aboriginal custodians first, with the letter of support in the application.",
+      "sources": [
+        "plan",
+        "overview",
+        "policy",
+        "more-info"
+      ]
+    }
+  },
+  "conflicts": [],
+  "sources": [
+    {
+      "id": "visitor-info",
+      "title": "NSW National Parks, Kanangra-Boyd National Park visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kanangraboyd-national-park/visitor-info",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "overview",
+      "title": "NSW National Parks, Kanangra-Boyd National Park",
+      "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kanangraboyd-national-park",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lookout",
+      "title": "NSW National Parks, Kanangra-Boyd lookout",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/kanangraboyd-lookout",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "lookout-info",
+      "title": "NSW National Parks, Kanangra-Boyd lookout visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/kanangraboyd-lookout/visitor-info",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kalang",
+      "title": "NSW National Parks, Kalang Falls walk",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/kalang-falls-walk",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "kalang-info",
+      "title": "NSW National Parks, Kalang Falls walk visitor info",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/kalang-falls-walk/visitor-info",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "plan",
+      "title": "NSW NPWS, Kanangra-Boyd National Park plan of management, April 2001 (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/kanangra-boyd-national-park-plan-of-management.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "NSW NPWS, apply to film or photograph in national parks",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "NSW NPWS, commercial filming and photography fee schedule",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/commercial-filming-and-photography-fee-schedule",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "more-info",
+      "title": "NSW NPWS, filming and photography: more information",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/filming-and-photography-licences/filming-and-photography-more-information",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "policy",
+      "title": "NSW NPWS, filming and photography policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/filming-and-photography",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-policy",
+      "title": "NSW NPWS, drones in parks policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/drones-in-parks",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "tour-policy",
+      "title": "NSW NPWS, commercial tour operator policy",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/park-policies/commercial-tour-operator-policy",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-pass",
+      "title": "NSW NPWS, Parks Eco Pass operator licensing program",
+      "url": "https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/commercial-activities-in-parks/licences-for-commercial-operators",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "eco-handbook",
+      "title": "NSW Parks Eco Pass operator handbook (PDF)",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/2026-05/parks-eco-pass-operator-handbook-260105.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "host-event",
+      "title": "NSW National Parks, host an event",
+      "url": "https://www.nationalparks.nsw.gov.au/host-an-event",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "wedding-fees",
+      "title": "NSW National Parks, fees for small scale venue hire and weddings 2026 (PDF)",
+      "url": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/venues/fees-for-small-scale-venue-hire-and-weddings-2026.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}
