@@ -160,6 +160,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "ben-lomond": { source: "capad-terrestrial", feature: "Ben Lomond National Park", query: "PA_ID='TAS_50237'" },
   "kanangra-boyd": { source: "capad-terrestrial", feature: "Kanangra-Boyd National Park", query: "PA_ID='NSW_N0016'" },
   "wollumbin": { source: "capad-terrestrial", feature: "Wollumbin National Park", query: "PA_ID='NSW_N0183'" },
+  "rakiura": { source: "doc-pcl", feature: "Rakiura National Park", query: "NaPALIS_ID=2801496" },
+  "goat-island": { source: "doc-marine-reserves", feature: "Cape Rodney-Okakari Point Marine Reserve and its extension", query: "NaPALIS_ID IN (2797331,4703131)" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
