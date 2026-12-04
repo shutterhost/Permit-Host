@@ -1,0 +1,315 @@
+{
+  "kind": "location",
+  "id": "goat-island",
+  "name": "Goat Island Marine Reserve (Te Hāwere-a-Maki)",
+  "preposition": "at",
+  "manager": "doc",
+  "jurisdiction": "nz-auckland",
+  "searchTerms": [
+    "goat island drone",
+    "goat island marine reserve drone",
+    "goat island leigh photography",
+    "cape rodney okakari point marine reserve",
+    "goat island underwater photography",
+    "leigh marine reserve drone"
+  ],
+  "launch": false,
+  "rules": {
+    "drones": {
+      "status": "stated",
+      "text": "No drones without a DOC permit on the conservation land here (see DOC's rules for all conservation land), and the CMS says landings shouldn't be allowed at all. On land: DOC's drone zone map data shows the Leigh Recreation Reserve at the road end (car parks, toilets and changing rooms), the Goat Island Bay marginal strip by the beach, and Te Hāwere-a-Maki/Goat Island Scientific Reserve (the island) as red for recreational flying (rarely approved) and orange for commercial flying (case by case). On the water: the Cape Rodney-Okakari Point Marine Reserve, which DOC manages and which tripled in size from 25 October 2025, has no zone colour in DOC's data. The Auckland CMS manages the marine reserve, the island and the recreation reserve together as the Leigh Reserves Complex, says aircraft landings there should not be allowed, and counts taking off from or hovering above conservation land as a landing. DOC's Goat Island pages don't mention drones. DOC's conditions keep drones away from car parks, picnic areas and people, at least 150 m from marine mammals, and never over nesting birds; the CMS notes petrels, penguins and other seabirds breed on the island.",
+      "sources": [
+        "zones",
+        "pcl",
+        "cms",
+        "map",
+        "marine-protection",
+        "reserve",
+        "drones-cond"
+      ],
+      "droneState": "permit-needed"
+    },
+    "personal": {
+      "status": "stated",
+      "text": "No permit stated for personal photos, above or under the water. DOC concessions cover filming for commercial purposes. DOC starts charging for the car park on 14 December 2026, with 10 minutes free for drop-offs. The reserve is about an hour and a half north of Auckland, near Leigh, at the end of Goat Island Road.",
+      "sources": [
+        "filming",
+        "paid-parking",
+        "reserve",
+        "walkway"
+      ],
+      "permit": "no"
+    },
+    "commercial": {
+      "status": "stated",
+      "text": "A DOC filming concession is needed. The Auckland CMS defines commercial filming and photography as any filming or photos on public conservation lands and waters for gain or reward, and tests applications for clashes with other visitors (kept apart in time or space), protection of conservation values and sites significant to tangata whenua, aircraft use under its aircraft policies, and fit with the place. For the Leigh Reserves Complex it says concessions should not be allowed if they add congestion or crowding, need more facilities, affect access along the beach or other visitors' safety, or harm the island above the rock platforms. One-off concessions run up to 3 months and can't repeat at the same spot within three years. The low impact exemption is for news media only.",
+      "sources": [
+        "filming",
+        "cms"
+      ],
+      "permit": "yes"
+    },
+    "workshops": {
+      "status": "stated",
+      "text": "Guided walks and tours on conservation land need a DOC guiding concession. The Goat Island Walkway isn't on DOC's Auckland conforming tracks schedule, so guiding there needs a full land-based guiding application; the walkway also crosses University of Auckland land around the Leigh Marine Laboratory. The pages we read don't say what a guided snorkelling, diving or boat-based photography trip in the marine reserve itself needs; the CMS notes dive schools, hire outlets and a glass-bottomed boat already operate there, so ask DOC's Warkworth office. Concession holders can apply for an exemption from the car park fee. Photography workshops aren't named specifically, so confirm with DOC.",
+      "sources": [
+        "guiding",
+        "conforming",
+        "akl-schedule",
+        "walkway",
+        "cms",
+        "paid-parking"
+      ],
+      "permit": "yes"
+    },
+    "weddings": {
+      "status": "not-stated",
+      "ask": "DOC's Mahurangi/Warkworth Office (its Other activities category may apply)"
+    },
+    "cost": {
+      "status": "stated",
+      "text": "Car park from 14 December 2026: $2.50 a half hour with no daily cap in the high season, or $15 a day from May to September, 10 minutes free; locals within the set boundary can buy a $10 annual permit, and unpaid parking draws a $75 breach notice. Permits, all plus GST: filming processing fee from $930; still photography location fee $500 a day plus $25 per person a day, halved for 5 hours or less; one-off guiding processing fee from $930, with per person fees of $2 (an hour or less), $7.50 (1 to 4 hours) and $15 (over 4 hours). Drone applications in red zones from $180 and orange zones from $2,450; commercial permits add a $360 management fee, then $250 half day or $500 full day for photography. Other activities (form 7a, possibly covering weddings) from $740 one-off minimum.",
+      "sources": [
+        "paid-parking",
+        "parking-release",
+        "filming",
+        "guiding",
+        "fees",
+        "drones-com",
+        "drones-rec",
+        "other"
+      ]
+    },
+    "leadTime": {
+      "status": "stated",
+      "text": "One-off applications are generally faster, but iwi and hapū engagement usually takes 20 to 40 working days and complex applications take months. DOC's target for 2025/26 is 95% of permits within 4 months. Red zone drone applications take 5 working days; orange zone applications are reviewed case by case and times vary.",
+      "sources": [
+        "process",
+        "processing",
+        "drones-com",
+        "drones-rec"
+      ]
+    },
+    "howToApply": {
+      "status": "stated",
+      "text": "Email the forms (applicant information form 1b, plus form 5a for filming or the land based guided activities form) to permissions@doc.govt.nz. DOC offers an hour of free pre-application advice. Drone applications for red and orange zones use DOC's orange and red category form, sent to the same address. Car park permits and exemptions are applied for online through DOC's paid car parks page. Local information: DOC Mahurangi/Warkworth Office, warkworth@doc.govt.nz, 0800 275 362.",
+      "sources": [
+        "filming",
+        "guiding",
+        "process",
+        "drones-rec",
+        "paid-parking",
+        "reserve"
+      ]
+    },
+    "restrictions": {
+      "status": "stated",
+      "text": "In the marine reserve: no fishing of any kind, don't take, kill or disturb marine life or materials, don't feed the fish, and take care anchoring; polluting, littering, firing a gun or putting up a structure are offences. Check your boat and gear for exotic caulerpa seaweed. Don't swim, snorkel or dive in east or north east winds over 20 knots or swells over 1 m; people have died here. Be careful around the Leigh Marine Laboratory's scientific equipment, and DOC reports reef damage from visitors exploring at low tide. No dogs. The island is fragile and foot traffic collapses seabird burrows. The Goat Island Walkway starts up the marine laboratory driveway and may have stock in the paddocks. Who runs what: DOC manages the marine reserve and the Leigh Recreation Reserve with its car parks, toilets and changing rooms; the Wakatūwhenua Recreation Reserve next to it is vested in Ngāti Manuhiri; and in 2014 the CMS said some visitor facilities by the turning bay were not on conservation land and that DOC works with Auckland Council on safety on the beach. No page we read names who manages the beach itself.",
+      "sources": [
+        "reserve",
+        "walkway",
+        "report-card",
+        "cms",
+        "marine-protection",
+        "paid-release"
+      ]
+    },
+    "cultural": {
+      "status": "stated",
+      "text": "DOC's page says Motu Hāwere is central to the identity of Ngāti Manuhiri. Its full name, Te Hāwere-a-Maki, recalls Maki, who led the conquest of the area in the late 17th century and was the father of Manuhiri, the iwi's founding ancestor; the island was a pā of Maeaea, and Ngāti Manuhiri received title to it in 1901. Wakatūwhenua, next to the island, was the landing place of the Moekakara waka, and the Wakatūwhenua Block (part of it now the Leigh Recreation Reserve) was kept from sale at the request of the rangatira Te Kiri in 1861. The CMS says the mana and mauri of the name and its waters are of immense significance to the iwi. DOC consults Treaty Partners on most applications and can connect you with local iwi before you apply.",
+      "sources": [
+        "reserve",
+        "cms",
+        "filming"
+      ]
+    }
+  },
+  "conflicts": [
+    {
+      "field": "drones",
+      "text": "DOC's drone zone map data puts the Leigh Recreation Reserve, the Goat Island Bay marginal strip and the island in the red zone (rarely approved) for recreational flying and the orange zone (case by case) for commercial flying; the Auckland CMS says aircraft landings, which include hovering, should not be allowed anywhere in the Leigh Reserves Complex.",
+      "sources": [
+        "zones",
+        "cms"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reserve",
+      "title": "DOC, Cape Rodney-Okakari Point Marine Reserve (Goat Island)",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/cape-rodney-okakari-point-marine-reserve-goat-island/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "map",
+      "title": "DOC, maps and boundaries for Cape Rodney-Okakari Point Marine Reserve",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/cape-rodney-okakari-point-marine-reserve-goat-island/map-and-boundaries/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "walkway",
+      "title": "DOC, Goat Island Walkway",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/auckland/places/cape-rodney-okakari-point-marine-reserve-goat-island/tracks/goat-island-walkway/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "report-card",
+      "title": "DOC, surrounding land at Cape Rodney-Okakari Point (Goat Island) Marine Reserve (report card)",
+      "url": "https://www.doc.govt.nz/nature/habitats/marine/type-1-marine-protected-areas-marine-reserves/marine-reserve-report-cards/cape-rodney-okakari-point-goat-island-marine-reserve/surrounding-land/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "marine-protection",
+      "title": "DOC, marine protection in New Zealand",
+      "url": "https://www.doc.govt.nz/nature/habitats/marine/type-1-marine-protected-areas-marine-reserves/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "paid-parking",
+      "title": "DOC, paid car parks",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/paid-car-parks/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "parking-release",
+      "title": "DOC, start of car park fees at Te Hāwere-a-Maki/Goat Island (media release, 16 November 2026)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/start-of-car-park-fees-at-te-hawere-a-maki--goat-island/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "paid-release",
+      "title": "DOC, Goat Island next site for paid parking to support conservation (media release, 3 August 2026)",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/goat-island-next-site-for-paid-parking-to-support-conservation/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "cms",
+      "title": "DOC, Auckland Conservation Management Strategy 2014 to 2024, Volume I (PDF)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/role/policies-and-plans/auckland-cms/auckland-cms-volume-one.pdf",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "akl-schedule",
+      "title": "DOC, Auckland region conforming tracks schedule (DOCX)",
+      "url": "https://www.doc.govt.nz/globalassets/documents/about-doc/concessions-and-permits/concessions/conforming-track-schedules/auckland-region-conforming-tracks-schedule.docx",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "zones",
+      "title": "DOC, drone use zones on public conservation land (map data behind DOC's drone zone map)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/Drone_Zones/FeatureServer",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "pcl",
+      "title": "DOC, Public Conservation Land (map data)",
+      "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/arcgis/rest/services/DOC_Public_Conservation_Land_FHV/FeatureServer",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-cond",
+      "title": "DOC, drone operating conditions",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/drone-operating-conditions/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "filming",
+      "title": "DOC, filming",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/filming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "guiding",
+      "title": "DOC, land-based guided activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/land-based-guided-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "conforming",
+      "title": "DOC, guided day walks (conforming tracks)",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/guided-walking-conforming/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "fees",
+      "title": "DOC, permission fees",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/managing-your-concession/permission-fees/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "processing",
+      "title": "DOC, how long it takes to process an application",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/how-long-it-takes-to-process-an-application/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "process",
+      "title": "DOC, permissions application process",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/application-process/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-com",
+      "title": "DOC, commercial drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/commercial-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "drones-rec",
+      "title": "DOC, recreational drone use",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/all-permissions/drone-use-on-conservation-land/recreational-drone-use/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    },
+    {
+      "id": "other",
+      "title": "DOC, other activities",
+      "url": "https://www.doc.govt.nz/get-involved/apply-for-permits/business-or-activity/other-activities/",
+      "checked": "2026-12-04",
+      "readBy": "fetched",
+      "recheck": "auto"
+    }
+  ]
+}

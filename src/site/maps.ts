@@ -158,6 +158,8 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "mount-william": { source: "capad-terrestrial", feature: "Mount William National Park", query: "PA_ID='TAS_50247'" },
   "arthur-pieman": { source: "capad-terrestrial", feature: "Arthur-Pieman Conservation Area", query: "PA_ID='TAS_50014'" },
   "ben-lomond": { source: "capad-terrestrial", feature: "Ben Lomond National Park", query: "PA_ID='TAS_50237'" },
+  "kanangra-boyd": { source: "capad-terrestrial", feature: "Kanangra-Boyd National Park", query: "PA_ID='NSW_N0016'" },
+  "wollumbin": { source: "capad-terrestrial", feature: "Wollumbin National Park", query: "PA_ID='NSW_N0183'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
