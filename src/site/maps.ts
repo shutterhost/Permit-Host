@@ -162,6 +162,9 @@ export const MAP_SOURCES: Record<string, { source: MapSourceKey; feature: string
   "wollumbin": { source: "capad-terrestrial", feature: "Wollumbin National Park", query: "PA_ID='NSW_N0183'" },
   "rakiura": { source: "doc-pcl", feature: "Rakiura National Park", query: "NaPALIS_ID=2801496" },
   "goat-island": { source: "doc-marine-reserves", feature: "Cape Rodney-Okakari Point Marine Reserve and its extension", query: "NaPALIS_ID IN (2797331,4703131)" },
+  "walls-of-jerusalem": { source: "capad-terrestrial", feature: "Walls of Jerusalem National Park", query: "PA_ID='TAS_50255'" },
+  "franklin-gordon": { source: "capad-terrestrial", feature: "Franklin-Gordon Wild Rivers National Park", query: "PA_ID='TAS_50240'" },
+  "rocky-cape": { source: "capad-terrestrial", feature: "Rocky Cape National Park", query: "PA_ID='TAS_50249'" },
   "cathedral-cove": { source: "doc-marine-reserves", feature: "Te Whanganui-o-Hei / Cathedral Cove Marine Reserve", query: "NaPALIS_ID IN (2794421,4703132)" },
 };
 
